@@ -109,7 +109,74 @@ def tanggal(teks):
     return d.astimezone(timezone.utc).isoformat()
 
 
+HT = "{https://trends.google.com/trending/rss}"
+
+
+def berita_google(kata):
+    """Cari berita 24 jam terakhir tentang `kata` lewat RSS pencarian Google News (Indonesia)."""
+    q = urllib.parse.urlencode({"q": f"{kata} when:1d", "hl": "id", "gl": "ID", "ceid": "ID:id"})
+    root = ET.fromstring(ambil("https://news.google.com/rss/search?" + q))
+    hasil = []
+    for it in root.findall(".//item"):
+        sumber = it.findtext("source") or "Google News"
+        judul = bersih(it.findtext("title"))
+        if judul.endswith(" - " + sumber):
+            judul = judul[: -len(sumber) - 3]
+        hasil.append({"judul": judul, "link": (it.findtext("link") or "").strip(),
+                      "isi": "", "waktu": tanggal(it.findtext("pubDate")), "sumber": sumber})
+    return hasil
+
+
+def baca_tren_google(feed, batas):
+    root = ET.fromstring(ambil(feed["url"]))
+    hasil = []
+    for it in root.findall(".//item"):
+        kata = it.findtext("title") or ""
+        berita = it.find(f"{HT}news_item")
+        if berita is None:
+            continue
+        hasil.append({
+            "judul": bersih(berita.findtext(f"{HT}news_item_title")),
+            "link": (berita.findtext(f"{HT}news_item_url") or "").strip(),
+            "isi": bersih(berita.findtext(f"{HT}news_item_snippet") or ""),
+            "waktu": tanggal(it.findtext("pubDate")),
+            "sumber": berita.findtext(f"{HT}news_item_source") or "Google Trends",
+            "viral": {"platform": "Google", "kata": kata, "volume": it.findtext(f"{HT}approx_traffic") or ""},
+        })
+        if len(hasil) >= batas:
+            break
+    return hasil
+
+
+def baca_tren_x(feed, batas):
+    """Ambil nama topik trending X dari trends24 (jam terakhir), lalu cari beritanya.
+    Topik tanpa berita (biasanya tagar fandom/promo) dilewati."""
+    halaman = ambil(feed["url"]).decode("utf-8", errors="ignore")
+    blok = halaman.split('class=trend-card__list', 2)
+    topik = re.findall(r'class=trend-link[^>]*>([^<]+)<', blok[1] if len(blok) > 1 else halaman)
+    hasil, dicoba = [], 0
+    for t in dict.fromkeys(html.unescape(x).strip() for x in topik):
+        if len(hasil) >= batas or dicoba >= 15:
+            break
+        dicoba += 1
+        kata = t.lstrip("#$")
+        berita = berita_google(kata)
+        if not berita:
+            continue
+        b = berita[0]
+        b["viral"] = {"platform": "X", "kata": t, "volume": ""}
+        hasil.append(b)
+    return hasil
+
+
 def baca_feed(feed, batas):
+    jenis = feed.get("jenis", "rss")
+    batas = feed.get("batas", batas)
+    if jenis in ("tren_google", "tren_x"):
+        hasil = (baca_tren_google if jenis == "tren_google" else baca_tren_x)(feed, batas)
+        for h in hasil:
+            h["wilayah"] = feed["wilayah"]
+        return [h for h in hasil if h["judul"] and h["link"]]
     root = ET.fromstring(ambil(feed["url"]))
     items = root.findall(".//item")
     hasil = []
@@ -165,6 +232,8 @@ def kelompokkan(artikel):
         induk = next((g for g in grup if any(mirip(k, x) >= 0.5 for x in g["_kata"])), None)
         if induk:
             induk["_kata"].append(k)
+            if a.get("viral"):
+                induk.setdefault("viral", a["viral"])
             induk.setdefault("terkait", []).append(
                 {"sumber": a["sumber"], "wilayah": a["wilayah"], "judul": a["judul"], "link": a["link"]})
         else:
@@ -231,50 +300,95 @@ def analisis(artikel, model):
 
 PELUANG = ["sangat kecil", "kecil", "sedang", "besar"]
 
-SKEMA_EKSTREM = {
+KONSEP = json.loads((DIR / "konsep.json").read_text(encoding="utf-8"))
+TAK_ADA = "tidak ada yang cocok"
+NAMA_KONSEP = list(KONSEP) + [TAK_ADA]
+
+
+def daftar_konsep():
+    return "\n".join(f"- {k} ({v['kategori']}): {v['arti']}" for k, v in KONSEP.items())
+
+
+SKEMA_DALAM = {
     "type": "object",
     "properties": {
+        "efek_tak_terduga": {"type": "string"},
+        "konsep_efek": {"type": "string", "enum": NAMA_KONSEP},
+        "konsep_positif": {"type": "string", "enum": NAMA_KONSEP},
+        "alasan_positif": {"type": "string"},
+        "konsep_negatif": {"type": "string", "enum": NAMA_KONSEP},
+        "alasan_negatif": {"type": "string"},
         "ekstrem_positif": {"type": "string"},
         "peluang_positif": {"type": "string", "enum": PELUANG},
         "ekstrem_negatif": {"type": "string"},
         "peluang_negatif": {"type": "string", "enum": PELUANG},
     },
-    "required": ["ekstrem_positif", "peluang_positif", "ekstrem_negatif", "peluang_negatif"],
+    "required": ["efek_tak_terduga", "konsep_efek", "konsep_positif", "alasan_positif",
+                 "konsep_negatif", "alasan_negatif", "ekstrem_positif", "peluang_positif",
+                 "ekstrem_negatif", "peluang_negatif"],
 }
 
-PROMPT_EKSTREM = """Berita: {judul}
+PROMPT_DALAM = """Kamu pemikir kritis yang tajam. Jawab dalam BAHASA INDONESIA, format JSON.
+
+Berita: {judul}
 Ringkasan: {ringkasan}
 Lensa positif: {pos}
 Lensa negatif: {neg}
 
-Bayangkan dua kemungkinan PALING EKSTREM dari berita ini: dorong sampai ujung paling jauh.
-Harus JAUH lebih dramatis daripada kedua lensa di atas; jangan mengulang lensa.
-Boleh berlebihan dan spekulatif, tapi harus ada alur logis dari berita. Jawab dalam BAHASA INDONESIA, format JSON.
+Daftar konsep akademis yang boleh dipakai:
+{konsep}
 
-- ekstrem_positif: 1-2 kalimat, skenario terbaik paling jauh yang mungkin terjadi.
+Isi field:
+- efek_tak_terduga: 1-2 kalimat. Akibat lanjutan yang tidak disengaja dan tidak terlihat sekilas,
+  terutama bila kebijakan malah berbalik melawan tujuannya. Contoh: penutupan lokalisasi bisa membuat
+  prostitusi menyebar diam-diam ke kos dan aplikasi, sehingga makin sulit diawasi dan diperiksa kesehatannya.
+- konsep_efek: konsep dari daftar yang paling menjelaskan efek itu (contoh tadi: "Balloon effect").
+- konsep_positif: konsep dari daftar yang paling menggambarkan cara berpikir pendukung lensa positif,
+  bisa teori yang mendukungnya atau bias/sesat pikir yang mungkin menjebaknya.
+- alasan_positif: 1 kalimat kenapa konsep itu cocok untuk lensa positif berita ini.
+- konsep_negatif: sama, untuk cara berpikir pengkritik lensa negatif.
+- alasan_negatif: 1 kalimat kenapa konsep itu cocok untuk lensa negatif berita ini.
+- ekstrem_positif: 1-2 kalimat, skenario terbaik PALING JAUH, jauh lebih dramatis dari lensa positif.
   Contoh untuk berita pembentukan badan baru: "Badan ini sukses besar dan menjadikan Indonesia
   pemain kelas dunia yang menyaingi negara maju."
-- peluang_positif: seberapa mungkin skenario itu terjadi (sangat kecil, kecil, sedang, besar).
-- ekstrem_negatif: 1-2 kalimat, kecurigaan paling sinis atau skenario terburuk (misal akal-akalan,
-  kepentingan tersembunyi, kegagalan total, krisis berantai).
-  Contoh untuk berita yang sama: "Badan ini hanya akal-akalan untuk bagi-bagi jabatan dan memperlebar
-  bisnis kelompok tertentu."
+- peluang_positif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
+- ekstrem_negatif: 1-2 kalimat, kecurigaan paling sinis atau skenario terburuk (akal-akalan,
+  kepentingan tersembunyi, kegagalan total, krisis berantai). Contoh untuk berita yang sama:
+  "Badan ini hanya akal-akalan untuk bagi-bagi jabatan dan memperlebar bisnis kelompok tertentu."
 - peluang_negatif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
 
-Aturan: tulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta. Jangan menuduh
-orang yang disebut namanya; sebut institusi atau "pihak tertentu". Peluang harus jujur:
-skenario yang sangat jauh diberi "sangat kecil"."""
+Aturan: pilih konsep hanya dari daftar; bila tidak ada yang pas, pilih "{tak_ada}".
+Contoh di atas hanya ilustrasi: jangan memilih konsep atau menyalin kalimat contoh kecuali memang
+paling cocok untuk berita ini. Pilih konsep berdasarkan artinya, bukan karena terkenal.
+Skenario ekstrem ditulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta.
+Jangan menuduh orang yang disebut namanya; sebut institusi atau "pihak tertentu".
+Peluang harus jujur: skenario yang sangat jauh diberi "sangat kecil"."""
 
 
-def ekstrem(artikel, model):
+def pendalaman(artikel, model):
+    """Efek tak terduga, konsep akademis per lensa, dan skenario paling ekstrem."""
     an = artikel["analisis"]
-    jawab = tanya(PROMPT_EKSTREM.format(judul=artikel["judul"], ringkasan=an["ringkasan"],
-                                        pos=an["lensa_positif"], neg=an["lensa_negatif"]),
-                  SKEMA_EKSTREM, model, suhu=0.7)
+    j = tanya(PROMPT_DALAM.format(judul=artikel["judul"], ringkasan=an["ringkasan"],
+                                  pos=an["lensa_positif"], neg=an["lensa_negatif"],
+                                  konsep=daftar_konsep(), tak_ada=TAK_ADA),
+              SKEMA_DALAM, model, suhu=0.6)
+
+    def konsep(nama, alasan=""):
+        if nama not in KONSEP:
+            return None
+        return {"nama": nama, **KONSEP[nama], "alasan": alasan}
+
+    ekstrem = {k: j[k] for k in ("ekstrem_positif", "peluang_positif", "ekstrem_negatif", "peluang_negatif")}
     for k in ("peluang_positif", "peluang_negatif"):
-        if jawab.get(k) not in PELUANG:
-            jawab[k] = "kecil"
-    return jawab
+        if ekstrem[k] not in PELUANG:
+            ekstrem[k] = "kecil"
+    nalar = {
+        "efek": j["efek_tak_terduga"],
+        "konsep_efek": konsep(j["konsep_efek"]),
+        "positif": konsep(j["konsep_positif"], j["alasan_positif"]),
+        "negatif": konsep(j["konsep_negatif"], j["alasan_negatif"]),
+    }
+    return ekstrem, nalar
 
 
 # ---------- Riset jurnal (OpenAlex) ----------
@@ -471,8 +585,8 @@ def riset(artikel, model):
 
 
 def prioritas(a):
-    """Berita yang diliput banyak media dan nadanya paling kuat diriset lebih dulu."""
-    return (len(a.get("terkait", [])), abs(a["analisis"]["skor"]))
+    """Berita viral, lalu yang diliput banyak media, lalu yang nadanya paling kuat diriset lebih dulu."""
+    return (bool(a.get("viral")), len(a.get("terkait", [])), abs(a["analisis"]["skor"]))
 
 
 def muat(path, bawaan):
@@ -581,12 +695,12 @@ def main():
             a["analisis"] = cache[a["link"]]
 
     if not args.tanpa_ai:
-        calon = [a for a in artikel if "analisis" in a and "ekstrem" not in a["analisis"]]
-        print(f"Skenario ekstrem untuk {len(calon)} berita...")
+        calon = [a for a in artikel if "analisis" in a and "nalar" not in a["analisis"]]
+        print(f"Pendalaman (efek tak terduga, konsep, skenario ekstrem) untuk {len(calon)} berita...")
         for i, a in enumerate(calon, 1):
             mulai = time.time()
             try:
-                a["analisis"]["ekstrem"] = ekstrem(a, args.model_riset or args.model)
+                a["analisis"]["ekstrem"], a["analisis"]["nalar"] = pendalaman(a, args.model_riset or args.model)
                 cache[a["link"]] = a["analisis"]
                 simpan(CACHE, cache)
                 print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")

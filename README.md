@@ -7,6 +7,10 @@ Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
 - **lensa positif**: cara orang optimis/pendukung memandangnya
 - **lensa negatif**: cara orang pesimis/kritis memandangnya
 - skor nada (-1 sampai +1), topik, emosi dominan
+- **efek tak terduga**: akibat lanjutan yang bisa berbalik melawan tujuan (misal penutupan
+  lokalisasi membuat prostitusi menyebar diam-diam)
+- **konsep akademis** per lensa dan per efek (bias kognitif, sesat pikir, efek kebijakan),
+  dipilih dari daftar tetap di `konsep.json` beserta artinya; daftar bisa ditambah sendiri
 - **kemungkinan paling ekstrem** ke dua arah (skenario terbaik paling jauh dan kecurigaan
   paling sinis) beserta perkiraan peluangnya; ini spekulasi, bukan fakta
 - untuk beberapa berita teratas: **apa kata riset** per lensa (jurnal ilmiah dari
@@ -40,6 +44,9 @@ Hasil analisis disimpan di `data/cache.json`, jadi berita yang sama tidak
 dianalisis ulang. `data/riwayat.json` mencatat suasana per hari untuk grafik tren.
 
 Tambah/hapus sumber di `feeds.json` (`wilayah`: `indonesia` atau `global`).
+Sumber viral: `jenis: tren_x` (topik trending X dari trends24.in, lalu beritanya dicari
+di Google News; topik tanpa berita dilewati) dan `jenis: tren_google` (RSS Google Trends
+Indonesia). `batas` = jumlah topik yang diambil. Threads tidak punya data trending publik.
 
 ## Riset jurnal
 

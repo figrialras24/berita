@@ -58,6 +58,15 @@
   .jurnal li { margin-bottom: 4px; }
   .jurnal a { color: inherit; }
   .jurnal .label { display: block; }
+  .konsep { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--garis); font-size: 13px; }
+  .knama { font-weight: 650; font-style: italic; }
+  .kkat { margin-left: 6px; font-size: 11px; color: var(--redup); border: 1px solid var(--garis); border-radius: 99px; padding: 0 7px; }
+  .karti { display: block; color: var(--redup); font-size: 12px; }
+  .kalasan { display: block; margin-top: 2px; }
+  .efek { margin-top: 12px; border-left: 3px solid var(--net); padding: 8px 14px; font-size: 14px; background: var(--bg); border-radius: 0 8px 8px 0; }
+  .efek b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; color: var(--redup); }
+  .ktop { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin: 4px 0; }
+  .chip.viral { border-color: var(--neg); color: var(--neg); }
   .ekstrem { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
   @media (max-width: 680px) { .ekstrem { grid-template-columns: 1fr; } }
   .ekstrem div { border-radius: 8px; padding: 10px 14px; font-size: 14px; border: 1px dashed var(--garis); }
@@ -95,6 +104,10 @@
       <h2>Tren harian</h2>
       <div id="tren"></div>
     </div>
+    <div class="panel">
+      <h2>Konsep paling sering muncul</h2>
+      <div id="konsepTop"></div>
+    </div>
   </section>
 
   <div class="saring">
@@ -105,6 +118,7 @@
     </select>
     <select id="fTopik" aria-label="Topik"><option value="">Semua topik</option></select>
     <label class="label"><input type="checkbox" id="fRiset"> Hanya yang ada riset</label>
+    <label class="label"><input type="checkbox" id="fViral"> Hanya yang viral</label>
     <select id="fNada" aria-label="Nada">
       <option value="">Semua nada</option>
       <option value="pos">Cenderung positif</option>
@@ -181,6 +195,30 @@ function daftarJurnal(js) {
     ${esc(j.terbitan)} · dikutip ${j.dikutip}×${j.relevansi ? ` · relevansi ${j.relevansi}/5` : ""}</span></li>`).join("")}</ol>`;
 }
 
+function chipKonsep(k) {
+  if (!k) return "";
+  return `<div class="konsep"><span class="knama">${esc(k.nama)}</span><span class="kkat">${esc(k.kategori)}</span>
+    <span class="karti">${esc(k.arti)}</span>${k.alasan ? `<span class="kalasan">${esc(k.alasan)}</span>` : ""}</div>`;
+}
+
+function blokEfek(n) {
+  if (!n.efek) return "";
+  return `<div class="efek"><b>Efek tak terduga</b>${esc(n.efek)}${chipKonsep(n.konsep_efek)}</div>`;
+}
+
+(function konsepTop() {
+  const hitung = {};
+  ada.forEach(a => {
+    const n = a.analisis.nalar;
+    if (n) [n.positif, n.negatif, n.konsep_efek].forEach(k => { if (k) (hitung[k.nama] ??= { n: 0, k }).n++; });
+  });
+  const urut = Object.values(hitung).sort((x, y) => y.n - x.n).slice(0, 8);
+  $("konsepTop").innerHTML = urut.length
+    ? urut.map(({ n, k }) => `<div class="ktop"><span class="knama" title="${esc(k.arti)}">${esc(k.nama)}</span>
+        <span class="label">${esc(k.kategori)} · ${n}×</span></div>`).join("")
+    : '<p class="label">Belum ada data konsep.</p>';
+})();
+
 function blokEkstrem(e) {
   return `<div class="ekstrem">
     <div class="ep"><b>Kemungkinan paling ekstrem (+)</b>${esc(e.ekstrem_positif)}
@@ -207,6 +245,7 @@ function render() {
     (!t || a.analisis?.topik === t) &&
     (!n || (a.analisis && nada(a.analisis.skor) === n)) &&
     (!$("fRiset").checked || a.analisis?.riset) &&
+    (!$("fViral").checked || a.viral) &&
     (!q || (a.judul + " " + a.isi).toLowerCase().includes(q)));
   $("daftar").innerHTML = hasil.length ? hasil.map(a => {
     const an = a.analisis;
@@ -214,15 +253,16 @@ function render() {
       <div class="meta">
         <span>${esc(a.sumber)}</span><span>·</span><span>${a.wilayah === "indonesia" ? "Indonesia" : "Global"}</span>
         <span>·</span><span>${waktu(a.waktu)}</span>
+        ${a.viral ? `<span class="chip viral">Ramai di ${esc(a.viral.platform)}: ${esc(a.viral.kata)}${a.viral.volume ? " · " + esc(a.viral.volume) + " pencarian" : ""}</span>` : ""}
         ${an ? `<span class="chip">${esc(an.topik)}</span><span class="chip">${esc(an.emosi)}</span>
         <span class="skor" style="color:${warna(an.skor)}">${fmt(an.skor)}</span>` : ""}
       </div>
       <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.judul)}</a></h3>
       ${an ? `<p class="netral">${esc(an.ringkasan)}</p>
         <div class="lensa">
-          <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}</div>
-          <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}</div>
-        </div>${an.ekstrem ? blokEkstrem(an.ekstrem) : ""}${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
+          <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}${chipKonsep(an.nalar?.positif)}</div>
+          <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}${chipKonsep(an.nalar?.negatif)}</div>
+        </div>${an.nalar ? blokEfek(an.nalar) : ""}${an.ekstrem ? blokEkstrem(an.ekstrem) : ""}${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
       ${a.terkait ? `<details class="terkait"><summary>Liputan terkait (${a.terkait.length})</summary><ul>
         ${a.terkait.map(r => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.judul)}</a>
           <span class="label">· ${esc(r.sumber)}, ${r.wilayah === "indonesia" ? "Indonesia" : "Global"}</span></li>`).join("")}
@@ -230,7 +270,7 @@ function render() {
     </article>`;
   }).join("") : '<p class="kosong">Tidak ada berita yang cocok dengan saringan.</p>';
 }
-["fWilayah", "fTopik", "fNada", "fCari", "fRiset"].forEach(id => $(id).addEventListener("input", render));
+["fWilayah", "fTopik", "fNada", "fCari", "fRiset", "fViral"].forEach(id => $(id).addEventListener("input", render));
 render();
 </script>
 </body>
