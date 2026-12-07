@@ -67,7 +67,65 @@
   "emosi": "harapan",
   "nada": "sangat positif",
   "skor": 1.0,
-  "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  "_dianalisis": "2026-12-07T10:58:40.204395+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "community harmony",
+    "teks": "[P1] menemukan bahwa pendekatan berbasis epistemologi Islam, khususnya dalam analisis harmoni agama, dapat menjadi cara efektif untuk menciptakan toleransi antar agama. Pendekatan ini melibatkan pemahaman terhadap sumber kebenaran, alasan, empiris, dan intuisi, yang dapat membantu menciptakan lingkungan yang lebih harmonis.",
+    "jurnal": [
+     {
+      "judul": "Religious Community Harmony In Hadith Perspective",
+      "tahun": 2019,
+      "penulis": [
+       "Naimatus Tsaniyah"
+      ],
+      "terbitan": "Jurnal Living Hadis",
+      "dikutip": 5,
+      "link": "https://doi.org/10.14421/livinghadis.2018.1630"
+     },
+     {
+      "judul": "Fostering Multicultural Community Harmony to Enhance Peace and Sustainable Development Goals (SDG’s)",
+      "tahun": 2024,
+      "penulis": [
+       "Muthoifin Muthoifin",
+       "Muhammad Abuzar",
+       "Mahmudulhassan Mahmudulhassan"
+      ],
+      "terbitan": "Journal of Lifestyle and SDGs Review",
+      "dikutip": 35,
+      "link": "https://doi.org/10.47172/2965-730x.sdgsreview.v5.n01.pe01687"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "conflict prevention",
+    "teks": "[N1] menunjukkan bahwa meskipun mediasi dapat efektif dalam mengatasi konflik, tantangan utamanya adalah kredibilitas pemberi sanksi. Tanpa kredibilitas, mediasi mungkin tidak berhasil dalam mencegah konflik, terutama jika tidak ada ancaman sanksi yang efektif.",
+    "jurnal": [
+     {
+      "judul": "Mediation and Conflict Prevention",
+      "tahun": 2012,
+      "penulis": [
+       "Gerald Eisenkopf",
+       "André Bächtiger"
+      ],
+      "terbitan": "Journal of Conflict Resolution",
+      "dikutip": 41,
+      "link": "https://doi.org/10.1177/0022002712448910"
+     },
+     {
+      "judul": "Conflict Prevention and the Responsibility to Protect",
+      "tahun": 2008,
+      "penulis": [
+       "Alex J. Bellamy"
+      ],
+      "terbitan": "Global Governance A Review of Multilateralism and International Organizations",
+      "dikutip": 72,
+      "link": "https://doi.org/10.1163/19426720-01402003"
+     }
+    ]
+   },
+   "kesimpulan": "Riset positif lebih didukung oleh bukti, terutama dalam konteks upaya Pemkot Bogor untuk menciptakan kota yang aman dan harmonis. Namun, risiko negatif masih ada, terutama jika komitmen tidak dijalankan dengan baik dan tidak ada mekanisme yang efektif untuk mencegah konflik, seperti yang disarankan oleh jurnal [N1]."
+  }
  },
  "https://www.cnbcindonesia.com/news/20261207163703-4-791753/palembang-resmi-punya-psel-21-mw-bisa-urai-sampah-1500-ton-hari": {
   "ringkasan": "Proyek Pengolahan Sampah menjadi Energi Listrik (PSEL) di Palembang dapat mengurai sampah sebanyak 1.500 ton per hari.",
@@ -167,7 +225,68 @@
   "emosi": "cemas",
   "nada": "negatif",
   "skor": -0.5,
-  "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  "_dianalisis": "2026-12-07T10:58:40.204395+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "diplomatic relations",
+    "teks": "[P1] menemukan bahwa hubungan diplomatik yang lebih lemah dapat mendorong peningkatan aktivitas M&A, yang bisa menjadi cara bagi perusahaan untuk mengatasi masalah terkait hubungan diplomatik yang lemah, seperti akses ke informasi pasar tujuan dan pengetahuan teknologi.",
+    "jurnal": [
+     {
+      "judul": "Diplomatic relations and cross-border investments in the European Union",
+      "tahun": 2022,
+      "penulis": [
+       "Giacomo Damioli",
+       "Wildmer Daniel Gregori"
+      ],
+      "terbitan": "European Journal of Political Economy",
+      "dikutip": 30,
+      "link": "https://doi.org/10.1016/j.ejpoleco.2022.102261"
+     },
+     {
+      "judul": "Diplomatic Relations in a Virtual World",
+      "tahun": 2021,
+      "penulis": [
+       "Aaron Bramson",
+       "Kevin Hoefman",
+       "Koen J. L. Schoors"
+      ],
+      "terbitan": "Political Analysis",
+      "dikutip": 5,
+      "link": "https://doi.org/10.1017/pan.2021.1"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "political instability",
+    "teks": "[N1] menunjukkan bahwa tipe pemerintahan yang tidak linear dan kompleks dapat menjadi prediktor yang kuat untuk peningkatan instabilitas politik, sementara [N2] menunjukkan bahwa kenaikan harga makanan internasional dapat menyebabkan penurunan kualitas demokrasi dan meningkatnya konflik dalam negara berkembang.",
+    "jurnal": [
+     {
+      "judul": "A Global Model for Forecasting Political Instability",
+      "tahun": 2009,
+      "penulis": [
+       "Jack Α. Goldstone",
+       "Robert H. Bates",
+       "David Epstein"
+      ],
+      "terbitan": "American Journal of Political Science",
+      "dikutip": 1066,
+      "link": "https://doi.org/10.1111/j.1540-5907.2009.00426.x"
+     },
+     {
+      "judul": "Food Prices and Political Instability",
+      "tahun": 2011,
+      "penulis": [
+       "Rabah Arezki",
+       "Markus Brückner"
+      ],
+      "terbitan": "IMF Working Paper",
+      "dikutip": 231,
+      "link": "https://doi.org/10.5089/9781455221066.001"
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan kurang relevan. Meskipun ada potensi positif dalam membangun hubungan diplomatik baru, bukti yang ada menunjukkan bahwa instabilitas politik dan konflik sosial masih menjadi risiko yang signifikan. Lebih banyak penelitian diperlukan untuk memahami dinamika ini secara lebih mendalam."
+  }
  },
  "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future": {
   "ringkasan": "Setelah Assad jatuh, masyarakat minoritas di daerah pantai Syria mengingatkan orang-orang yang telah tewas dalam konflik dan bertanya-tanya tentang tempat mereka di dalam negeri yang baru.",
@@ -398,5 +517,354 @@
   "nada": "negatif",
   "skor": -0.5,
   "_dianalisis": "2026-12-07T11:07:53.374946+00:00"
+ },
+ "https://www.antaranews.com/berita/5904543/kemenkop-siapkan-koperasi-merah-putih-jadi-penyerap-produk-desa": {
+  "ringkasan": "Kementerian Koperasi (Kemenkop) menyiapkan Koperasi Desa/Kelurahan Merah Putih (KDKMP) sebagai penyerap hasil produksi desa.",
+  "topik": "ekonomi",
+  "lensa_positif": "Ini akan membantu meningkatkan ekonomi desa dan mengoptimalkan hasil produksi.",
+  "lensa_negatif": "Namun, masih ada risiko jika sistem manajemen dan pengelolaan tidak efisien.",
+  "emosi": "harapan",
+  "nada": "agak positif",
+  "skor": 0.25,
+  "_dianalisis": "2026-12-07T11:15:13.766897+00:00"
+ },
+ "https://www.antaranews.com/berita/5904539/said-iqbal-nilai-diperlukan-adanya-pendataan-bersama-terkait-data-phk": {
+  "ringkasan": "Penasihat Presiden Said Iqbal menilai diperlukan pendataan bersama terkait PHK (Pemutihan Hutang Karyawan)",
+  "topik": "ekonomi",
+  "lensa_positif": "Pendataan bersama dapat membantu memastikan bahwa proses PHK berjalan dengan adil dan efisien.",
+  "lensa_negatif": "Namun, risiko adanya ketidakjujuran dalam proses pendataan dapat memicu ketidakpercayaan antara perusahaan dan karyawan.",
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:15:31.917208+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "fair and efficient data collection",
+    "teks": "[P1] menemukan bahwa pendataan data yang efisien dan adil dapat dicapai melalui pendekatan real-time waypoint localization yang mengoptimalkan energi penggerak UAV. Pendekatan ini dapat mendukung proses pendataan bersama yang efisien dan adil.",
+    "jurnal": [
+     {
+      "judul": "Energy-Efficient Trajectory Design and Unsupervised Clustering for AAV-Aided Fair Data Collections With Dense Ground Users",
+      "tahun": 2025,
+      "penulis": [
+       "Dan Song",
+       "Xiangping Zhai",
+       "Xin Liu"
+      ],
+      "terbitan": "IEEE Internet of Things Journal",
+      "dikutip": 10,
+      "link": "https://doi.org/10.1109/jiot.2025.3569270"
+     },
+     {
+      "judul": "On fair, effective and efficient REDD mechanism design",
+      "tahun": 2009,
+      "penulis": [
+       "Michael H. Obersteiner",
+       "Michael Huettner",
+       "Florian Kraxner"
+      ],
+      "terbitan": "Carbon Balance and Management",
+      "dikutip": 76,
+      "link": "https://doi.org/10.1186/1750-0680-4-11"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "misinformation in data collection",
+    "teks": "[N1] menunjukkan bahwa adanya informasi yang tidak akurat mengenai pandemi dapat memicu ketidakpercayaan dan ketidakamanan di kalangan masyarakat, yang dapat merusak proses pendataan bersama. Ini menunjukkan risiko adanya ketidakjujuran dalam proses pendataan.",
+    "jurnal": [
+     {
+      "judul": "MISINFORMATION RELATED TO COVID-19 IN INDONESIA",
+      "tahun": 2020,
+      "penulis": [
+       "Narila Mutia Nasir",
+       "Baequni Baequni",
+       "Mochamad Iqbal Nurmansyah"
+      ],
+      "terbitan": "Jurnal Administrasi Kesehatan Indonesia",
+      "dikutip": 92,
+      "link": "https://doi.org/10.20473/jaki.v8i2.2020.51-59"
+     },
+     {
+      "judul": "COVID-19 Vaccine Hesitancy on Social Media: Building a Public Twitter Data Set of Antivaccine Content, Vaccine Misinformation, and Conspiracies",
+      "tahun": 2021,
+      "penulis": [
+       "Goran Murić",
+       "Yusong Wu",
+       "Emilio Ferrara"
+      ],
+      "terbitan": "JMIR Public Health and Surveillance",
+      "dikutip": 379,
+      "link": "https://doi.org/10.2196/30642"
+     }
+    ]
+   },
+   "kesimpulan": "Riset positif lebih didukung oleh bukti, mengingat pendekatan yang diusulkan dapat memastikan proses pendataan bersama berjalan dengan adil dan efisien. Namun, riset negatif menunjukkan bahwa risiko ketidakjujuran dalam proses pendataan masih menjadi perhatian utama, dan perlu adanya mekanisme verifikasi yang ketat untuk mengatasi masalah ini."
+  }
+ },
+ "https://www.antaranews.com/berita/5904535/bnpb-imbau-warga-jauhi-radius-empat-kilometer-dari-kawah-gunung-awu": {
+  "ringkasan": "BNPB mengimbau masyarakat dan wisatawan untuk tidak beraktivitas dalam radius empat kilometer dari kawah Gunung Awu.",
+  "topik": "lingkungan",
+  "lensa_positif": "Peluang bagi masyarakat untuk menghindari potensi bahaya akibat aktivitas di sekitar kawah Gunung Awu.",
+  "lensa_negatif": "Krisis lingkungan yang mungkin terjadi jika aktivitas berlangsung di area tersebut.",
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:15:49.038814+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "volcano safety education",
+    "teks": "[P1] menemukan bahwa model kebijakan mitigasi risiko gempa bumi gunung berapi dapat membantu masyarakat menghindari potensi bahaya. [P2] menunjukkan bahwa manajemen risiko gunung berapi melibatkan pendekatan pendidikan masyarakat untuk mengurangi risiko.",
+    "jurnal": [
+     {
+      "judul": "A POLICY MODEL OF ADAPTATION MITIGATION AND SOCIAL RISKS THE VOLCANO ERUPTION DISASTER OF SINABUNG IN KARO REGENCY - INDONESIA",
+      "tahun": 2019,
+      "penulis": [
+       "Dedi Hermon"
+      ],
+      "terbitan": "International Journal of Geomate",
+      "dikutip": 49,
+      "link": "https://doi.org/10.21660/2019.60.50944"
+     },
+     {
+      "judul": "Volcano hazard management strategies: Fitting policy to patterned human responses",
+      "tahun": 2005,
+      "penulis": [
+       "Ronald W. Perry",
+       "John David Godchaux"
+      ],
+      "terbitan": "Disaster Prevention and Management An International Journal",
+      "dikutip": 12,
+      "link": "https://doi.org/10.1108/09653560510595182"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "environmental risk area",
+    "teks": "[N1] menunjukkan bahwa beberapa area di kota Itambacuri berisiko tinggi akibat gempa bumi dan erupsi gunung berapi. [N2] menunjukkan bahwa area dengan risiko lingkungan yang tinggi juga memiliki masalah kualitas udara yang buruk.",
+    "jurnal": [
+     {
+      "judul": "Survey of geological and environmental risk areas in the city of Itambacuri - MG",
+      "tahun": 2021,
+      "penulis": [
+       "Caio Herman Teixeira de Oliveira",
+       "Antônio Jorge de Lima Gomes"
+      ],
+      "terbitan": "International Journal of Geoscience, Engineering and Technology.",
+      "dikutip": 9,
+      "link": "https://doi.org/10.70597/ijget.v3i1.430"
+     },
+     {
+      "judul": "A multivariate approach to the analysis of air quality in a high environmental risk area",
+      "tahun": 2010,
+      "penulis": [
+       "Alessio Pollice",
+       "Giovanna Jona Lasinio"
+      ],
+      "terbitan": "Environmetrics",
+      "dikutip": 17,
+      "link": "https://doi.org/10.1002/env.1059"
+     }
+    ]
+   },
+   "kesimpulan": "Lensa positif lebih didukung oleh bukti, mengingat adanya model kebijakan mitigasi risiko yang dapat membantu masyarakat menghindari potensi bahaya. Namun, bukti mengenai kualitas lingkungan di sekitar Gunung Awu masih belum cukup dan perlu penelitian lebih lanjut."
+  }
+ },
+ "https://news.detik.com/berita/d-8787511/polisi-tangkap-tersangka-baru-kasus-kerusuhan-di-papua": {
+  "ringkasan": "Polda Papua Barat Daya menangkap tersangka baru dalam kasus kerusuhan yang terjadi pada Desember 2026, dan penyelidikan dilanjutkan untuk mengetahui aktor intelektual di balik provokasi.",
+  "topik": "hukum",
+  "lensa_positif": "Penangkapan tersangka baru ini dapat membantu memperjelas kasus dan mencegah terulangnya kekerasan.",
+  "lensa_negatif": "Namun, penangkapan ini juga bisa menambah ketegangan dan kecemasan di kalangan masyarakat yang sudah terpengaruh oleh kerusuhan tersebut.",
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:16:09.131969+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "law enforcement effectiveness",
+    "teks": "[P1] menemukan bahwa penggunaan data yang dikumpulkan oleh rangers dapat meningkatkan efisiensi patroli, yang pada gilirannya dapat menurunkan kejadian aktivitas ilegal dan mendukung konservasi biodiversitas. Ini menunjukkan bahwa penangkapan tersangka baru dalam kasus kerusuhan dapat membantu memperjelas kasus dan mencegah terulangnya kekerasan.",
+    "jurnal": [
+     {
+      "judul": "Improving Law‐Enforcement Effectiveness and Efficiency in Protected Areas Using Ranger‐collected Monitoring Data",
+      "tahun": 2016,
+      "penulis": [
+       "Rob Critchlow",
+       "Andrew J. Plumptre",
+       "Bazil Alidria"
+      ],
+      "terbitan": "Conservation Letters",
+      "dikutip": 160,
+      "link": "https://doi.org/10.1111/conl.12288"
+     },
+     {
+      "judul": "Analysis of the Impact of Regulatory Change, Law Enforcement Effectiveness, and Bureaucratic Accountability on Public Service Quality",
+      "tahun": 2024,
+      "penulis": [
+       "Loso Judijanto",
+       "T. Saiful Basri",
+       "Afif Syarifudin Yahya"
+      ],
+      "terbitan": "West Science Law and Human Rights",
+      "dikutip": 12,
+      "link": "https://doi.org/10.58812/wslhr.v2i01.601"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "community tension escalation",
+    "teks": "[N1] menunjukkan bahwa konflik yang tidak diatasi dapat cepat menegangkan dan merusak komunitas online. Ini menunjukkan bahwa penangkapan tersangka baru ini bisa menambah ketegangan dan kecemasan di kalangan masyarakat yang sudah terpengaruh oleh kerusuhan tersebut.",
+    "jurnal": [
+     {
+      "judul": "Communication accommodation for de-escalating consumer tensions in online brand communities",
+      "tahun": 2025,
+      "penulis": [
+       "Denitsa Dineva",
+       "Kate L. Daunt",
+       "Todd J. Bacile"
+      ],
+      "terbitan": "Journal of Business Research",
+      "dikutip": 14,
+      "link": "https://doi.org/10.1016/j.jbusres.2025.115281"
+     },
+     {
+      "judul": "The Dayton Accords and the Escalating Tensions in Kosovo",
+      "tahun": 2013,
+      "penulis": [
+       "Christopher Carson"
+      ],
+      "terbitan": "Berkeley Undergraduate Journal",
+      "dikutip": 11,
+      "link": "https://doi.org/10.5070/b3261016222"
+     }
+    ]
+   },
+   "kesimpulan": "Riset positif [P1] lebih didukung oleh bukti, mengingat penangkapan tersangka baru dapat membantu memperjelas kasus. Namun, riset negatif [N1] menunjukkan bahwa penangkapan tersangka baru juga dapat menambah ketegangan, sehingga masih belum pasti bagaimana dampaknya secara keseluruhan pada masyarakat yang terpengaruh oleh kerusuhan tersebut."
+  }
+ },
+ "https://news.detik.com/berita/d-8787505/mpr-siapkan-3-skenario-pemilihan-amran-atau-sugiono-maksimal-pukul-23-00-wib": {
+  "ringkasan": "Panitia Ad Hoc MPR merampungkan mekanisme pemilihan cawapres pada 11 Desember 2026 dan telah menyusun tiga skenario: musyawarah, voting, atau penunjukan Presiden.",
+  "topik": "politik",
+  "lensa_positif": "Peluang bagi partai politik untuk mempersiapkan strategi dan menyusun koalisi untuk pemilihan cawapres.",
+  "lensa_negatif": "Risiko bagi partai politik yang tidak siap atau tidak dapat memenuhi tiga skenario yang disiapkan.",
+  "emosi": "sedih",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:16:28.625865+00:00",
+  "riset": {
+   "positif": {
+    "kueri": "political coalition formation",
+    "teks": "[P1] menemukan bahwa aktivitas terorisme dapat mendorong formasi koalisi pemerintahan yang lebih besar dan inklusif. Ini relevan dengan lensa positif karena menunjukkan peluang bagi partai politik untuk mempersiapkan strategi dan koalisi.",
+    "jurnal": [
+     {
+      "judul": "Does Terrorism Influence Domestic Politics? Coalition Formation and Terrorist Incidents",
+      "tahun": 2008,
+      "penulis": [
+       "Indridi Indridason"
+      ],
+      "terbitan": "Journal of Peace Research",
+      "dikutip": 99,
+      "link": "https://doi.org/10.1177/0022343307087183"
+     },
+     {
+      "judul": "A Distributed Political Coalition Formation Framework for Multi-Relay Selection in Cooperative Wireless Networks",
+      "tahun": 2015,
+      "penulis": [
+       "Mohammed S. Bahbahani",
+       "Mohammed Wael Baidas",
+       "Emad A. Alsusa"
+      ],
+      "terbitan": "IEEE Transactions on Wireless Communications",
+      "dikutip": 25,
+      "link": "https://doi.org/10.1109/twc.2015.2461619"
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "unprepared political parties",
+    "teks": "[N1] menunjukkan bahwa dalam suatu sistem politik, disquisisi negatif terhadap partai politik dapat menghasilkan partai yang lemah. Ini relevan dengan lensa negatif karena menunjukkan risiko bagi partai politik yang tidak siap atau tidak dapat memenuhi tiga skenario yang disiapkan.",
+    "jurnal": [
+     {
+      "judul": "Jordan’s self-fulfilling prophecy: the production of feeble political parties and the perceived perils of democracy",
+      "tahun": 2016,
+      "penulis": [
+       "José Ciro Martínez"
+      ],
+      "terbitan": "British Journal of Middle Eastern Studies",
+      "dikutip": 25,
+      "link": "https://doi.org/10.1080/13530194.2016.1193805"
+     },
+     {
+      "judul": "Washington Brotherhood: Politics, Social Life, and the Coming of the Civil War",
+      "tahun": 2013,
+      "penulis": [
+       "Rachel A. Shelden"
+      ],
+      "terbitan": "Project Muse (Johns Hopkins University)",
+      "dikutip": 8,
+      "link": "https://openalex.org/W1187534298"
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan kurang relevan. Lensa positif lebih didukung oleh bukti, namun bukti tentang risiko negatif masih perlu lebih diperkuat. "
+  }
+ },
+ "https://news.detik.com/berita/d-8787497/dulu-di-jakarta-sampah-dibuang-ke-kanal-kini-dipilah-dari-rumah": {
+  "ringkasan": "Dahulu, sampah di Jakarta dibiarkan di kanal-kanal. Sekarang, sampah dipilah dari rumah.",
+  "topik": "lingkungan",
+  "lensa_positif": "Peluang baru untuk mengurangi dampak sampah di Jakarta dan meningkatkan kesadaran lingkungan.",
+  "lensa_negatif": "Risiko penumpukan sampah di tempat-tempat yang tidak diatur dan potensi pencemaran lingkungan.",
+  "emosi": "sedih",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:16:45.807540+00:00"
+ },
+ "https://www.cnnindonesia.com/nasional/20261207175619-12-1435985/diperiksa-bnn-pabrik-rokok-hs-bantah-kretek-matcha-mengandung-ganja": {
+  "ringkasan": "Owner rokok HS, Muhammad Suryo, menyangkal tuduhan produk HS Kretek Matcha mengandung ganja.",
+  "topik": "kesehatan",
+  "lensa_positif": "Penanggulangan produk ilegal membantu menjaga kesehatan konsumen.",
+  "lensa_negatif": "Tudingan yang tidak jelas dapat merusak reputasi perusahaan.",
+  "emosi": "sedih",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:17:01.969399+00:00"
+ },
+ "https://nasional.tempo.co/read/2125095/dedie-jenal-dorong-kolaborasi-bapenda-dan-aparatur-wilayah-untuk-optimalkan-pad-kota-bogor-2027": {
+  "ringkasan": "Wali Kota dan Wakil Wali Kota Bogor meminta Bapenda untuk memperkuat sinergi dengan camat dan lurah untuk meningkatkan Pendapatan Asli Daerah (PAD) pada tahun 2027.",
+  "topik": "ekonomi",
+  "lensa_positif": "Peluang untuk meningkatkan PAD dapat membawa dampak positif bagi masyarakat dan pemerintah dalam mengembangkan infrastruktur dan layanan publik.",
+  "lensa_negatif": "Namun, risiko potensial kurangnya koordinasi dapat menghambat pencapaian tujuan PAD yang diinginkan, serta potensi peningkatan kebijakan yang tidak efektif.",
+  "emosi": "harapan",
+  "nada": "agak positif",
+  "skor": 0.25,
+  "_dianalisis": "2026-12-07T11:17:23.346003+00:00"
+ },
+ "https://news.republika.co.id/berita/tpo9c1423/bksap-dpr-dan-uni-eropa-bahas-solusi-dua-negara-untuk-palestina": {
+  "ringkasan": "Pertemuan antara Ketua BKSAP DPR RI Hidayat Nur Wahid dengan Duta Besar Uni Eropa membahas solusi untuk Palestina.",
+  "topik": "politik",
+  "lensa_positif": "Peluang untuk memperkuat hubungan bilateral dan mendukung kemerdekaan Palestina menjadi isu yang menarik dalam pertemuan ini.",
+  "lensa_negatif": "Risiko terhadap stabilitas regional dan potensi konflik jika solusi tidak tepat.",
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "_dianalisis": "2026-12-07T11:17:41.908893+00:00"
+ },
+ "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil": {
+  "ringkasan": "Berita ini mengungkapkan bahwa keluarga Bárbara Carine, yang berada di area yang dianggap ekonomis dan sosialnya bagus, tetap menjadi satu-satunya keluarga kulit hitam di sebuah blok apartemen yang terdiri dari 20 unit.",
+  "topik": "sosial",
+  "lensa_positif": "Peluang untuk mempromosikan inklusivitas dan kesetaraan dalam pengembangan hunian dapat diidentifikasi.",
+  "lensa_negatif": "Risiko terhadap peningkatan diskriminasi dan ketidaksetaraan sosial terus muncul.",
+  "emosi": "sedih",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:18:02.583696+00:00"
+ },
+ "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html": {
+  "ringkasan": "El Niño, fenomena cuaca yang mempengaruhi berbagai sektor, telah menciptakan dampak yang luas, mulai dari penjualan pakaian hingga industri perikanan.",
+  "topik": "lingkungan",
+  "lensa_positif": "El Niño memberikan peluang bagi pengembangan teknologi baru untuk mengatasi dampak buruk cuaca ekstrem.",
+  "lensa_negatif": "Penduduk yang terkena dampak langsung dari penurunan produksi perikanan dan penurunan penjualan pakaian.",
+  "emosi": "kesal",
+  "nada": "negatif",
+  "skor": -0.5,
+  "_dianalisis": "2026-12-07T11:18:20.737515+00:00"
  }
 }

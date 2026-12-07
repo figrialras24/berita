@@ -1,19 +1,21 @@
 {
  "2026-12-07": {
-  "semua": -0.224,
-  "jumlah": 19,
+  "semua": -0.267,
+  "jumlah": 29,
   "topik": {
-   "lainnya": -0.5,
-   "lingkungan": -0.25,
-   "ekonomi": 0.167,
+   "ekonomi": 0.1,
+   "lingkungan": -0.375,
    "hukum": -0.5,
-   "politik": -0.2,
+   "politik": -0.25,
+   "kesehatan": -0.5,
    "teknologi": 0.125,
-   "konflik": -0.5
+   "konflik": -0.5,
+   "lainnya": -0.5,
+   "sosial": -0.5
   },
   "wilayah": {
-   "indonesia": -0.136,
-   "global": -0.344
+   "indonesia": -0.176,
+   "global": -0.396
   }
  }
 }
