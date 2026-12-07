@@ -347,10 +347,40 @@ def tanya(prompt, skema, model, suhu=0.3):
     return json.loads(hasil["response"])
 
 
+def normal(t):
+    return re.sub(r"\W+", " ", str(t).lower()).strip()
+
+
+def cacat(j):
+    """Tanda model mengulang diri: argumen kembar/sama dengan lensa, atau konsep sama semua."""
+    for sisi in ("positif", "negatif"):
+        args = [normal(x) for x in j.get(f"argumen_{sisi}", [])]
+        if len(set(args)) < 3 or normal(j.get(f"lensa_{sisi}", "")) in args:
+            return True
+    k = {j.get("konsep_positif"), j.get("konsep_negatif"), j.get("konsep_efek")}
+    return len(k) == 1 and TAK_ADA not in k
+
+
+def bersihkan(j):
+    """Buang argumen kembar yang masih tersisa setelah diulang."""
+    for sisi in ("positif", "negatif"):
+        lensa, unik = normal(j[f"lensa_{sisi}"]), []
+        for x in j[f"argumen_{sisi}"]:
+            if normal(x) != lensa and normal(x) not in map(normal, unik):
+                unik.append(x)
+        j[f"argumen_{sisi}"] = unik
+    return j
+
+
 def analisis(artikel, model):
-    j = tanya(PROMPT.format(judul=artikel["judul"], isi=artikel["isi"] or "-", sumber=artikel["sumber"],
-                            topik=", ".join(TOPIK), konsep=daftar_konsep(), tak_ada=TAK_ADA),
-              SKEMA, model, suhu=0.5)
+    prompt = PROMPT.format(judul=artikel["judul"], isi=artikel["isi"] or "-", sumber=artikel["sumber"],
+                           topik=", ".join(TOPIK), konsep=daftar_konsep(), tak_ada=TAK_ADA)
+    j = tanya(prompt, SKEMA, model, suhu=0.5)
+    if cacat(j):
+        print("  jawaban berulang, diulang sekali...")
+        j = tanya(prompt + "\n\nPENTING: tiga argumen tiap sisi harus berbeda satu sama lain dan berbeda "
+                  "dari kalimat lensa. Konsep positif, negatif, dan efek sebaiknya berbeda.", SKEMA, model, suhu=0.8)
+    j = bersihkan(j)
 
     def konsep(nama, alasan=""):
         return {"nama": nama, **KONSEP[nama], "alasan": alasan} if nama in KONSEP else None
