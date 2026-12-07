@@ -3,9 +3,9 @@
 Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
 (AI lokal, gratis, offline) menulis untuk tiap berita:
 
-- ringkasan netral
-- **lensa positif**: cara orang optimis/pendukung memandangnya
-- **lensa negatif**: cara orang pesimis/kritis memandangnya
+- ringkasan netral (2-3 kalimat)
+- **lensa positif**: cara orang optimis/pendukung memandangnya (4-5 kalimat + 3 argumen)
+- **lensa negatif**: cara orang pesimis/kritis memandangnya (4-5 kalimat + 3 argumen)
 - skor nada (-1 sampai +1), topik, emosi dominan
 - **efek tak terduga**: akibat lanjutan yang bisa berbalik melawan tujuan (misal penutupan
   lokalisasi membuat prostitusi menyebar diam-diam)

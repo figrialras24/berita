@@ -58,6 +58,8 @@
   .jurnal li { margin-bottom: 4px; }
   .jurnal a { color: inherit; }
   .jurnal .label { display: block; }
+  .argumen { margin: 8px 0 0; padding-left: 18px; }
+  .argumen li { margin-bottom: 3px; }
   .konsep { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--garis); font-size: 13px; }
   .knama { font-weight: 650; font-style: italic; }
   .kkat { margin-left: 6px; font-size: 11px; color: var(--redup); border: 1px solid var(--garis); border-radius: 99px; padding: 0 7px; }
@@ -195,6 +197,11 @@ function daftarJurnal(js) {
     ${esc(j.terbitan)} · dikutip ${j.dikutip}×${j.relevansi ? ` · relevansi ${j.relevansi}/5` : ""}</span></li>`).join("")}</ol>`;
 }
 
+function daftarArgumen(xs) {
+  if (!xs?.length) return "";
+  return `<ul class="argumen">${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+}
+
 function chipKonsep(k) {
   if (!k) return "";
   return `<div class="konsep"><span class="knama">${esc(k.nama)}</span><span class="kkat">${esc(k.kategori)}</span>
@@ -260,8 +267,8 @@ function render() {
       <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.judul)}</a></h3>
       ${an ? `<p class="netral">${esc(an.ringkasan)}</p>
         <div class="lensa">
-          <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}${chipKonsep(an.nalar?.positif)}</div>
-          <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}${chipKonsep(an.nalar?.negatif)}</div>
+          <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}${daftarArgumen(an.argumen_positif)}${chipKonsep(an.nalar?.positif)}</div>
+          <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}${daftarArgumen(an.argumen_negatif)}${chipKonsep(an.nalar?.negatif)}</div>
         </div>${an.nalar ? blokEfek(an.nalar) : ""}${an.ekstrem ? blokEkstrem(an.ekstrem) : ""}${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
       ${a.terkait ? `<details class="terkait"><summary>Liputan terkait (${a.terkait.length})</summary><ul>
         ${a.terkait.map(r => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.judul)}</a>

@@ -48,11 +48,14 @@ SKEMA = {
         "ringkasan": {"type": "string"},
         "topik": {"type": "string", "enum": TOPIK},
         "lensa_positif": {"type": "string"},
+        "argumen_positif": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3},
         "lensa_negatif": {"type": "string"},
+        "argumen_negatif": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3},
         "emosi": {"type": "string"},
         "nada": {"type": "string", "enum": list(NADA)},
     },
-    "required": ["ringkasan", "topik", "lensa_positif", "lensa_negatif", "emosi", "nada"],
+    "required": ["ringkasan", "topik", "lensa_positif", "argumen_positif", "lensa_negatif",
+                 "argumen_negatif", "emosi", "nada"],
 }
 
 PROMPT = """Kamu analis media. Baca berita berikut lalu jawab dalam BAHASA INDONESIA, format JSON.
@@ -66,14 +69,22 @@ Aturan membaca:
 - Judul berawalan "Cek fakta", "Hoaks", atau "[HOAKS]" berarti klaim di dalamnya TIDAK benar; ringkas sebagai bantahan hoaks.
 
 Isi field:
-- ringkasan: 1-2 kalimat netral, apa yang terjadi.
+- ringkasan: 2-3 kalimat netral: apa yang terjadi, siapa yang terlibat, kenapa penting.
 - topik: salah satu dari {topik}
-- lensa_positif: 2-3 kalimat, cara orang yang optimis atau pendukung memandang berita ini: peluang, sisi baik, siapa yang diuntungkan.
-- lensa_negatif: 2-3 kalimat, cara orang yang pesimis atau kritis memandang berita ini: risiko, kekhawatiran, siapa yang dirugikan.
+- lensa_positif: 4-5 kalimat, cara orang yang optimis atau pendukung memandang berita ini: peluang,
+  sisi baik, siapa yang diuntungkan, dan dampak baik jangka panjangnya.
+- argumen_positif: tepat 3 alasan pendukung lensa positif, masing-masing 1 kalimat yang konkret
+  (mekanisme sebab-akibat, bukan slogan).
+- lensa_negatif: 4-5 kalimat, cara orang yang pesimis atau kritis memandang berita ini: risiko,
+  kekhawatiran, siapa yang dirugikan, dan dampak buruk jangka panjangnya.
+- argumen_negatif: tepat 3 alasan pendukung lensa negatif, masing-masing 1 kalimat yang konkret.
 - emosi: satu kata emosi dominan yang dipicu pada pembaca (harapan, cemas, marah, sedih, lega, bangga, takut, bingung, senang, prihatin).
 - nada: nada keseluruhan berita menurut kebanyakan pembaca. Contoh: korban tewas atau perang = "sangat negatif"; kasus korupsi = "negatif"; rapat atau pengumuman rutin = "netral"; kerja sama bisnis = "agak positif"; penemuan medis atau prestasi = "positif"; perdamaian tercapai = "sangat positif".
 
-Kedua lensa wajib diisi walau beritanya jelas baik atau jelas buruk."""
+Kedua lensa wajib diisi walau beritanya jelas baik atau jelas buruk. Dilarang menulis
+"tidak ada dampak negatif" atau "tidak ada sisi positif": selalu cari sudut pandang orang yang
+berpikir sebaliknya (misal untuk kerja sama sponsor: uang mengalir ke luar negeri, konsumen membayar
+biaya iklan). Panjang lensa wajib 4-5 kalimat."""
 
 
 def ambil(url, timeout=20, coba=3):
@@ -322,10 +333,12 @@ SKEMA_DALAM = {
         "peluang_positif": {"type": "string", "enum": PELUANG},
         "ekstrem_negatif": {"type": "string"},
         "peluang_negatif": {"type": "string", "enum": PELUANG},
+        "kunci_positif": {"type": "string"},
+        "kunci_negatif": {"type": "string"},
     },
     "required": ["efek_tak_terduga", "konsep_efek", "konsep_positif", "alasan_positif",
                  "konsep_negatif", "alasan_negatif", "ekstrem_positif", "peluang_positif",
-                 "ekstrem_negatif", "peluang_negatif"],
+                 "ekstrem_negatif", "peluang_negatif", "kunci_positif", "kunci_negatif"],
 }
 
 PROMPT_DALAM = """Kamu pemikir kritis yang tajam. Jawab dalam BAHASA INDONESIA, format JSON.
@@ -339,23 +352,26 @@ Daftar konsep akademis yang boleh dipakai:
 {konsep}
 
 Isi field:
-- efek_tak_terduga: 1-2 kalimat. Akibat lanjutan yang tidak disengaja dan tidak terlihat sekilas,
+- efek_tak_terduga: 3-4 kalimat. Jelaskan rantai sebab-akibatnya langkah demi langkah. Akibat lanjutan yang tidak disengaja dan tidak terlihat sekilas,
   terutama bila kebijakan malah berbalik melawan tujuannya. Contoh: penutupan lokalisasi bisa membuat
   prostitusi menyebar diam-diam ke kos dan aplikasi, sehingga makin sulit diawasi dan diperiksa kesehatannya.
 - konsep_efek: konsep dari daftar yang paling menjelaskan efek itu (contoh tadi: "Balloon effect").
 - konsep_positif: konsep dari daftar yang paling menggambarkan cara berpikir pendukung lensa positif,
   bisa teori yang mendukungnya atau bias/sesat pikir yang mungkin menjebaknya.
-- alasan_positif: 1 kalimat kenapa konsep itu cocok untuk lensa positif berita ini.
+- alasan_positif: 2 kalimat kenapa konsep itu cocok untuk lensa positif berita ini.
 - konsep_negatif: sama, untuk cara berpikir pengkritik lensa negatif.
-- alasan_negatif: 1 kalimat kenapa konsep itu cocok untuk lensa negatif berita ini.
-- ekstrem_positif: 1-2 kalimat, skenario terbaik PALING JAUH, jauh lebih dramatis dari lensa positif.
+- alasan_negatif: 2 kalimat kenapa konsep itu cocok untuk lensa negatif berita ini.
+- ekstrem_positif: 2-3 kalimat, skenario terbaik PALING JAUH, jauh lebih dramatis dari lensa positif.
   Contoh untuk berita pembentukan badan baru: "Badan ini sukses besar dan menjadikan Indonesia
   pemain kelas dunia yang menyaingi negara maju."
 - peluang_positif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
-- ekstrem_negatif: 1-2 kalimat, kecurigaan paling sinis atau skenario terburuk (akal-akalan,
+- ekstrem_negatif: 2-3 kalimat, kecurigaan paling sinis atau skenario terburuk (akal-akalan,
   kepentingan tersembunyi, kegagalan total, krisis berantai). Contoh untuk berita yang sama:
   "Badan ini hanya akal-akalan untuk bagi-bagi jabatan dan memperlebar bisnis kelompok tertentu."
 - peluang_negatif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
+- kunci_positif: kueri pencarian jurnal ilmiah BAHASA INGGRIS 2-4 kata, tanpa koma, tanpa nama orang,
+  tentang isu di balik lensa positif (contoh: "fuel subsidy removal poverty", "US Israel relations").
+- kunci_negatif: sama, untuk lensa negatif.
 
 Aturan: pilih konsep hanya dari daftar; bila tidak ada yang pas, pilih "{tak_ada}".
 Contoh di atas hanya ilustrasi: jangan memilih konsep atau menyalin kalimat contoh kecuali memang
@@ -387,6 +403,7 @@ def pendalaman(artikel, model):
         "konsep_efek": konsep(j["konsep_efek"]),
         "positif": konsep(j["konsep_positif"], j["alasan_positif"]),
         "negatif": konsep(j["konsep_negatif"], j["alasan_negatif"]),
+        "kunci": {"positif": j["kunci_positif"], "negatif": j["kunci_negatif"]},
     }
     return ekstrem, nalar
 
@@ -438,9 +455,11 @@ Jurnal untuk lensa negatif:
 {jurnal_neg}
 
 Isi field:
-- riset_positif: 2-3 kalimat, apa kata jurnal [P1]/[P2] yang relevan dengan lensa positif. Sebut kodenya, misal "[P1] menemukan ...".
-- riset_negatif: 2-3 kalimat, apa kata jurnal [N1]/[N2] yang relevan dengan lensa negatif. Sebut kodenya.
-- kesimpulan: 2-3 kalimat berimbang: lensa mana yang lebih didukung bukti, dan apa yang masih belum pasti.
+- riset_positif: 3-4 kalimat, apa kata jurnal [P1]/[P2] dan bagaimana temuannya mendukung atau
+  melemahkan lensa positif. Sebut kodenya, misal "[P1] menemukan ...".
+- riset_negatif: 3-4 kalimat, sama untuk jurnal [N1]/[N2] dan lensa negatif.
+- kesimpulan: 3-4 kalimat berimbang: lensa mana yang lebih didukung bukti dan kenapa, apa yang masih
+  belum pasti, dan apa yang perlu diamati ke depan.
 
 Aturan:
 - Hanya pakai isi abstrak di atas. Jangan mengarang temuan, angka, negara, atau jurnal lain.
@@ -452,12 +471,16 @@ Aturan:
 
 PROMPT_NILAI = """Berita: {judul}
 Ringkasan: {ringkasan}
-Lensa {sisi}: {lensa}
+Lensa positif: {pos}
+Lensa negatif: {neg}
 
-Kandidat jurnal:
-{daftar}
+Kandidat jurnal untuk lensa positif:
+{daftar_pos}
 
-Beri nilai relevansi tiap jurnal untuk menilai lensa {sisi} berita ini, angka bulat 1-5:
+Kandidat jurnal untuk lensa negatif:
+{daftar_neg}
+
+Beri nilai relevansi tiap jurnal (P untuk lensa positif, N untuk lensa negatif), angka bulat 1-5:
 1 = topik lain sama sekali (hanya kebetulan sama kata, misal "data" di jurnal drone untuk berita data PHK)
 2 = bidang berbeda, hubungannya jauh
 3 = isu yang sama di negara atau konteks lain
@@ -466,19 +489,22 @@ Beri nilai relevansi tiap jurnal untuk menilai lensa {sisi} berita ini, angka bu
 Bersikap ketat. Jawab JSON dengan kunci kode jurnal."""
 
 
-def nilai_relevansi(isi, sisi, lensa, jurnal, model, awalan):
-    """Model menilai relevansi tiap kandidat 1-5; buang yang < 3, sisakan 2 terbaik."""
-    if not jurnal:
-        return []
-    kode = [f"{awalan}{i}" for i in range(1, len(jurnal) + 1)]
+def nilai_relevansi(isi, j_pos, j_neg, model):
+    """Model menilai relevansi semua kandidat 1-5 dalam satu panggilan; buang yang < 3,
+    sisakan 2 terbaik per sisi."""
+    kode = [f"P{i}" for i in range(1, len(j_pos) + 1)] + [f"N{i}" for i in range(1, len(j_neg) + 1)]
+    if not kode:
+        return [], []
     skema = {"type": "object", "properties": {k: {"type": "integer"} for k in kode}, "required": kode}
-    nilai = tanya(PROMPT_NILAI.format(judul=isi["judul"], ringkasan=isi["ringkasan"], sisi=sisi,
-                                      lensa=lensa, daftar=teks_jurnal(jurnal, awalan)),
-                  skema, model, suhu=0.0)
-    for k, j in zip(kode, jurnal):
-        j["relevansi"] = max(1, min(5, int(nilai.get(k, 1))))
-    lolos = sorted((j for j in jurnal if j["relevansi"] >= 3), key=lambda j: -j["relevansi"])
-    return lolos[:2]
+    nilai = tanya(PROMPT_NILAI.format(**isi, daftar_pos=teks_jurnal(j_pos, "P"),
+                                      daftar_neg=teks_jurnal(j_neg, "N")), skema, model, suhu=0.0)
+
+    def saring(jurnal, awalan):
+        for i, j in enumerate(jurnal, 1):
+            j["relevansi"] = max(1, min(5, int(nilai.get(f"{awalan}{i}", 1))))
+        return sorted((j for j in jurnal if j["relevansi"] >= 3), key=lambda j: -j["relevansi"])[:2]
+
+    return saring(j_pos, "P"), saring(j_neg, "N")
 
 
 class KuotaHabis(Exception):
@@ -558,9 +584,13 @@ def riset(artikel, model):
     an = artikel["analisis"]
     isi = dict(judul=artikel["judul"], ringkasan=an["ringkasan"],
                pos=an["lensa_positif"], neg=an["lensa_negatif"])
-    kunci = tanya(PROMPT_KUNCI.format(**isi), SKEMA_KUNCI, model, suhu=0.2)
-    j_pos = nilai_relevansi(isi, "positif", isi["pos"], cari_jurnal(kunci["kunci_positif"], 4), model, "P")
-    j_neg = nilai_relevansi(isi, "negatif", isi["neg"], cari_jurnal(kunci["kunci_negatif"], 4), model, "N")
+    simpanan = (an.get("nalar") or {}).get("kunci")
+    if simpanan:
+        kunci = {"kunci_positif": simpanan["positif"], "kunci_negatif": simpanan["negatif"]}
+    else:
+        kunci = tanya(PROMPT_KUNCI.format(**isi), SKEMA_KUNCI, model, suhu=0.2)
+    j_pos, j_neg = nilai_relevansi(isi, cari_jurnal(kunci["kunci_positif"], 4),
+                                   cari_jurnal(kunci["kunci_negatif"], 4), model)
     if not j_pos and not j_neg:
         kosong = "Tidak ditemukan jurnal yang relevan."
         return {"positif": {"kueri": kunci["kunci_positif"], "teks": kosong, "jurnal": []},
@@ -650,8 +680,10 @@ def main():
     ap.add_argument("--per-sumber", type=int, default=3, help="artikel terbaru per sumber (default 3)")
     ap.add_argument("--model", default=MODEL_DEFAULT, help=f"model Ollama (default {MODEL_DEFAULT})")
     ap.add_argument("--tanpa-ai", action="store_true", help="lewati analisis, hanya ambil berita")
-    ap.add_argument("--riset", type=int, default=6,
-                    help="jumlah berita baru yang dicarikan jurnal ilmiah per run (default 6, 0 = mati)")
+    ap.add_argument("--riset", type=int, default=1000,
+                    help="maksimal berita yang dicarikan jurnal per run (default semua, 0 = mati)")
+    ap.add_argument("--batas-menit", type=int, default=0,
+                    help="berhenti menambah pendalaman/riset setelah N menit, lalu tetap buat dashboard")
     ap.add_argument("--model-riset", default=os.environ.get("BERITA_MODEL_RISET"),
                     help="model Ollama khusus langkah riset (default sama dengan --model)")
     ap.add_argument("--cpu", action="store_true", help="paksa jalan di CPU (bila GPU crash)")
@@ -660,6 +692,12 @@ def main():
 
     global PAKAI_CPU
     PAKAI_CPU = PAKAI_CPU or args.cpu
+    akhir = time.time() + args.batas_menit * 60 if args.batas_menit else None
+
+    def habis_waktu():
+        return akhir is not None and time.time() > akhir
+
+    riset_mati = args.riset <= 0
     DATA.mkdir(exist_ok=True)
     feeds = json.loads((DIR / "feeds.json").read_text(encoding="utf-8"))
 
@@ -679,10 +717,13 @@ def main():
         cek_ollama(args.model)
         if args.riset > 0 and args.model_riset:
             cek_ollama(args.model_riset)
-        baru = [a for a in artikel if a["link"] not in cache]
+        baru = [a for a in artikel if "argumen_positif" not in cache.get(a["link"], {})]
         print(f"Analisis {len(baru)} artikel baru dengan {args.model} "
               f"({len(artikel) - len(baru)} dari cache)...")
         for i, a in enumerate(baru, 1):
+            if habis_waktu():
+                print("  Batas waktu tercapai saat analisis.")
+                break
             mulai = time.time()
             try:
                 cache[a["link"]] = analisis(a, args.model)
@@ -695,34 +736,33 @@ def main():
             a["analisis"] = cache[a["link"]]
 
     if not args.tanpa_ai:
-        calon = [a for a in artikel if "analisis" in a and "nalar" not in a["analisis"]]
-        print(f"Pendalaman (efek tak terduga, konsep, skenario ekstrem) untuk {len(calon)} berita...")
-        for i, a in enumerate(calon, 1):
-            mulai = time.time()
+        # Berita penting diproses tuntas dulu (pendalaman lalu riset), sampai batas waktu.
+        model_dalam = args.model_riset or args.model
+        urut = sorted((a for a in artikel if "analisis" in a), key=prioritas, reverse=True)
+        sisa_riset = args.riset
+        print(f"Pendalaman dan riset untuk {len(urut)} berita (urut prioritas)...")
+        for i, a in enumerate(urut, 1):
+            if habis_waktu():
+                print("  Batas waktu tercapai; sisa berita diproses di run berikutnya.")
+                break
+            an, mulai, langkah = a["analisis"], time.time(), []
             try:
-                a["analisis"]["ekstrem"], a["analisis"]["nalar"] = pendalaman(a, args.model_riset or args.model)
-                cache[a["link"]] = a["analisis"]
-                simpan(CACHE, cache)
-                print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")
-            except Exception as e:
-                print(f"  [{i}/{len(calon)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
-
-    if not args.tanpa_ai and args.riset > 0:
-        calon = sorted((a for a in artikel if "analisis" in a and "riset" not in a["analisis"]),
-                       key=prioritas, reverse=True)[:args.riset]
-        print(f"Riset jurnal untuk {len(calon)} berita...")
-        for i, a in enumerate(calon, 1):
-            mulai = time.time()
-            try:
-                a["analisis"]["riset"] = riset(a, args.model_riset or args.model)
-                cache[a["link"]] = a["analisis"]
-                simpan(CACHE, cache)
-                print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")
+                if "nalar" not in an:
+                    an["ekstrem"], an["nalar"] = pendalaman(a, model_dalam)
+                    langkah.append("dalam")
+                if "riset" not in an and sisa_riset > 0 and not riset_mati:
+                    an["riset"] = riset(a, model_dalam)
+                    sisa_riset -= 1
+                    langkah.append("riset")
             except KuotaHabis as e:
                 print(f"  Riset dihentikan: {e} (jatah gratis habis; isi OPENALEX_KEY).")
-                break
+                riset_mati = True
             except Exception as e:
-                print(f"  [{i}/{len(calon)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
+                print(f"  [{i}/{len(urut)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
+            if langkah:
+                cache[a["link"]] = an
+                simpan(CACHE, cache)
+                print(f"  [{i}/{len(urut)}] {time.time() - mulai:4.0f}s {'+'.join(langkah):<11} {a['judul'][:60]}")
 
     pangkas_cache(cache, {a["link"] for a in artikel})
     simpan(HASIL, artikel)
