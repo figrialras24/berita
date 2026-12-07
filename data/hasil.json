@@ -1,0 +1,460 @@
+[
+ {
+  "judul": "BNPB: Jembatan di Bener Meriah rusak, disiapkan jalur alternatif",
+  "link": "https://www.antaranews.com/berita/5904503/bnpb-jembatan-di-bener-meriah-rusak-disiapkan-jalur-alternatif",
+  "isi": "Badan Nasional Penanggulangan Bencana (BNPB) menyatakan tim petugas gabungan sedang menyiapkan jalur alternatif ...",
+  "waktu": "2026-12-07T10:57:14+00:00",
+  "sumber": "Antara",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "BNPB menyatakan bahwa jembatan di Bener Meriah rusak dan telah menyiapkan jalur alternatif.",
+   "topik": "lainnya",
+   "lensa_positif": "Peluang untuk meningkatkan keamanan dan efisiensi transportasi dapat diambil.",
+   "lensa_negatif": "Risiko kehilangan waktu dan kesempatan bagi pengguna jalan jika jalur alternatif tidak efektif.",
+   "emosi": "cemas",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:00:24.127410+00:00"
+  }
+ },
+ {
+  "judul": "Ratusan warga Palmerah Jakbar terdampak gangguan air PAM Jaya",
+  "link": "https://www.antaranews.com/berita/5904499/ratusan-warga-palmerah-jakbar-terdampak-gangguan-air-pam-jaya",
+  "isi": "Sekitar 500 warga atau 170 kepala keluarga (KK) di RT 4/RW 17, Kecamatan Palmerah, Jakarta Barat (Jakbar), kesulitan ...",
+  "waktu": "2026-12-07T10:56:03+00:00",
+  "sumber": "Antara",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Ratusan warga di Kecamatan Palmerah, Jakarta Barat mengalami gangguan air dari PAM Jaya, menyebabkan kesulitan bagi sekitar 500 warga atau 170 kepala keluarga.",
+   "topik": "lingkungan",
+   "lensa_positif": "Peningkatan kesadaran akan pentingnya pengelolaan air bersih dan sanitasi dapat membawa dampak positif bagi masyarakat.",
+   "lensa_negatif": "Kerugian ekonomi bagi warga yang terkena dampak, terutama bagi mereka yang bergantung pada sumber air yang rusak.",
+   "emosi": "sedih",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:01:08.009963+00:00"
+  }
+ },
+ {
+  "judul": "Neng Eem: Reforma Agraria Harus Jadi Jalan Menghadirkan Keadilan Sosial",
+  "link": "https://news.detik.com/berita/d-8787483/neng-eem-reforma-agraria-harus-jadi-jalan-menghadirkan-keadilan-sosial",
+  "isi": "Ketua Fraksi PKB Neng Eem menyambut positif UU Reforma Agraria. Ia menekankan pentingnya keadilan sosial dan penyelesaian konflik agraria.",
+  "waktu": "2026-12-07T10:54:09+00:00",
+  "sumber": "Detik",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Ketua Fraksi PKB Neng Eem menyambut positif UU Reforma Agraria dan menekankan pentingnya keadilan sosial dan penyelesaian konflik agraria.",
+   "topik": "ekonomi",
+   "lensa_positif": "Peluang reforma agraria untuk mewujudkan kesejahteraan dan keseimbangan sosial bagi petani dan masyarakat luas.",
+   "lensa_negatif": "Risiko penyelewengan kebijakan dan konflik internal yang mungkin timbul dari implementasi UU Reforma Agraria.",
+   "emosi": "harapan",
+   "nada": "netral",
+   "skor": 0.0,
+   "_dianalisis": "2026-12-07T11:01:48.953480+00:00"
+  }
+ },
+ {
+  "judul": "Digiring ke Mobil Tahanan Kejati, Anggota DPRD yang Intimidasi dr Icha Histeris",
+  "link": "https://news.detik.com/berita/d-8787481/digiring-ke-mobil-tahanan-kejati-anggota-dprd-yang-intimidasi-dr-icha-histeris",
+  "isi": "Tiga anggota DPRD Timor Tengah Utara (TTU) dilimpahkan Polda NTT ke Kejati NTT. Mereka adalah tersangka kasus intimidasi terhadap dokter dr. Icha.",
+  "waktu": "2026-12-07T10:49:01+00:00",
+  "sumber": "Detik",
+  "wilayah": "indonesia",
+  "terkait": [
+   {
+    "sumber": "CNN Indonesia",
+    "wilayah": "indonesia",
+    "judul": "Kejati NTT Tahan Tiga Anggota DPRD TTU Kasus Intimidasi Dokter Icha",
+    "link": "https://www.cnnindonesia.com/nasional/20261207170523-12-1435962/kejati-ntt-tahan-tiga-anggota-dprd-ttu-kasus-intimidasi-dokter-icha"
+   }
+  ],
+  "analisis": {
+   "ringkasan": "Tiga anggota DPRD dari NTT ditransfer ke Kejati karena kasus intimidasi terhadap dokter dr. Icha.",
+   "topik": "hukum",
+   "lensa_positif": "Peluang untuk menegakkan hukum dan menghentikan perilaku intimidasi.",
+   "lensa_negatif": "Risiko terhadap hak asasi manusia dan kebebasan berkomentar publik.",
+   "emosi": "sedih",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:02:25.972803+00:00",
+   "riset": {
+    "positif": {
+     "kueri": "medical intimidation accountability",
+     "teks": "[P1] menemukan praktik-praktik praktis untuk deteksi dini perilaku tidak sesuai yang dapat digunakan oleh manajer rumah sakit untuk menurunkan risiko kegagalan medis.",
+     "jurnal": [
+      {
+       "judul": "Health care risk managers' consensus on the management of inappropriate behaviors among hospital staff",
+       "tahun": 2018,
+       "penulis": [
+        "Sahar Ebrahim Zadeh",
+        "Robert Haussmann",
+        "Craig D. Barton"
+       ],
+       "terbitan": "Journal of Healthcare Risk Management",
+       "dikutip": 10,
+       "link": "https://doi.org/10.1002/jhrm.21349"
+      },
+      {
+       "judul": "Improving Security of the Telemedicine System for the Rural People of Bangladesh",
+       "tahun": 2018,
+       "penulis": [
+        "Toufik Ahmed",
+        "Uzzal Kumar Prodhan",
+        "Mohammad Zahidur"
+       ],
+       "terbitan": "International Journal of Advanced Computer Science and Applications",
+       "dikutip": 5,
+       "link": "https://doi.org/10.14569/ijacsa.2018.090152"
+      }
+     ]
+    },
+    "negatif": {
+     "kueri": "human rights freedom of speech",
+     "teks": "[N1] menunjukkan bahwa hak asasi manusia untuk bebas bicara masih dipertanyakan dalam konteks 'hate speech', dan [N2] memaparkan perbedaan antara hak asasi manusia di Indonesia dan di tingkat internasional.",
+     "jurnal": [
+      {
+       "judul": "Freedom of speech and \"hate speech\" - unravelling the jurisprudence of the European Court of Human Rights",
+       "tahun": 2012,
+       "penulis": [
+        "Roger Kiska",
+        "Paul Coleman"
+       ],
+       "terbitan": "International Journal for Religious Freedom",
+       "dikutip": 6,
+       "link": "https://openalex.org/W2989298734"
+      },
+      {
+       "judul": "FREEDOM OF SPEECH IN INDONESIAN PRESS: INTERNATIONAL HUMAN RIGHTS PERSPECTIVE",
+       "tahun": 2016,
+       "penulis": [
+        "Clara Staples"
+       ],
+       "terbitan": "Brawijaya Law Journal",
+       "dikutip": 8,
+       "link": "https://doi.org/10.21776/ub.blj.2016.00301.03"
+      }
+     ]
+    },
+    "kesimpulan": "Riset [P1] lebih didukung bukti, meskipun riset [N1] dan [N2] menunjukkan bahwa masih ada kontroversi tentang hak asasi manusia dalam konteks bebas bicara. Riset [P1] memberikan panduan praktis untuk mengelola perilaku tidak sesuai dalam rumah sakit, sementara riset [N1] dan [N2] menunjukkan bahwa masih ada perdebatan tentang batasan hak asasi manusia dalam konteks bebas bicara."
+   }
+  }
+ },
+ {
+  "judul": "Rapat di DPR, Romo Magnis Tolak Wacana Pilkada Lewat DPRD",
+  "link": "https://www.cnnindonesia.com/nasional/20261207172331-32-1435964/rapat-di-dpr-romo-magnis-tolak-wacana-pilkada-lewat-dprd",
+  "isi": "Dalam rapat bersama DPR, Romo Franz Magnis Suseno menolak wacana pemilihan kepala daerah (Pilkada) melalui DPRD",
+  "waktu": "2026-12-07T10:48:00+00:00",
+  "sumber": "CNN Indonesia",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Dalam rapat DPR, Romo Franz Magnis Suseno menolak wacana Pilkada melalui DPRD.",
+   "topik": "politik",
+   "lensa_positif": "Roma Magnis Suseno menunjukkan komitmen untuk mempertahankan sistem demokrasi yang sudah ada.",
+   "lensa_negatif": "Pilihan kepala daerah melalui DPRD dapat menjadi alternatif yang lebih efisien dan mungkin dianggap sebagai ancaman oleh pihak-pihak tertentu.",
+   "emosi": "sedih",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:03:04.249365+00:00"
+  }
+ },
+ {
+  "judul": "Pelindo One Customer 2026, Perkuat Kemitraan Bisnis dan Integrasi Layanan Kepelabuhanan",
+  "link": "https://nasional.tempo.co/read/2125082/pelindo-one-customer-2026-perkuat-kemitraan-bisnis-dan-integrasi-layanan-kepelabuhanan",
+  "isi": "Pelindo memperkuat kolaborasi strategis dengan pengguna jasa melalui Pelindo One Customer 2026 untuk mengoptimalkan konektivitas, integrasi layanan, dan pertumbuhan bisnis berkelanjutan.",
+  "waktu": "2026-12-06T05:15:07+00:00",
+  "sumber": "Tempo",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Pelindo merancang Pelindo One Customer 2026 untuk memperkuat kemitraan bisnis dan integrasi layanan kepelabuhanan.",
+   "topik": "teknologi",
+   "lensa_positif": "Pelindo One Customer 2026 membuka peluang baru untuk kolaborasi strategis dan integrasi layanan yang efisien.",
+   "lensa_negatif": "Namun, risiko terjadi kegagalan integrasi layanan atau kurangnya dukungan dari pengguna jasa.",
+   "emosi": "harapan",
+   "nada": "agak positif",
+   "skor": 0.25,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ },
+ {
+  "judul": "Pemkot Bogor dan Forkopimda Deklarasikan Komitmen Bersama Jaga Kondusivitas Kota",
+  "link": "https://nasional.tempo.co/read/2125096/pemkot-bogor-dan-forkopimda-deklarasikan-komitmen-bersama-jaga-kondusivitas-kota",
+  "isi": "Pemkot Bogor bersama TNI-Polri dan elemen masyarakat memperkuat komitmen menjaga keamanan, kerukunan, serta persatuan melalui deklarasi bersama untuk mewujudkan Kota Bogor yang aman dan harmonis.",
+  "waktu": "2026-12-05T07:54:00+00:00",
+  "sumber": "Tempo",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Pemkot Bogor bersama TNI-Polri dan elemen masyarakat mengeluarkan deklarasi bersama untuk menjaga keamanan, kerukunan, dan persatuan di Kota Bogor.",
+   "topik": "politik",
+   "lensa_positif": "Peluang untuk menciptakan kota yang aman dan harmonis bagi semua warganya.",
+   "lensa_negatif": "Risiko terjadi konflik atau kekerasan jika komitmen tidak dijalankan dengan baik.",
+   "emosi": "harapan",
+   "nada": "sangat positif",
+   "skor": 1.0,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ },
+ {
+  "judul": "Daftar Tol Berlaku Diskon Tarif 8-42% Saat Nataru, Cek Syarat Berlaku",
+  "link": "https://www.cnbcindonesia.com/news/20261207161913-4-791738/daftar-tol-berlaku-diskon-tarif-8-42-saat-nataru-cek-syarat-berlaku",
+  "isi": "Diskon tarif tol hingga 30% akan berlaku selama libur Natal 2026 dan Tahun Baru 2027. Beberapa ruas tol juga menawarkan diskon tambahan.",
+  "waktu": "2026-12-07T10:50:00+00:00",
+  "sumber": "CNBC Indonesia",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Daftar Tol Berlaku Diskon Tarif 8-42% Saat Natal dan Tahun Baru 2027",
+   "topik": "ekonomi",
+   "lensa_positif": "Diskon akan memberikan keuntungan bagi pengguna tol yang sering menggunakan jalan tersebut.",
+   "lensa_negatif": "Diskon yang terlalu besar bisa mengganggu keuangan negara dan operator tol.",
+   "emosi": "harapan",
+   "nada": "agak positif",
+   "skor": 0.25,
+   "_dianalisis": "2026-12-07T11:03:48.205924+00:00"
+  }
+ },
+ {
+  "judul": "Polri Umumkan Jubir OPM Sebby Sambom Masuk DPO, Ada di Papua Nugini",
+  "link": "https://www.cnbcindonesia.com/news/20261207174210-4-791774/polri-umumkan-jubir-opm-sebby-sambom-masuk-dpo-ada-di-papua-nugini",
+  "isi": "Polri masih mencari dua buron terkait hoax yang memicu kerusuhan di Papua. Dittipidsiber telah menetapkan mereka dalam DPO dan mengeluarkan red notice.",
+  "waktu": "2026-12-07T10:48:30+00:00",
+  "sumber": "CNBC Indonesia",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Polri menetapkan dua orang dalam DPO dan mengeluarkan red notice karena berita palsu yang memicu kekerasan di Papua.",
+   "topik": "konflik",
+   "lensa_positif": "Pemerintah berusaha untuk mencegah dan mengatasi konflik dengan memberikan hukuman kepada pelaku hoax.",
+   "lensa_negatif": "Konflik masih terjadi di Papua dan pihak berwenang masih mencari pelaku lainnya.",
+   "emosi": "cemas",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:04:47.672359+00:00"
+  }
+ },
+ {
+  "judul": "Kemenbud Perkuat Narasi 'Out of Nusantara'",
+  "link": "https://news.republika.co.id/berita/tpo916475/kemenbud-perkuat-narasi-out-of-nusantara",
+  "isi": "JAKARTA -- Kementerian Kebudayaan memperkuat gagasan atau narasi “Out of Nusantara” dalam peringatan 30 tahun penetapan Situs Manusia Purba Sangiran yang menjadi Warisan Dunia UNESCO. “Persis 30 tahun lalu tanggal...",
+  "waktu": "2026-12-07T10:55:54+00:00",
+  "sumber": "Republika",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Kementerian Kebudayaan memperkuat gagasan atau narasi 'Out of Nusantara' dalam peringatan 30 tahun penetapan Situs Manusia Purba Sangiran yang menjadi Warisan Dunia UNESCO.",
+   "topik": "lainnya",
+   "lensa_positif": "Kementerian Kebudayaan berupaya memperkuat citra Indonesia dalam hal warisan dunia.",
+   "lensa_negatif": "Penggunaan uang negara untuk promosi narasi yang tidak langsung berdampak pada pembangunan di lapangan.",
+   "emosi": "prihatin",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:05:51.873172+00:00"
+  }
+ },
+ {
+  "judul": "Satgas PKH Gelar Baksos di Tiga Kabupaten Provinsi Riau",
+  "link": "https://news.republika.co.id/berita/tpo90n484/satgas-pkh-gelar-baksos-di-tiga-kabupaten-provinsi-riau",
+  "isi": "REPUBLIKA.CO.ID, JAKARTA -- Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH) menggelar bakti sosial (baksos) secara serentak di tiga wilayah Provinsi Riau, yaitu Kabupaten Pelalawan, Kuantan Singingi, dan Kampar pada...",
+  "waktu": "2026-12-07T10:55:35+00:00",
+  "sumber": "Republika",
+  "wilayah": "indonesia",
+  "analisis": {
+   "ringkasan": "Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH) menggelar bakti sosial (baksos) di tiga kabupaten di Provinsi Riau.",
+   "topik": "lingkungan",
+   "lensa_positif": "Baksos ini membantu masyarakat dalam memperbaiki dan menjaga lingkungan di wilayah yang dikawasakan.",
+   "lensa_negatif": "Namun, baksos ini juga bisa menjadi sarana untuk mempromosikan kebijakan pemerintah dalam mengawasi dan mengatur kawasan hutan.",
+   "emosi": "harapan",
+   "nada": "netral",
+   "skor": 0.0,
+   "_dianalisis": "2026-12-07T11:06:58.782653+00:00"
+  }
+ },
+ {
+  "judul": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+  "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+  "isi": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+  "waktu": "2026-12-07T10:49:32+00:00",
+  "sumber": "BBC World",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Pilot pesawat jet F-16 ASIA berhasil meluncurkan evakuasi setelah terkena tembakan yang tidak sengaja dari pesawat lain AS.",
+   "topik": "konflik",
+   "lensa_positif": "Peluang untuk penyelesaian konflik melalui komunikasi dan koordinasi yang lebih baik antara negara-negara.",
+   "lensa_negatif": "Risiko terjadi kesalahan serupa di masa depan dan konflik yang belum terjadi.",
+   "emosi": "sedih",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T11:07:53.374946+00:00"
+  }
+ },
+ {
+  "judul": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+  "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+  "isi": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+  "waktu": "2026-12-07T10:27:14+00:00",
+  "sumber": "BBC World",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Pakistan menuduh agensi keuangan keamanan India terlibat dalam serangan terhadap tambang tembaga yang menewaskan delapan orang.",
+   "topik": "konflik",
+   "lensa_positif": "Peluang untuk memahami sebab dan akar dari konflik antara Pakistan dan India dapat ditemukan dalam serangan tersebut.",
+   "lensa_negatif": "Risiko penyebaran kebencian dan konflik yang lebih besar antara dua negara yang sudah berada dalam kondisi yang tidak damai.",
+   "emosi": "sedih",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ },
+ {
+  "judul": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+  "link": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
+  "isi": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul.",
+  "waktu": "2026-12-07T10:29:01+00:00",
+  "sumber": "Al Jazeera",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Pemerintah Thailand dipertanyakan dalam sidang parlemen.",
+   "topik": "politik",
+   "lensa_positif": "Peluang untuk memperbaiki sistem pemerintahan dan menghindari kegagalan pemerintahan.",
+   "lensa_negatif": "Krisis politik dapat berpotensi memperburuk situasi sosial dan ekonomi Thailand.",
+   "emosi": "khawatir",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T10:54:57.326249+00:00"
+  }
+ },
+ {
+  "judul": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
+  "link": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+  "isi": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
+  "waktu": "2026-12-07T10:19:08+00:00",
+  "sumber": "Al Jazeera",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Gadi Eisenkot, mantan Komandan Besar Israel, mungkin akan menggawangi koalisi baru Israel yang sangat lemah.",
+   "topik": "politik",
+   "lensa_positif": "Peluang bagi Israel untuk mencapai kesepakatan politik yang stabil.",
+   "lensa_negatif": "Krisis stabilitas politik yang mungkin mengancam kedaulatan Israel.",
+   "emosi": "cemas",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T10:55:33.957921+00:00"
+  }
+ },
+ {
+  "judul": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
+  "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+  "isi": "Ukrainian president in London for International Crimea Platform’s annual parliamentary summit Zelenskyy says in Russia there are now more people opposed to the war. That is a historic shift, he says. We are dealing with something truly monstrous … The Russians seem to have amputated their own conscience, and there is no crime they will not commit if they think they can get away with it. Continue reading...",
+  "waktu": "2026-12-07T10:44:34+00:00",
+  "sumber": "The Guardian",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Volodymyr Zelenskyy datang ke London untuk pertemuan International Crimea Platform's annual parliamentary summit. Andy Burnham menyambut kemenangan UK dalam kesepakatan perdagangan dengan Swiss.",
+   "topik": "ekonomi",
+   "lensa_positif": "Kesepakatan ini akan membuka peluang baru bagi UK dalam ekspor layanan ke Swiss.",
+   "lensa_negatif": "Namun, ada risiko jika kesepakatan ini tidak berjalan lancar atau terjadi perubahan politik di Swiss.",
+   "emosi": "harapan",
+   "nada": "agak positif",
+   "skor": 0.25,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ },
+ {
+  "judul": "Eisenkot government would be a chance for US to ‘readjust’ relationship with Israel, says Schumer – live",
+  "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+  "isi": "Incoming US Senate majority leader says Netanyahu has ‘hurt Israel’ as Knesset confidence vote on Eisenkot government looms Iran’s foreign ministry spokesperson, Esmail Baghaei , has been speaking at his regular press briefing in Tehran. Here are some of his noteworthy lines from the conference: A change in the Israeli government would not make any difference to Iran. The US is mistaken for thinking that adding “a few individuals and companies” to their sanction list will create leverage in what they are framing as negotiations. Washington “must find a way out” of the damaging quagmire it has ",
+  "waktu": "2026-12-07T10:36:26+00:00",
+  "sumber": "The Guardian",
+  "wilayah": "global",
+  "terkait": [
+   {
+    "sumber": "NPR World",
+    "wilayah": "global",
+    "judul": "Israel's Gadi Eisenkot announces formation of government",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+   },
+   {
+    "sumber": "NYT World",
+    "wilayah": "global",
+    "judul": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+    "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+   }
+  ],
+  "analisis": {
+   "ringkasan": "Pengunduran diri Netanyahu dan formasi baru dari Gadi Eisenkot menimbulkan kontroversi antara Israel dan Amerika Serikat.",
+   "topik": "politik",
+   "lensa_positif": "Peluang untuk membangun kembali hubungan diplomatik antara Israel dan Amerika Serikat.",
+   "lensa_negatif": "Krisis yang mungkin timbul dari keputusan Eisenkot untuk membentuk pemerintan baru.",
+   "emosi": "cemas",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00",
+   "riset": {
+    "positif": {
+     "kueri": "US-Israel relations, new coalition government",
+     "teks": "[P1] menemukan bahwa dalam konteks geopolitik, Rusia dan China, meskipun mereka memiliki kebijakan keamanan yang berbeda, tetap mendukung Iran.",
+     "jurnal": [
+      {
+       "judul": "Russian and Chinese Support for Tehran",
+       "tahun": 2010,
+       "penulis": [
+        "George L. Simpson"
+       ],
+       "terbitan": "Middle East Quarterly",
+       "dikutip": 10,
+       "link": "https://openalex.org/W168358804"
+      },
+      {
+       "judul": "Religion and Geopolitics",
+       "tahun": 2006,
+       "penulis": [
+        "John A. Agnew"
+       ],
+       "terbitan": "Geopolitics",
+       "dikutip": 112,
+       "link": "https://doi.org/10.1080/14650040600598619"
+      }
+     ]
+    },
+    "negatif": {
+     "kueri": "Netanyahu resignation, Eisenkot government instability",
+     "teks": "Riset yang ditemukan kurang relevan",
+     "jurnal": []
+    },
+    "kesimpulan": "Lensa positif lebih didukung oleh bukti, meskipun beberapa aspek masih memerlukan lebih banyak studi untuk memastikan kebenarannya."
+   }
+  }
+ },
+ {
+  "judul": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+  "isi": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+  "waktu": "2026-12-06T22:49:03+00:00",
+  "sumber": "NPR World",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Setelah Assad jatuh, masyarakat minoritas di daerah pantai Syria mengingatkan orang-orang yang telah tewas dalam konflik dan bertanya-tanya tentang tempat mereka di dalam negeri yang baru.",
+   "topik": "konflik",
+   "lensa_positif": "Meskipun situasi sulit, ada harapan bahwa masyarakat akan dapat beradaptasi dengan perubahan.",
+   "lensa_negatif": "Masyarakat masih merasa takut dan tidak yakin tentang masa depan mereka.",
+   "emosi": "cemas",
+   "nada": "negatif",
+   "skor": -0.5,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ },
+ {
+  "judul": "Is There Life Beyond Earth?",
+  "link": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
+  "isi": "Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.",
+  "waktu": "2026-12-07T10:00:17+00:00",
+  "sumber": "NYT World",
+  "wilayah": "global",
+  "analisis": {
+   "ringkasan": "Berita ini membahas kemungkinan keberadaan kehidup di luar Bumi, tetapi menekankan untuk tidak terlalu berharap.",
+   "topik": "teknologi",
+   "lensa_positif": "Berita ini memberikan panduan tentang apa yang dapat dan tidak dapat diharapkan dari penemuan kehidupan di luar Bumi.",
+   "lensa_negatif": "Namun, berita ini juga dapat dianggap sebagai pengecualian atau penolakan terhadap penemuan kehidupan di luar Bumi.",
+   "emosi": "harapan",
+   "nada": "netral",
+   "skor": 0.0,
+   "_dianalisis": "2026-12-07T10:58:40.204395+00:00"
+  }
+ }
+]

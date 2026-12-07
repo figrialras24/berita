@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Dunia Memandang Berita</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --kartu: #ffffff; --teks: #1d1d1b; --redup: #6b6a64; --garis: #e3e1da;
+    --pos: #1f7a52; --pos-bg: #e8f4ee; --neg: #b3401c; --neg-bg: #fbece6; --net: #8a8778;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --kartu: #201f1d; --teks: #ecebe6; --redup: #a3a198; --garis: #34332f;
+      --pos: #5cc391; --pos-bg: #18291f; --neg: #f08a63; --neg-bg: #33201a; --net: #8f8c80;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--teks);
+         font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wadah { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+  header h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; color: var(--redup); font-size: 13px; }
+  h2 { font-size: 15px; margin: 0 0 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--redup); }
+  .ringkas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+  .panel { background: var(--kartu); border: 1px solid var(--garis); border-radius: 10px; padding: 18px; }
+  .angka { font-size: 40px; font-weight: 650; line-height: 1; }
+  .label { color: var(--redup); font-size: 13px; }
+  .bar-baris { display: grid; grid-template-columns: 92px 1fr 44px; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+  .bar { position: relative; height: 10px; background: var(--bg); border-radius: 5px; }
+  .bar::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--garis); }
+  .bar i { position: absolute; top: 0; bottom: 0; border-radius: 5px; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  svg text { fill: var(--redup); font-size: 11px; }
+  .saring { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 18px; align-items: center; }
+  select, input { font: inherit; padding: 7px 10px; border: 1px solid var(--garis); border-radius: 8px;
+                  background: var(--kartu); color: var(--teks); }
+  input[type=search] { flex: 1; min-width: 180px; }
+  input[type=checkbox] { padding: 0; margin-right: 4px; }
+  select:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--pos); outline-offset: 2px; }
+  .daftar { display: grid; gap: 14px; }
+  .kartu { background: var(--kartu); border: 1px solid var(--garis); border-radius: 10px; padding: 18px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--redup); align-items: center; }
+  .chip { border: 1px solid var(--garis); border-radius: 99px; padding: 1px 9px; }
+  .kartu h3 { margin: 8px 0 6px; font-size: 17px; line-height: 1.35; }
+  .kartu h3 a { color: inherit; text-decoration: none; }
+  .kartu h3 a:hover { text-decoration: underline; }
+  .netral { color: var(--redup); margin: 0 0 12px; }
+  .lensa { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 680px) { .lensa { grid-template-columns: 1fr; } }
+  .lensa div { border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+  .lensa b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+  .lp { background: var(--pos-bg); } .lp b { color: var(--pos); }
+  .ln { background: var(--neg-bg); } .ln b { color: var(--neg); }
+  .skor { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .riset { margin-top: 12px; }
+  .jurnal { margin: 8px 0 0; padding-left: 18px; font-size: 13px; }
+  .jurnal li { margin-bottom: 4px; }
+  .jurnal a { color: inherit; }
+  .jurnal .label { display: block; }
+  .kesimpulan { margin-top: 12px; border: 1px solid var(--garis); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+  .kesimpulan b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; color: var(--redup); }
+  .terkait { margin-top: 12px; font-size: 13px; }
+  .terkait summary { cursor: pointer; color: var(--redup); }
+  .terkait ul { margin: 6px 0 0; padding-left: 18px; }
+  .terkait a { color: inherit; }
+  .kosong { color: var(--redup); text-align: center; padding: 40px; }
+</style>
+</head>
+<body>
+<div class="wadah">
+  <header>
+    <h1>Cara Dunia Memandang Berita</h1>
+    <p id="info"></p>
+  </header>
+
+  <section class="ringkas">
+    <div class="panel">
+      <h2>Suasana hari ini</h2>
+      <div class="angka" id="skorTotal">–</div>
+      <div class="label" id="skorLabel"></div>
+      <div style="margin-top:14px" id="wilayah"></div>
+    </div>
+    <div class="panel">
+      <h2>Per topik</h2>
+      <div id="topik"></div>
+    </div>
+    <div class="panel">
+      <h2>Tren harian</h2>
+      <div id="tren"></div>
+    </div>
+  </section>
+
+  <div class="saring">
+    <select id="fWilayah" aria-label="Wilayah">
+      <option value="">Semua wilayah</option>
+      <option value="indonesia">Indonesia</option>
+      <option value="global">Global</option>
+    </select>
+    <select id="fTopik" aria-label="Topik"><option value="">Semua topik</option></select>
+    <label class="label"><input type="checkbox" id="fRiset"> Hanya yang ada riset</label>
+    <select id="fNada" aria-label="Nada">
+      <option value="">Semua nada</option>
+      <option value="pos">Cenderung positif</option>
+      <option value="net">Netral</option>
+      <option value="neg">Cenderung negatif</option>
+    </select>
+    <input id="fCari" type="search" placeholder="Cari judul atau isi…" aria-label="Cari">
+  </div>
+  <div class="daftar" id="daftar"></div>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const warna = v => v > 0.15 ? "var(--pos)" : v < -0.15 ? "var(--neg)" : "var(--net)";
+const fmt = v => v == null ? "–" : (v > 0 ? "+" : "") + v.toFixed(2);
+const nada = v => v > 0.15 ? "pos" : v < -0.15 ? "neg" : "net";
+const kataNada = v => v == null ? "belum dianalisis" : v > 0.4 ? "optimis" : v > 0.15 ? "agak optimis"
+  : v < -0.4 ? "pesimis" : v < -0.15 ? "agak pesimis" : "netral";
+
+function bar(label, v, n) {
+  const lebar = Math.abs(v) * 50, kiri = v < 0 ? 50 - lebar : 50;
+  return `<div class="bar-baris"><span>${esc(label)}${n ? ` <span class="label">(${n})</span>` : ""}</span>
+    <div class="bar"><i style="left:${kiri}%;width:${lebar}%;background:${warna(v)}"></i></div>
+    <span class="num" style="color:${warna(v)}">${fmt(v)}</span></div>`;
+}
+
+function rata(xs) { return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null; }
+
+const artikel = DATA.artikel;
+const ada = artikel.filter(a => a.analisis);
+$("info").textContent = `Diperbarui ${DATA.dibuat} · ${artikel.length} artikel · ${ada.length} dianalisis dengan ${DATA.model}`;
+
+const total = rata(ada.map(a => a.analisis.skor));
+$("skorTotal").textContent = fmt(total);
+$("skorTotal").style.color = total == null ? "" : warna(total);
+$("skorLabel").textContent = `Skala −1 (pesimis) sampai +1 (optimis) · ${kataNada(total)}`;
+
+const kelompok = kunci => {
+  const g = {};
+  ada.forEach(a => (g[kunci(a)] ??= []).push(a.analisis.skor));
+  return Object.entries(g).map(([k, v]) => [k, rata(v), v.length]).sort((a, b) => b[1] - a[1]);
+};
+$("wilayah").innerHTML = kelompok(a => a.wilayah).map(([k, v, n]) => bar(k === "indonesia" ? "Indonesia" : "Global", v, n)).join("");
+const topik = kelompok(a => a.analisis.topik);
+$("topik").innerHTML = topik.length ? topik.map(([k, v, n]) => bar(k, v, n)).join("") : '<p class="label">Belum ada analisis.</p>';
+topik.forEach(([k]) => $("fTopik").insertAdjacentHTML("beforeend", `<option>${esc(k)}</option>`));
+
+(function tren() {
+  const hari = Object.keys(DATA.riwayat).sort().slice(-30).filter(h => DATA.riwayat[h].semua != null);
+  if (hari.length < 2) { $("tren").innerHTML = '<p class="label">Tren muncul setelah bot dijalankan di 2 hari berbeda.</p>'; return; }
+  const W = 300, H = 120, p = 18;
+  const x = i => p + i * (W - 2 * p) / (hari.length - 1);
+  const y = v => H / 2 - v * (H / 2 - p);
+  const titik = hari.map((h, i) => `${x(i)},${y(DATA.riwayat[h].semua)}`).join(" ");
+  $("tren").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Tren suasana harian">
+    <line x1="${p}" x2="${W - p}" y1="${H / 2}" y2="${H / 2}" stroke="var(--garis)"/>
+    <polyline points="${titik}" fill="none" stroke="var(--teks)" stroke-width="1.5"/>
+    ${hari.map((h, i) => `<circle cx="${x(i)}" cy="${y(DATA.riwayat[h].semua)}" r="3" fill="${warna(DATA.riwayat[h].semua)}"><title>${h}: ${fmt(DATA.riwayat[h].semua)}</title></circle>`).join("")}
+    <text x="${p}" y="${H - 2}">${hari[0]}</text><text x="${W - p}" y="${H - 2}" text-anchor="end">${hari.at(-1)}</text>
+  </svg>`;
+})();
+
+function waktu(iso) {
+  if (!iso) return "";
+  return new Date(iso).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+}
+
+function daftarJurnal(js) {
+  if (!js.length) return '<p class="label">Tidak ada jurnal ditemukan.</p>';
+  return `<ol class="jurnal">${js.map(j => `<li><a href="${esc(j.link)}" target="_blank" rel="noopener">${esc(j.judul)}</a>
+    <span class="label">${esc(j.penulis.slice(0, 2).join(", "))}${j.penulis.length > 2 ? " dkk." : ""} (${j.tahun}).
+    ${esc(j.terbitan)} · dikutip ${j.dikutip}×</span></li>`).join("")}</ol>`;
+}
+
+function blokRiset(r) {
+  return `<div class="riset">
+    <div class="lensa">
+      <div class="lp"><b>Apa kata riset</b>${esc(r.positif.teks)}${daftarJurnal(r.positif.jurnal)}</div>
+      <div class="ln"><b>Apa kata riset</b>${esc(r.negatif.teks)}${daftarJurnal(r.negatif.jurnal)}</div>
+    </div>
+    <div class="kesimpulan"><b>Kesimpulan</b>${esc(r.kesimpulan)}</div>
+  </div>`;
+}
+
+function render() {
+  const w = $("fWilayah").value, t = $("fTopik").value, n = $("fNada").value, q = $("fCari").value.toLowerCase();
+  const hasil = artikel.filter(a =>
+    (!w || a.wilayah === w) &&
+    (!t || a.analisis?.topik === t) &&
+    (!n || (a.analisis && nada(a.analisis.skor) === n)) &&
+    (!$("fRiset").checked || a.analisis?.riset) &&
+    (!q || (a.judul + " " + a.isi).toLowerCase().includes(q)));
+  $("daftar").innerHTML = hasil.length ? hasil.map(a => {
+    const an = a.analisis;
+    return `<article class="kartu">
+      <div class="meta">
+        <span>${esc(a.sumber)}</span><span>·</span><span>${a.wilayah === "indonesia" ? "Indonesia" : "Global"}</span>
+        <span>·</span><span>${waktu(a.waktu)}</span>
+        ${an ? `<span class="chip">${esc(an.topik)}</span><span class="chip">${esc(an.emosi)}</span>
+        <span class="skor" style="color:${warna(an.skor)}">${fmt(an.skor)}</span>` : ""}
+      </div>
+      <h3><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.judul)}</a></h3>
+      ${an ? `<p class="netral">${esc(an.ringkasan)}</p>
+        <div class="lensa">
+          <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}</div>
+          <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}</div>
+        </div>${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
+      ${a.terkait ? `<details class="terkait"><summary>Liputan terkait (${a.terkait.length})</summary><ul>
+        ${a.terkait.map(r => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.judul)}</a>
+          <span class="label">· ${esc(r.sumber)}, ${r.wilayah === "indonesia" ? "Indonesia" : "Global"}</span></li>`).join("")}
+      </ul></details>` : ""}
+    </article>`;
+  }).join("") : '<p class="kosong">Tidak ada berita yang cocok dengan saringan.</p>';
+}
+["fWilayah", "fTopik", "fNada", "fCari", "fRiset"].forEach(id => $(id).addEventListener("input", render));
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[
+  {"nama": "Antara", "url": "https://www.antaranews.com/rss/terkini.xml", "wilayah": "indonesia"},
+  {"nama": "Detik", "url": "https://news.detik.com/berita/rss", "wilayah": "indonesia"},
+  {"nama": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/rss", "wilayah": "indonesia"},
+  {"nama": "Tempo", "url": "https://rss.tempo.co/nasional", "wilayah": "indonesia"},
+  {"nama": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/rss", "wilayah": "indonesia"},
+  {"nama": "Republika", "url": "https://www.republika.co.id/rss", "wilayah": "indonesia"},
+  {"nama": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "wilayah": "global"},
+  {"nama": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "wilayah": "global"},
+  {"nama": "The Guardian", "url": "https://www.theguardian.com/world/rss", "wilayah": "global"},
+  {"nama": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml", "wilayah": "global"},
+  {"nama": "NYT World", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "wilayah": "global"}
+]

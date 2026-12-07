@@ -1,0 +1,57 @@
+# Bot Berita Dua Sudut Pandang
+
+Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
+(AI lokal, gratis, offline) menulis untuk tiap berita:
+
+- ringkasan netral
+- **lensa positif**: cara orang optimis/pendukung memandangnya
+- **lensa negatif**: cara orang pesimis/kritis memandangnya
+- skor nada (-1 sampai +1), topik, emosi dominan
+- untuk beberapa berita teratas: **apa kata riset** per lensa (jurnal ilmiah dari
+  [OpenAlex](https://openalex.org), judul/penulis/DOI asli dari database) dan **kesimpulan** berimbang
+
+Hasilnya `dashboard.html`: suasana hari ini, Indonesia vs global, per topik,
+tren harian, dan saringan wilayah/topik/nada.
+
+## Persiapan (sekali)
+
+1. Pasang Ollama: `winget install Ollama.Ollama` (atau dari ollama.com).
+2. Unduh model: `ollama pull qwen2.5:3b` (sekitar 1,9 GB).
+
+Python 3.9+ saja, tanpa paket tambahan.
+
+## Pakai
+
+```
+python bot.py --buka                 # ambil, analisis, buka dashboard
+python bot.py --per-sumber 5         # lebih banyak berita per sumber
+python bot.py --model qwen2.5:7b     # model lebih pintar, lebih lambat
+python bot.py --tanpa-ai             # hanya ambil berita
+python bot.py --cpu                  # paksa CPU (otomatis bila GPU crash)
+python bot.py --riset 10             # jumlah berita yang dicarikan jurnal (0 = mati)
+```
+
+Di laptop ini GPU (driver NVIDIA lama) membuat Ollama crash, jadi bot jalan di CPU:
+sekitar 45 detik per berita.
+
+Hasil analisis disimpan di `data/cache.json`, jadi berita yang sama tidak
+dianalisis ulang. `data/riwayat.json` mencatat suasana per hari untuk grafik tren.
+
+Tambah/hapus sumber di `feeds.json` (`wilayah`: `indonesia` atau `global`).
+
+## Riset jurnal
+
+Ringkasan riset ditulis model AI kecil dari abstrak, jadi bisa keliru menafsirkan.
+Klik judul jurnal untuk membaca aslinya. Tanpa key, OpenAlex memberi jatah sekitar
+100 pencarian per hari per alamat IP. Untuk jatah sendiri, daftar gratis di
+https://openalex.org/settings/api lalu isi env `OPENALEX_KEY` (lokal) atau secret
+`OPENALEX_KEY` di GitHub.
+
+## Jalan otomatis di cloud (tanpa PC)
+
+`.github/workflows/berita.yml` menjalankan bot di GitHub Actions tiap hari pukul
+06:00 WIB, menyimpan `data/` kembali ke repo (untuk grafik tren), lalu menerbitkan
+dashboard ke GitHub Pages. Bisa dibuka dari HP kapan saja.
+Jalankan manual: tab **Actions** > **Berita harian** > **Run workflow**.
+
+Bila bot juga dijalankan di PC, jalankan `git pull` dulu agar data tidak bentrok.
