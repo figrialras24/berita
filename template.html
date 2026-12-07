@@ -58,6 +58,12 @@
   .jurnal li { margin-bottom: 4px; }
   .jurnal a { color: inherit; }
   .jurnal .label { display: block; }
+  .ekstrem { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  @media (max-width: 680px) { .ekstrem { grid-template-columns: 1fr; } }
+  .ekstrem div { border-radius: 8px; padding: 10px 14px; font-size: 14px; border: 1px dashed var(--garis); }
+  .ekstrem b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+  .ep b { color: var(--pos); } .en b { color: var(--neg); }
+  .peluang { display: inline-block; margin-top: 6px; font-size: 12px; color: var(--redup); border: 1px solid var(--garis); border-radius: 99px; padding: 0 8px; }
   .kesimpulan { margin-top: 12px; border: 1px solid var(--garis); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
   .kesimpulan b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; color: var(--redup); }
   .terkait { margin-top: 12px; font-size: 13px; }
@@ -172,7 +178,16 @@ function daftarJurnal(js) {
   if (!js.length) return '<p class="label">Tidak ada jurnal ditemukan.</p>';
   return `<ol class="jurnal">${js.map(j => `<li><a href="${esc(j.link)}" target="_blank" rel="noopener">${esc(j.judul)}</a>
     <span class="label">${esc(j.penulis.slice(0, 2).join(", "))}${j.penulis.length > 2 ? " dkk." : ""} (${j.tahun}).
-    ${esc(j.terbitan)} · dikutip ${j.dikutip}×</span></li>`).join("")}</ol>`;
+    ${esc(j.terbitan)} · dikutip ${j.dikutip}×${j.relevansi ? ` · relevansi ${j.relevansi}/5` : ""}</span></li>`).join("")}</ol>`;
+}
+
+function blokEkstrem(e) {
+  return `<div class="ekstrem">
+    <div class="ep"><b>Kemungkinan paling ekstrem (+)</b>${esc(e.ekstrem_positif)}
+      <span class="peluang">peluang: ${esc(e.peluang_positif)}</span></div>
+    <div class="en"><b>Kemungkinan paling ekstrem (−)</b>${esc(e.ekstrem_negatif)}
+      <span class="peluang">peluang: ${esc(e.peluang_negatif)}</span></div>
+  </div>`;
 }
 
 function blokRiset(r) {
@@ -207,7 +222,7 @@ function render() {
         <div class="lensa">
           <div class="lp"><b>Lensa positif</b>${esc(an.lensa_positif)}</div>
           <div class="ln"><b>Lensa negatif</b>${esc(an.lensa_negatif)}</div>
-        </div>${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
+        </div>${an.ekstrem ? blokEkstrem(an.ekstrem) : ""}${an.riset ? blokRiset(an.riset) : ""}` : `<p class="netral">${esc(a.isi)}</p>`}
       ${a.terkait ? `<details class="terkait"><summary>Liputan terkait (${a.terkait.length})</summary><ul>
         ${a.terkait.map(r => `<li><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.judul)}</a>
           <span class="label">· ${esc(r.sumber)}, ${r.wilayah === "indonesia" ? "Indonesia" : "Global"}</span></li>`).join("")}

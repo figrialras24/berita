@@ -7,6 +7,8 @@ Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
 - **lensa positif**: cara orang optimis/pendukung memandangnya
 - **lensa negatif**: cara orang pesimis/kritis memandangnya
 - skor nada (-1 sampai +1), topik, emosi dominan
+- **kemungkinan paling ekstrem** ke dua arah (skenario terbaik paling jauh dan kecurigaan
+  paling sinis) beserta perkiraan peluangnya; ini spekulasi, bukan fakta
 - untuk beberapa berita teratas: **apa kata riset** per lensa (jurnal ilmiah dari
   [OpenAlex](https://openalex.org), judul/penulis/DOI asli dari database) dan **kesimpulan** berimbang
 
@@ -41,6 +43,7 @@ Tambah/hapus sumber di `feeds.json` (`wilayah`: `indonesia` atau `global`).
 
 ## Riset jurnal
 
+Tiap kandidat jurnal dinilai relevansinya 1-5 oleh model; yang di bawah 3 dibuang.
 Ringkasan riset ditulis model AI kecil dari abstrak, jadi bisa keliru menafsirkan.
 Klik judul jurnal untuk membaca aslinya. Tanpa key, OpenAlex memberi jatah sekitar
 100 pencarian per hari per alamat IP. Untuk jatah sendiri, daftar gratis di

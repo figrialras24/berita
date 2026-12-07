@@ -227,6 +227,56 @@ def analisis(artikel, model):
     return jawab
 
 
+# ---------- Skenario ekstrem ----------
+
+PELUANG = ["sangat kecil", "kecil", "sedang", "besar"]
+
+SKEMA_EKSTREM = {
+    "type": "object",
+    "properties": {
+        "ekstrem_positif": {"type": "string"},
+        "peluang_positif": {"type": "string", "enum": PELUANG},
+        "ekstrem_negatif": {"type": "string"},
+        "peluang_negatif": {"type": "string", "enum": PELUANG},
+    },
+    "required": ["ekstrem_positif", "peluang_positif", "ekstrem_negatif", "peluang_negatif"],
+}
+
+PROMPT_EKSTREM = """Berita: {judul}
+Ringkasan: {ringkasan}
+Lensa positif: {pos}
+Lensa negatif: {neg}
+
+Bayangkan dua kemungkinan PALING EKSTREM dari berita ini: dorong sampai ujung paling jauh.
+Harus JAUH lebih dramatis daripada kedua lensa di atas; jangan mengulang lensa.
+Boleh berlebihan dan spekulatif, tapi harus ada alur logis dari berita. Jawab dalam BAHASA INDONESIA, format JSON.
+
+- ekstrem_positif: 1-2 kalimat, skenario terbaik paling jauh yang mungkin terjadi.
+  Contoh untuk berita pembentukan badan baru: "Badan ini sukses besar dan menjadikan Indonesia
+  pemain kelas dunia yang menyaingi negara maju."
+- peluang_positif: seberapa mungkin skenario itu terjadi (sangat kecil, kecil, sedang, besar).
+- ekstrem_negatif: 1-2 kalimat, kecurigaan paling sinis atau skenario terburuk (misal akal-akalan,
+  kepentingan tersembunyi, kegagalan total, krisis berantai).
+  Contoh untuk berita yang sama: "Badan ini hanya akal-akalan untuk bagi-bagi jabatan dan memperlebar
+  bisnis kelompok tertentu."
+- peluang_negatif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
+
+Aturan: tulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta. Jangan menuduh
+orang yang disebut namanya; sebut institusi atau "pihak tertentu". Peluang harus jujur:
+skenario yang sangat jauh diberi "sangat kecil"."""
+
+
+def ekstrem(artikel, model):
+    an = artikel["analisis"]
+    jawab = tanya(PROMPT_EKSTREM.format(judul=artikel["judul"], ringkasan=an["ringkasan"],
+                                        pos=an["lensa_positif"], neg=an["lensa_negatif"]),
+                  SKEMA_EKSTREM, model, suhu=0.7)
+    for k in ("peluang_positif", "peluang_negatif"):
+        if jawab.get(k) not in PELUANG:
+            jawab[k] = "kecil"
+    return jawab
+
+
 # ---------- Riset jurnal (OpenAlex) ----------
 
 OPENALEX_KEY = os.environ.get("OPENALEX_KEY", "")
@@ -282,7 +332,39 @@ Aturan:
 - Hanya pakai isi abstrak di atas. Jangan mengarang temuan, angka, negara, atau jurnal lain.
 - Bila jurnal membahas negara atau kasus lain, sebut itu ("Studi di Rwanda ...") dan jangan menulisnya seolah tentang berita ini.
 - Bila jurnal tidak relevan dengan beritanya, tulis terus terang "Riset yang ditemukan kurang relevan".
-- Kesimpulan tidak boleh lebih yakin daripada buktinya. Bila jurnal kurang relevan, katakan bukti belum cukup."""
+- Kesimpulan tidak boleh lebih yakin daripada buktinya. Bila jurnal kurang relevan, katakan bukti belum cukup.
+- Timbang kedua sisi setara. Jangan otomatis memilih lensa positif; pilih sisi yang jurnalnya lebih relevan dan temuannya lebih kuat."""
+
+
+PROMPT_NILAI = """Berita: {judul}
+Ringkasan: {ringkasan}
+Lensa {sisi}: {lensa}
+
+Kandidat jurnal:
+{daftar}
+
+Beri nilai relevansi tiap jurnal untuk menilai lensa {sisi} berita ini, angka bulat 1-5:
+1 = topik lain sama sekali (hanya kebetulan sama kata, misal "data" di jurnal drone untuk berita data PHK)
+2 = bidang berbeda, hubungannya jauh
+3 = isu yang sama di negara atau konteks lain
+4 = isu yang sama dan konteksnya mirip
+5 = langsung membahas isu dan konteks berita ini
+Bersikap ketat. Jawab JSON dengan kunci kode jurnal."""
+
+
+def nilai_relevansi(isi, sisi, lensa, jurnal, model, awalan):
+    """Model menilai relevansi tiap kandidat 1-5; buang yang < 3, sisakan 2 terbaik."""
+    if not jurnal:
+        return []
+    kode = [f"{awalan}{i}" for i in range(1, len(jurnal) + 1)]
+    skema = {"type": "object", "properties": {k: {"type": "integer"} for k in kode}, "required": kode}
+    nilai = tanya(PROMPT_NILAI.format(judul=isi["judul"], ringkasan=isi["ringkasan"], sisi=sisi,
+                                      lensa=lensa, daftar=teks_jurnal(jurnal, awalan)),
+                  skema, model, suhu=0.0)
+    for k, j in zip(kode, jurnal):
+        j["relevansi"] = max(1, min(5, int(nilai.get(k, 1))))
+    lolos = sorted((j for j in jurnal if j["relevansi"] >= 3), key=lambda j: -j["relevansi"])
+    return lolos[:2]
 
 
 class KuotaHabis(Exception):
@@ -363,8 +445,8 @@ def riset(artikel, model):
     isi = dict(judul=artikel["judul"], ringkasan=an["ringkasan"],
                pos=an["lensa_positif"], neg=an["lensa_negatif"])
     kunci = tanya(PROMPT_KUNCI.format(**isi), SKEMA_KUNCI, model, suhu=0.2)
-    j_pos = cari_jurnal(kunci["kunci_positif"])
-    j_neg = cari_jurnal(kunci["kunci_negatif"])
+    j_pos = nilai_relevansi(isi, "positif", isi["pos"], cari_jurnal(kunci["kunci_positif"], 4), model, "P")
+    j_neg = nilai_relevansi(isi, "negatif", isi["neg"], cari_jurnal(kunci["kunci_negatif"], 4), model, "N")
     if not j_pos and not j_neg:
         kosong = "Tidak ditemukan jurnal yang relevan."
         return {"positif": {"kueri": kunci["kunci_positif"], "teks": kosong, "jurnal": []},
@@ -497,6 +579,19 @@ def main():
     for a in artikel:
         if a["link"] in cache:
             a["analisis"] = cache[a["link"]]
+
+    if not args.tanpa_ai:
+        calon = [a for a in artikel if "analisis" in a and "ekstrem" not in a["analisis"]]
+        print(f"Skenario ekstrem untuk {len(calon)} berita...")
+        for i, a in enumerate(calon, 1):
+            mulai = time.time()
+            try:
+                a["analisis"]["ekstrem"] = ekstrem(a, args.model_riset or args.model)
+                cache[a["link"]] = a["analisis"]
+                simpan(CACHE, cache)
+                print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")
+            except Exception as e:
+                print(f"  [{i}/{len(calon)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
 
     if not args.tanpa_ai and args.riset > 0:
         calon = sorted((a for a in artikel if "analisis" in a and "riset" not in a["analisis"]),
