@@ -2,18 +2,18 @@ name: Berita harian
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 06:00 WIB
+    - cron: "0 20 * * *"   # 03:00 WIB, siap sebelum 06:00
   workflow_dispatch:
     inputs:
       per_sumber:
         description: "Artikel per sumber"
-        default: "3"
+        default: "2"
       riset:
-        description: "Maksimal berita yang dicarikan jurnal"
-        default: "1000"
+        description: "Jumlah berita teratas yang diriset"
+        default: "5"
       batas_menit:
         description: "Batas waktu analisis (menit)"
-        default: "280"
+        default: "150"
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   jalan:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 200
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -58,7 +58,7 @@ jobs:
           ollama pull qwen2.5:7b
 
       - name: Jalankan bot
-        run: python bot.py --per-sumber "${{ inputs.per_sumber || '3' }}" --riset "${{ inputs.riset || '1000' }}" --batas-menit "${{ inputs.batas_menit || '280' }}" --model qwen2.5:7b
+        run: python bot.py --per-sumber "${{ inputs.per_sumber || '2' }}" --riset "${{ inputs.riset || '5' }}" --batas-menit "${{ inputs.batas_menit || '150' }}" --model qwen2.5:7b
 
       - name: Simpan data (cache dan riwayat tren)
         run: |

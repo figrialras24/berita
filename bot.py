@@ -42,23 +42,49 @@ NADA = {"sangat negatif": -1.0, "negatif": -0.5, "agak negatif": -0.25, "netral"
 
 # Urutan field disengaja: model menulis ringkasan dan kedua lensa dulu,
 # baru menilai nada, supaya penilaian berdasar isi.
+PELUANG = ["sangat kecil", "kecil", "sedang", "besar"]
+KONSEP = json.loads((DIR / "konsep.json").read_text(encoding="utf-8"))
+TAK_ADA = "tidak ada yang cocok"
+NAMA_KONSEP = list(KONSEP) + [TAK_ADA]
+
+
+def daftar_konsep():
+    return "\n".join(f"- {k} ({v['kategori']}): {v['arti']}" for k, v in KONSEP.items())
+
+
+TEKS = {"type": "string"}
+TIGA = {"type": "array", "items": TEKS, "minItems": 3, "maxItems": 3}
+
+# Satu panggilan model per berita. Urutan field disengaja: ringkasan dan kedua lensa
+# ditulis dulu, baru konsep, efek, skenario ekstrem, dan nada dinilai belakangan.
 SKEMA = {
     "type": "object",
     "properties": {
-        "ringkasan": {"type": "string"},
+        "ringkasan": TEKS,
         "topik": {"type": "string", "enum": TOPIK},
-        "lensa_positif": {"type": "string"},
-        "argumen_positif": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3},
-        "lensa_negatif": {"type": "string"},
-        "argumen_negatif": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3},
-        "emosi": {"type": "string"},
+        "lensa_positif": TEKS,
+        "argumen_positif": TIGA,
+        "konsep_positif": {"type": "string", "enum": NAMA_KONSEP},
+        "alasan_positif": TEKS,
+        "lensa_negatif": TEKS,
+        "argumen_negatif": TIGA,
+        "konsep_negatif": {"type": "string", "enum": NAMA_KONSEP},
+        "alasan_negatif": TEKS,
+        "efek_tak_terduga": TEKS,
+        "konsep_efek": {"type": "string", "enum": NAMA_KONSEP},
+        "ekstrem_positif": TEKS,
+        "peluang_positif": {"type": "string", "enum": PELUANG},
+        "ekstrem_negatif": TEKS,
+        "peluang_negatif": {"type": "string", "enum": PELUANG},
+        "kunci_positif": TEKS,
+        "kunci_negatif": TEKS,
+        "emosi": TEKS,
         "nada": {"type": "string", "enum": list(NADA)},
     },
-    "required": ["ringkasan", "topik", "lensa_positif", "argumen_positif", "lensa_negatif",
-                 "argumen_negatif", "emosi", "nada"],
 }
+SKEMA["required"] = list(SKEMA["properties"])
 
-PROMPT = """Kamu analis media. Baca berita berikut lalu jawab dalam BAHASA INDONESIA, format JSON.
+PROMPT = """Kamu analis media dan pemikir kritis yang tajam. Jawab dalam BAHASA INDONESIA, format JSON.
 
 Judul: {judul}
 Isi singkat: {isi}
@@ -68,23 +94,47 @@ Aturan membaca:
 - Pakai hanya fakta yang tertulis di judul dan isi. Jangan menambah jabatan, angka, atau peran orang yang tidak disebut.
 - Judul berawalan "Cek fakta", "Hoaks", atau "[HOAKS]" berarti klaim di dalamnya TIDAK benar; ringkas sebagai bantahan hoaks.
 
+Daftar konsep akademis yang boleh dipakai:
+{konsep}
+
 Isi field:
 - ringkasan: 2-3 kalimat netral: apa yang terjadi, siapa yang terlibat, kenapa penting.
 - topik: salah satu dari {topik}
-- lensa_positif: 4-5 kalimat, cara orang yang optimis atau pendukung memandang berita ini: peluang,
-  sisi baik, siapa yang diuntungkan, dan dampak baik jangka panjangnya.
-- argumen_positif: tepat 3 alasan pendukung lensa positif, masing-masing 1 kalimat yang konkret
-  (mekanisme sebab-akibat, bukan slogan).
-- lensa_negatif: 4-5 kalimat, cara orang yang pesimis atau kritis memandang berita ini: risiko,
-  kekhawatiran, siapa yang dirugikan, dan dampak buruk jangka panjangnya.
-- argumen_negatif: tepat 3 alasan pendukung lensa negatif, masing-masing 1 kalimat yang konkret.
-- emosi: satu kata emosi dominan yang dipicu pada pembaca (harapan, cemas, marah, sedih, lega, bangga, takut, bingung, senang, prihatin).
-- nada: nada keseluruhan berita menurut kebanyakan pembaca. Contoh: korban tewas atau perang = "sangat negatif"; kasus korupsi = "negatif"; rapat atau pengumuman rutin = "netral"; kerja sama bisnis = "agak positif"; penemuan medis atau prestasi = "positif"; perdamaian tercapai = "sangat positif".
+- lensa_positif: 4 kalimat, cara orang optimis atau pendukung memandang berita ini: peluang, sisi baik,
+  siapa yang diuntungkan, dampak baik jangka panjang.
+- argumen_positif: tepat 3 alasan pendukung lensa positif, masing-masing 1 kalimat sebab-akibat yang konkret.
+- konsep_positif: konsep dari daftar yang paling menggambarkan cara berpikir lensa positif (teori yang
+  mendukungnya, atau bias/sesat pikir yang mungkin menjebaknya).
+- alasan_positif: 1-2 kalimat kenapa konsep itu cocok.
+- lensa_negatif: 4 kalimat, cara orang pesimis atau kritis memandang berita ini: risiko, kekhawatiran,
+  siapa yang dirugikan, dampak buruk jangka panjang.
+- argumen_negatif: tepat 3 alasan pendukung lensa negatif, masing-masing 1 kalimat sebab-akibat yang konkret.
+- konsep_negatif, alasan_negatif: sama, untuk lensa negatif.
+- efek_tak_terduga: 2-3 kalimat. Akibat lanjutan yang tidak disengaja, terutama bila kebijakan malah
+  berbalik melawan tujuannya. Jelaskan rantai sebab-akibatnya. Contoh: penutupan lokalisasi bisa membuat
+  prostitusi menyebar diam-diam ke kos dan aplikasi, sehingga makin sulit diawasi.
+- konsep_efek: konsep dari daftar yang paling menjelaskan efek itu.
+- ekstrem_positif: 1-2 kalimat, skenario terbaik PALING JAUH, jauh lebih dramatis dari lensa positif.
+  Contoh untuk berita pembentukan badan baru: "Badan ini sukses besar dan menjadikan Indonesia pemain
+  kelas dunia yang menyaingi negara maju."
+- ekstrem_negatif: 1-2 kalimat, kecurigaan paling sinis atau skenario terburuk (akal-akalan, kepentingan
+  tersembunyi, kegagalan total, krisis berantai). Contoh untuk berita yang sama: "Badan ini hanya
+  akal-akalan untuk bagi-bagi jabatan dan memperlebar bisnis kelompok tertentu."
+- peluang_positif, peluang_negatif: seberapa mungkin skenario ekstrem itu terjadi (sangat kecil, kecil, sedang, besar).
+- kunci_positif, kunci_negatif: kueri pencarian jurnal ilmiah BAHASA INGGRIS 2-4 kata, tanpa koma, tanpa
+  nama orang, tentang isu di balik tiap lensa (contoh: "fuel subsidy removal poverty").
+- emosi: satu kata emosi dominan pada pembaca (harapan, cemas, marah, sedih, lega, bangga, takut, bingung, senang, prihatin).
+- nada: nada keseluruhan berita menurut kebanyakan pembaca. Contoh: korban tewas atau perang = "sangat negatif";
+  kasus korupsi = "negatif"; rapat atau pengumuman rutin = "netral"; kerja sama bisnis = "agak positif";
+  penemuan medis atau prestasi = "positif"; perdamaian tercapai = "sangat positif".
 
-Kedua lensa wajib diisi walau beritanya jelas baik atau jelas buruk. Dilarang menulis
-"tidak ada dampak negatif" atau "tidak ada sisi positif": selalu cari sudut pandang orang yang
-berpikir sebaliknya (misal untuk kerja sama sponsor: uang mengalir ke luar negeri, konsumen membayar
-biaya iklan). Panjang lensa wajib 4-5 kalimat."""
+Aturan:
+- Kedua lensa wajib diisi. Dilarang menulis "tidak ada dampak negatif" atau "tidak ada sisi positif":
+  selalu cari sudut pandang orang yang berpikir sebaliknya.
+- Pilih konsep hanya dari daftar, berdasarkan artinya; bila tidak ada yang pas, pilih "{tak_ada}".
+  Contoh di atas hanya ilustrasi: jangan menyalinnya kecuali memang paling cocok.
+- Skenario ekstrem ditulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta. Jangan menuduh
+  orang yang disebut namanya; sebut institusi atau "pihak tertentu". Peluang harus jujur."""
 
 
 def ambil(url, timeout=20, coba=3):
@@ -298,114 +348,37 @@ def tanya(prompt, skema, model, suhu=0.3):
 
 
 def analisis(artikel, model):
-    jawab = tanya(PROMPT.format(judul=artikel["judul"], isi=artikel["isi"] or "-",
-                                sumber=artikel["sumber"], topik=", ".join(TOPIK)), SKEMA, model)
-    jawab["skor"] = NADA.get(jawab.get("nada"), 0.0)
-    if jawab.get("topik") not in TOPIK:
-        jawab["topik"] = "lainnya"
-    jawab["_dianalisis"] = datetime.now(timezone.utc).isoformat()
-    return jawab
-
-
-# ---------- Skenario ekstrem ----------
-
-PELUANG = ["sangat kecil", "kecil", "sedang", "besar"]
-
-KONSEP = json.loads((DIR / "konsep.json").read_text(encoding="utf-8"))
-TAK_ADA = "tidak ada yang cocok"
-NAMA_KONSEP = list(KONSEP) + [TAK_ADA]
-
-
-def daftar_konsep():
-    return "\n".join(f"- {k} ({v['kategori']}): {v['arti']}" for k, v in KONSEP.items())
-
-
-SKEMA_DALAM = {
-    "type": "object",
-    "properties": {
-        "efek_tak_terduga": {"type": "string"},
-        "konsep_efek": {"type": "string", "enum": NAMA_KONSEP},
-        "konsep_positif": {"type": "string", "enum": NAMA_KONSEP},
-        "alasan_positif": {"type": "string"},
-        "konsep_negatif": {"type": "string", "enum": NAMA_KONSEP},
-        "alasan_negatif": {"type": "string"},
-        "ekstrem_positif": {"type": "string"},
-        "peluang_positif": {"type": "string", "enum": PELUANG},
-        "ekstrem_negatif": {"type": "string"},
-        "peluang_negatif": {"type": "string", "enum": PELUANG},
-        "kunci_positif": {"type": "string"},
-        "kunci_negatif": {"type": "string"},
-    },
-    "required": ["efek_tak_terduga", "konsep_efek", "konsep_positif", "alasan_positif",
-                 "konsep_negatif", "alasan_negatif", "ekstrem_positif", "peluang_positif",
-                 "ekstrem_negatif", "peluang_negatif", "kunci_positif", "kunci_negatif"],
-}
-
-PROMPT_DALAM = """Kamu pemikir kritis yang tajam. Jawab dalam BAHASA INDONESIA, format JSON.
-
-Berita: {judul}
-Ringkasan: {ringkasan}
-Lensa positif: {pos}
-Lensa negatif: {neg}
-
-Daftar konsep akademis yang boleh dipakai:
-{konsep}
-
-Isi field:
-- efek_tak_terduga: 3-4 kalimat. Jelaskan rantai sebab-akibatnya langkah demi langkah. Akibat lanjutan yang tidak disengaja dan tidak terlihat sekilas,
-  terutama bila kebijakan malah berbalik melawan tujuannya. Contoh: penutupan lokalisasi bisa membuat
-  prostitusi menyebar diam-diam ke kos dan aplikasi, sehingga makin sulit diawasi dan diperiksa kesehatannya.
-- konsep_efek: konsep dari daftar yang paling menjelaskan efek itu (contoh tadi: "Balloon effect").
-- konsep_positif: konsep dari daftar yang paling menggambarkan cara berpikir pendukung lensa positif,
-  bisa teori yang mendukungnya atau bias/sesat pikir yang mungkin menjebaknya.
-- alasan_positif: 2 kalimat kenapa konsep itu cocok untuk lensa positif berita ini.
-- konsep_negatif: sama, untuk cara berpikir pengkritik lensa negatif.
-- alasan_negatif: 2 kalimat kenapa konsep itu cocok untuk lensa negatif berita ini.
-- ekstrem_positif: 2-3 kalimat, skenario terbaik PALING JAUH, jauh lebih dramatis dari lensa positif.
-  Contoh untuk berita pembentukan badan baru: "Badan ini sukses besar dan menjadikan Indonesia
-  pemain kelas dunia yang menyaingi negara maju."
-- peluang_positif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
-- ekstrem_negatif: 2-3 kalimat, kecurigaan paling sinis atau skenario terburuk (akal-akalan,
-  kepentingan tersembunyi, kegagalan total, krisis berantai). Contoh untuk berita yang sama:
-  "Badan ini hanya akal-akalan untuk bagi-bagi jabatan dan memperlebar bisnis kelompok tertentu."
-- peluang_negatif: seberapa mungkin (sangat kecil, kecil, sedang, besar).
-- kunci_positif: kueri pencarian jurnal ilmiah BAHASA INGGRIS 2-4 kata, tanpa koma, tanpa nama orang,
-  tentang isu di balik lensa positif (contoh: "fuel subsidy removal poverty", "US Israel relations").
-- kunci_negatif: sama, untuk lensa negatif.
-
-Aturan: pilih konsep hanya dari daftar; bila tidak ada yang pas, pilih "{tak_ada}".
-Contoh di atas hanya ilustrasi: jangan memilih konsep atau menyalin kalimat contoh kecuali memang
-paling cocok untuk berita ini. Pilih konsep berdasarkan artinya, bukan karena terkenal.
-Skenario ekstrem ditulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta.
-Jangan menuduh orang yang disebut namanya; sebut institusi atau "pihak tertentu".
-Peluang harus jujur: skenario yang sangat jauh diberi "sangat kecil"."""
-
-
-def pendalaman(artikel, model):
-    """Efek tak terduga, konsep akademis per lensa, dan skenario paling ekstrem."""
-    an = artikel["analisis"]
-    j = tanya(PROMPT_DALAM.format(judul=artikel["judul"], ringkasan=an["ringkasan"],
-                                  pos=an["lensa_positif"], neg=an["lensa_negatif"],
-                                  konsep=daftar_konsep(), tak_ada=TAK_ADA),
-              SKEMA_DALAM, model, suhu=0.6)
+    j = tanya(PROMPT.format(judul=artikel["judul"], isi=artikel["isi"] or "-", sumber=artikel["sumber"],
+                            topik=", ".join(TOPIK), konsep=daftar_konsep(), tak_ada=TAK_ADA),
+              SKEMA, model, suhu=0.5)
 
     def konsep(nama, alasan=""):
-        if nama not in KONSEP:
-            return None
-        return {"nama": nama, **KONSEP[nama], "alasan": alasan}
+        return {"nama": nama, **KONSEP[nama], "alasan": alasan} if nama in KONSEP else None
 
-    ekstrem = {k: j[k] for k in ("ekstrem_positif", "peluang_positif", "ekstrem_negatif", "peluang_negatif")}
-    for k in ("peluang_positif", "peluang_negatif"):
-        if ekstrem[k] not in PELUANG:
-            ekstrem[k] = "kecil"
-    nalar = {
-        "efek": j["efek_tak_terduga"],
-        "konsep_efek": konsep(j["konsep_efek"]),
-        "positif": konsep(j["konsep_positif"], j["alasan_positif"]),
-        "negatif": konsep(j["konsep_negatif"], j["alasan_negatif"]),
-        "kunci": {"positif": j["kunci_positif"], "negatif": j["kunci_negatif"]},
+    peluang = lambda x: x if x in PELUANG else "kecil"
+    return {
+        "ringkasan": j["ringkasan"],
+        "topik": j["topik"] if j.get("topik") in TOPIK else "lainnya",
+        "lensa_positif": j["lensa_positif"],
+        "argumen_positif": j["argumen_positif"],
+        "lensa_negatif": j["lensa_negatif"],
+        "argumen_negatif": j["argumen_negatif"],
+        "emosi": j["emosi"],
+        "nada": j["nada"],
+        "skor": NADA.get(j.get("nada"), 0.0),
+        "nalar": {
+            "efek": j["efek_tak_terduga"],
+            "konsep_efek": konsep(j["konsep_efek"]),
+            "positif": konsep(j["konsep_positif"], j["alasan_positif"]),
+            "negatif": konsep(j["konsep_negatif"], j["alasan_negatif"]),
+            "kunci": {"positif": j["kunci_positif"], "negatif": j["kunci_negatif"]},
+        },
+        "ekstrem": {
+            "ekstrem_positif": j["ekstrem_positif"], "peluang_positif": peluang(j["peluang_positif"]),
+            "ekstrem_negatif": j["ekstrem_negatif"], "peluang_negatif": peluang(j["peluang_negatif"]),
+        },
+        "_dianalisis": datetime.now(timezone.utc).isoformat(),
     }
-    return ekstrem, nalar
 
 
 # ---------- Riset jurnal (OpenAlex) ----------
@@ -677,11 +650,11 @@ def buat_dashboard(artikel, riwayat, model):
 
 def main():
     ap = argparse.ArgumentParser(description="Bot berita dua sudut pandang")
-    ap.add_argument("--per-sumber", type=int, default=3, help="artikel terbaru per sumber (default 3)")
+    ap.add_argument("--per-sumber", type=int, default=2, help="artikel terbaru per sumber (default 2)")
     ap.add_argument("--model", default=MODEL_DEFAULT, help=f"model Ollama (default {MODEL_DEFAULT})")
     ap.add_argument("--tanpa-ai", action="store_true", help="lewati analisis, hanya ambil berita")
-    ap.add_argument("--riset", type=int, default=1000,
-                    help="maksimal berita yang dicarikan jurnal per run (default semua, 0 = mati)")
+    ap.add_argument("--riset", type=int, default=5,
+                    help="jumlah berita teratas yang punya riset jurnal (default 5, 0 = mati)")
     ap.add_argument("--batas-menit", type=int, default=0,
                     help="berhenti menambah pendalaman/riset setelah N menit, lalu tetap buat dashboard")
     ap.add_argument("--model-riset", default=os.environ.get("BERITA_MODEL_RISET"),
@@ -717,7 +690,8 @@ def main():
         cek_ollama(args.model)
         if args.riset > 0 and args.model_riset:
             cek_ollama(args.model_riset)
-        baru = [a for a in artikel if "argumen_positif" not in cache.get(a["link"], {})]
+        baru = [a for a in artikel if "nalar" not in cache.get(a["link"], {})
+                or "argumen_positif" not in cache[a["link"]]]
         print(f"Analisis {len(baru)} artikel baru dengan {args.model} "
               f"({len(artikel) - len(baru)} dari cache)...")
         for i, a in enumerate(baru, 1):
@@ -735,34 +709,27 @@ def main():
         if a["link"] in cache:
             a["analisis"] = cache[a["link"]]
 
-    if not args.tanpa_ai:
-        # Berita penting diproses tuntas dulu (pendalaman lalu riset), sampai batas waktu.
-        model_dalam = args.model_riset or args.model
-        urut = sorted((a for a in artikel if "analisis" in a), key=prioritas, reverse=True)
-        sisa_riset = args.riset
-        print(f"Pendalaman dan riset untuk {len(urut)} berita (urut prioritas)...")
-        for i, a in enumerate(urut, 1):
+    if not args.tanpa_ai and not riset_mati:
+        calon = sorted((a for a in artikel if "analisis" in a and "riset" not in a["analisis"]),
+                       key=prioritas, reverse=True)
+        sudah = sum("riset" in a.get("analisis", {}) for a in artikel)
+        calon = calon[:max(0, args.riset - sudah)]
+        print(f"Riset jurnal untuk {len(calon)} berita teratas...")
+        for i, a in enumerate(calon, 1):
             if habis_waktu():
-                print("  Batas waktu tercapai; sisa berita diproses di run berikutnya.")
+                print("  Batas waktu tercapai; riset dilanjutkan di run berikutnya.")
                 break
-            an, mulai, langkah = a["analisis"], time.time(), []
+            mulai = time.time()
             try:
-                if "nalar" not in an:
-                    an["ekstrem"], an["nalar"] = pendalaman(a, model_dalam)
-                    langkah.append("dalam")
-                if "riset" not in an and sisa_riset > 0 and not riset_mati:
-                    an["riset"] = riset(a, model_dalam)
-                    sisa_riset -= 1
-                    langkah.append("riset")
+                a["analisis"]["riset"] = riset(a, args.model_riset or args.model)
+                cache[a["link"]] = a["analisis"]
+                simpan(CACHE, cache)
+                print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")
             except KuotaHabis as e:
                 print(f"  Riset dihentikan: {e} (jatah gratis habis; isi OPENALEX_KEY).")
-                riset_mati = True
+                break
             except Exception as e:
-                print(f"  [{i}/{len(urut)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
-            if langkah:
-                cache[a["link"]] = an
-                simpan(CACHE, cache)
-                print(f"  [{i}/{len(urut)}] {time.time() - mulai:4.0f}s {'+'.join(langkah):<11} {a['judul'][:60]}")
+                print(f"  [{i}/{len(calon)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
 
     pangkas_cache(cache, {a["link"] for a in artikel})
     simpan(HASIL, artikel)

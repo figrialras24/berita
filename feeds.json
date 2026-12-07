@@ -10,6 +10,6 @@
   {"nama": "The Guardian", "url": "https://www.theguardian.com/world/rss", "wilayah": "global"},
   {"nama": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml", "wilayah": "global"},
   {"nama": "NYT World", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "wilayah": "global"},
-  {"nama": "Trending X", "jenis": "tren_x", "url": "https://trends24.in/indonesia/", "wilayah": "indonesia", "batas": 5},
-  {"nama": "Google Trends", "jenis": "tren_google", "url": "https://trends.google.com/trending/rss?geo=ID", "wilayah": "indonesia", "batas": 5}
+  {"nama": "Trending X", "jenis": "tren_x", "url": "https://trends24.in/indonesia/", "wilayah": "indonesia", "batas": 3},
+  {"nama": "Google Trends", "jenis": "tren_google", "url": "https://trends.google.com/trending/rss?geo=ID", "wilayah": "indonesia", "batas": 3}
 ]

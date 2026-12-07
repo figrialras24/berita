@@ -13,7 +13,7 @@ Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
   dipilih dari daftar tetap di `konsep.json` beserta artinya; daftar bisa ditambah sendiri
 - **kemungkinan paling ekstrem** ke dua arah (skenario terbaik paling jauh dan kecurigaan
   paling sinis) beserta perkiraan peluangnya; ini spekulasi, bukan fakta
-- untuk beberapa berita teratas: **apa kata riset** per lensa (jurnal ilmiah dari
+- untuk 5 berita teratas (viral/paling banyak diliput): **apa kata riset** per lensa (jurnal ilmiah dari
   [OpenAlex](https://openalex.org), judul/penulis/DOI asli dari database) dan **kesimpulan** berimbang
 
 Hasilnya `dashboard.html`: suasana hari ini, Indonesia vs global, per topik,
@@ -60,7 +60,7 @@ https://openalex.org/settings/api lalu isi env `OPENALEX_KEY` (lokal) atau secre
 ## Jalan otomatis di cloud (tanpa PC)
 
 `.github/workflows/berita.yml` menjalankan bot di GitHub Actions tiap hari pukul
-06:00 WIB, menyimpan `data/` kembali ke repo (untuk grafik tren), lalu menerbitkan
+03:00 WIB (siap sebelum 06:00), menyimpan `data/` kembali ke repo (untuk grafik tren), lalu menerbitkan
 dashboard ke GitHub Pages. Bisa dibuka dari HP kapan saja.
 Jalankan manual: tab **Actions** > **Berita harian** > **Run workflow**.
 

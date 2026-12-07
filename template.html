@@ -22,6 +22,14 @@
   header h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
   header p { margin: 4px 0 0; color: var(--redup); font-size: 13px; }
   h2 { font-size: 15px; margin: 0 0 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--redup); }
+  .sorotan { margin-top: 20px; }
+  .kalimat { margin: 0 0 12px; font-size: 16px; }
+  .sorot { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .sk { border: 1px solid var(--garis); border-radius: 8px; padding: 12px; font-size: 14px; }
+  .sj { display: block; margin: 6px 0; font-weight: 650; color: inherit; text-decoration: none; }
+  .sj:hover { text-decoration: underline; }
+  .sp, .sn { margin: 4px 0 0; }
+  .sp b { color: var(--pos); } .sn b { color: var(--neg); }
   .ringkas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
   .panel { background: var(--kartu); border: 1px solid var(--garis); border-radius: 10px; padding: 18px; }
   .angka { font-size: 40px; font-weight: 650; line-height: 1; }
@@ -90,6 +98,12 @@
     <h1>Cara Dunia Memandang Berita</h1>
     <p id="info"></p>
   </header>
+
+  <section class="sorotan panel" id="sorotan" hidden>
+    <h2>Sorotan hari ini</h2>
+    <p class="kalimat" id="kalimat"></p>
+    <div class="sorot" id="sorot"></div>
+  </section>
 
   <section class="ringkas">
     <div class="panel">
@@ -245,6 +259,38 @@ function blokRiset(r) {
   </div>`;
 }
 
+function kalimatPertama(t) {
+  const m = String(t || "").match(/^.*?[.!?](\s|$)/);
+  return m ? m[0].trim() : String(t || "");
+}
+
+(function sorotan() {
+  if (!ada.length) return;
+  const rataW = w => rata(ada.filter(a => a.wilayah === w).map(a => a.analisis.skor));
+  const id = rataW("indonesia"), gl = rataW("global");
+  let k = `Hari ini suasana berita ${kataNada(total)} (${fmt(total)}).`;
+  if (id != null && gl != null) {
+    const beda = Math.abs(id - gl) < 0.1 ? "kurang lebih sama dengan" : id > gl ? "lebih cerah daripada" : "lebih muram daripada";
+    k += ` Berita Indonesia ${beda} berita global (${fmt(id)} vs ${fmt(gl)}).`;
+  }
+  const t = kelompok(a => a.analisis.topik).sort((a, b) => b[2] - a[2])[0];
+  if (t) k += ` Topik paling banyak: ${t[0]}.`;
+  $("kalimat").textContent = k;
+  const kunci = a => [a.viral ? 1 : 0, (a.terkait || []).length, Math.abs(a.analisis.skor)];
+  const top = [...ada].sort((x, y) => {
+    const a = kunci(x), b = kunci(y);
+    return b[0] - a[0] || b[1] - a[1] || b[2] - a[2];
+  }).slice(0, 3);
+  $("sorot").innerHTML = top.map(a => `<div class="sk">
+    <div class="meta">${a.viral ? `<span class="chip viral">Ramai di ${esc(a.viral.platform)}</span>` : ""}
+      <span>${esc(a.sumber)}</span><span class="skor" style="color:${warna(a.analisis.skor)}">${fmt(a.analisis.skor)}</span></div>
+    <a class="sj" href="#k${artikel.indexOf(a)}">${esc(a.judul)}</a>
+    <p class="sp"><b>+</b> ${esc(kalimatPertama(a.analisis.lensa_positif))}</p>
+    <p class="sn"><b>−</b> ${esc(kalimatPertama(a.analisis.lensa_negatif))}</p>
+  </div>`).join("");
+  $("sorotan").hidden = false;
+})();
+
 function render() {
   const w = $("fWilayah").value, t = $("fTopik").value, n = $("fNada").value, q = $("fCari").value.toLowerCase();
   const hasil = artikel.filter(a =>
@@ -256,7 +302,7 @@ function render() {
     (!q || (a.judul + " " + a.isi).toLowerCase().includes(q)));
   $("daftar").innerHTML = hasil.length ? hasil.map(a => {
     const an = a.analisis;
-    return `<article class="kartu">
+    return `<article class="kartu" id="k${artikel.indexOf(a)}">
       <div class="meta">
         <span>${esc(a.sumber)}</span><span>·</span><span>${a.wilayah === "indonesia" ? "Indonesia" : "Global"}</span>
         <span>·</span><span>${waktu(a.waktu)}</span>
