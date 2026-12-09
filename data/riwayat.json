@@ -34,5 +34,22 @@
    "indonesia": -0.028,
    "global": -0.2
   }
+ },
+ "2026-12-09": {
+  "semua": -0.093,
+  "jumlah": 27,
+  "topik": {
+   "teknologi": 0.0,
+   "ekonomi": 0.0,
+   "hukum": -0.5,
+   "politik": 0.0,
+   "olahraga": 0.0,
+   "konflik": -0.333,
+   "kesehatan": 0.0
+  },
+  "wilayah": {
+   "indonesia": -0.029,
+   "global": -0.2
+  }
  }
 }
