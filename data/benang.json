@@ -1,0 +1,50 @@
+{
+ "2026-12-10": {
+  "dibuat": "2026-12-10 20:45",
+  "jumlah": 26,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "BPJS Selamatkan Rp 3,8 T dari Fraud di 2026, Masih Ada Modus Baru?",
+      "link": "https://health.detik.com/berita-detikhealth/d-8791780/bpjs-selamatkan-rp-3-8-t-dari-fraud-di-2026-masih-ada-modus-baru"
+     },
+     {
+      "judul": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "Data peretasan",
+    "penjelasan": "Peretasan data di Singapura Changi Airport (artikel 14) menunjukkan bahwa data penumpang rentan. Hal ini bisa mempengaruhi kepercayaan penumpang terhadap keamanan data, yang berdampak pada penggunaan layanan penerbangan. Meskipun tidak secara langsung, peretasan ini bisa memicu perhatian lebih terhadap perlindungan data, yang penting dalam berbagai aspek kehidupan, termasuk kesehatan (artikel 3) yang terkait dengan pemantauan dan kerahasiaan data kesehatan.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Israel Kembali Bunuh Gadis Enam Tahun di Gaza",
+      "link": "https://news.republika.co.id/berita/tptvnv393/israel-kembali-bunuh-gadis-enam-tahun-di-gaza"
+     },
+     {
+      "judul": "Hezbollah calls for day of protest against the government in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss"
+     }
+    ],
+    "jenis": "sebab-akibat langsung",
+    "faktor": "Protest",
+    "penjelasan": "Hezbollah memanggil warganya untuk berdemo (artikel 24) dalam konteks ketidakpuasan terhadap pemerintah. Konflik ini bisa memicu lebih banyak aksi demo dan ketegangan politik di Lebanon. Jika demonstrasi ini berlanjut, dapat mengakibatkan peningkatan ketegangan dan potensi konflik lebih lanjut, yang bisa mempengaruhi stabilitas politik dan keamanan di negara tersebut.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Rally around the flag",
+     "kategori": "efek sosial",
+     "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar."
+    }
+   }
+  ]
+ }
+}
