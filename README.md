@@ -11,6 +11,9 @@ Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
   lokalisasi membuat prostitusi menyebar diam-diam)
 - **konsep akademis** per lensa dan per efek (bias kognitif, sesat pikir, efek kebijakan),
   dipilih dari daftar tetap di `konsep.json` beserta artinya; daftar bisa ditambah sendiri
+- **benang merah hari ini**: 1-3 hubungan tersembunyi antarberita, diberi label sebab-akibat
+  langsung, faktor ketiga, kebetulan saja, atau sebab terbalik (ingat contoh serangan hiu dan
+  penjualan es krim yang sama-sama dipicu musim panas)
 - **kemungkinan paling ekstrem** ke dua arah (skenario terbaik paling jauh dan kecurigaan
   paling sinis) beserta perkiraan peluangnya; ini spekulasi, bukan fakta
 - untuk 5 berita teratas (viral/paling banyak diliput): **apa kata riset** per lensa (jurnal ilmiah dari
@@ -59,8 +62,8 @@ https://openalex.org/settings/api lalu isi env `OPENALEX_KEY` (lokal) atau secre
 
 ## Jalan otomatis di cloud (tanpa PC)
 
-`.github/workflows/berita.yml` menjalankan bot di GitHub Actions tiap hari pukul
-03:00 WIB (siap sebelum 06:00), menyimpan `data/` kembali ke repo (untuk grafik tren), lalu menerbitkan
+`.github/workflows/berita.yml` menjalankan bot di GitHub Actions tiap 3 jam
+(jadwal GitHub bisa telat; data menumpuk sepanjang hari), menyimpan `data/` kembali ke repo (untuk grafik tren), lalu menerbitkan
 dashboard ke GitHub Pages. Bisa dibuka dari HP kapan saja.
 Jalankan manual: tab **Actions** > **Berita harian** > **Run workflow**.
 

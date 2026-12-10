@@ -84,11 +84,9 @@ SKEMA = {
 }
 SKEMA["required"] = list(SKEMA["properties"])
 
+# Bagian prompt yang selalu sama diletakkan di depan dan berita di paling akhir,
+# supaya Ollama bisa memakai ulang cache prompt antarberita (jauh lebih cepat di CPU).
 PROMPT = """Kamu analis media dan pemikir kritis yang tajam. Jawab dalam BAHASA INDONESIA, format JSON.
-
-Judul: {judul}
-Isi singkat: {isi}
-Sumber: {sumber}
 
 Aturan membaca:
 - Pakai hanya fakta yang tertulis di judul dan isi. Jangan menambah jabatan, angka, atau peran orang yang tidak disebut.
@@ -134,7 +132,12 @@ Aturan:
 - Pilih konsep hanya dari daftar, berdasarkan artinya; bila tidak ada yang pas, pilih "{tak_ada}".
   Contoh di atas hanya ilustrasi: jangan menyalinnya kecuali memang paling cocok.
 - Skenario ekstrem ditulis sebagai kemungkinan ("bisa jadi", "dikhawatirkan"), bukan fakta. Jangan menuduh
-  orang yang disebut namanya; sebut institusi atau "pihak tertentu". Peluang harus jujur."""
+  orang yang disebut namanya; sebut institusi atau "pihak tertentu". Peluang harus jujur.
+
+BERITA YANG DIANALISIS:
+Judul: {judul}
+Isi singkat: {isi}
+Sumber: {sumber}"""
 
 
 def ambil(url, timeout=20, coba=3):
@@ -331,7 +334,7 @@ def tanya(prompt, skema, model, suhu=0.3):
     """Kirim prompt ke Ollama, minta JSON sesuai skema. Pindah ke CPU bila GPU crash."""
     global PAKAI_CPU
     body = {"model": model, "prompt": prompt, "format": skema, "stream": False,
-            "options": {"temperature": suhu}}
+            "options": {"temperature": suhu, "num_ctx": 8192}, "keep_alive": "30m"}
     if PAKAI_CPU:
         body["options"]["num_gpu"] = 0
     try:
@@ -622,6 +625,94 @@ def prioritas(a):
     return (bool(a.get("viral")), len(a.get("terkait", [])), abs(a["analisis"]["skor"]))
 
 
+# ---------- Benang merah antarberita ----------
+
+BENANG = DATA / "benang.json"
+JENIS = ["sebab-akibat langsung", "faktor ketiga", "kebetulan saja", "sebab terbalik"]
+YAKIN = ["rendah", "sedang", "tinggi"]
+
+PROMPT_BENANG = """Kamu pemikir yang suka menghubungkan titik-titik (connect the dots), tapi jujur soal
+bedanya korelasi dan sebab-akibat. Jawab dalam BAHASA INDONESIA, format JSON.
+
+Contoh cara berpikir: grafik serangan hiu dan penjualan es krim naik-turun bersamaan. Itu bukan karena
+es krim memancing hiu; keduanya dipicu faktor ketiga yaitu musim panas (orang lebih banyak berenang dan
+lebih banyak beli es krim).
+
+Daftar berita hari ini:
+{daftar}
+
+Cari 2-3 hubungan tersembunyi yang paling menarik antara DUA ATAU LEBIH berita di atas (berita yang
+berbeda topik lebih menarik). Untuk tiap hubungan isi:
+- artikel: nomor-nomor berita yang terhubung (minimal 2).
+- jenis: salah satu dari: {jenis}.
+  "faktor ketiga" = keduanya dipicu hal lain; "kebetulan saja" = tampak berhubungan padahal tidak;
+  "sebab terbalik" = yang dikira akibat justru penyebab.
+- faktor: 2-6 kata, penyebab bersama atau penghubungnya (misal "musim hujan La Nina", "tahun politik").
+- penjelasan: 3-4 kalimat, rantai sebab-akibat langkah demi langkah dan kenapa jenisnya begitu.
+- yakin: seberapa yakin hubungan ini nyata (rendah, sedang, tinggi). Jujur: dugaan longgar = rendah.
+- konsep: konsep dari daftar yang paling cocok: {konsep}
+
+Jangan mengarang fakta di luar ringkasan. Bila hubungannya hanya dugaan, katakan "bisa jadi"."""
+
+
+def benang_merah(daftar, model):
+    """Cari 2-3 hubungan tersembunyi antarberita hari ini."""
+    ada = [a for a in daftar if "analisis" in a][:30]
+    if len(ada) < 4:
+        return None
+    teks = "\n".join(f"[{i}] ({a['analisis']['topik']}) {a['judul']} - {a['analisis']['ringkasan']}"
+                     for i, a in enumerate(ada, 1))
+    skema = {"type": "object", "properties": {"benang": {
+        "type": "array", "minItems": 1, "maxItems": 3,
+        "items": {"type": "object", "properties": {
+            "artikel": {"type": "array", "items": {"type": "integer"}, "minItems": 2},
+            "jenis": {"type": "string", "enum": JENIS},
+            "faktor": TEKS,
+            "penjelasan": TEKS,
+            "yakin": {"type": "string", "enum": YAKIN},
+            "konsep": {"type": "string", "enum": NAMA_KONSEP},
+        }, "required": ["artikel", "jenis", "faktor", "penjelasan", "yakin", "konsep"]}}},
+        "required": ["benang"]}
+    j = tanya(PROMPT_BENANG.format(daftar=teks, jenis=", ".join(JENIS), konsep=", ".join(NAMA_KONSEP)),
+              skema, model, suhu=0.6)
+    hasil = []
+    for b in j.get("benang", []):
+        nomor = sorted({n for n in b.get("artikel", []) if 1 <= n <= len(ada)})
+        if len(nomor) < 2:
+            continue
+        k = b.get("konsep")
+        hasil.append({
+            "artikel": [{"judul": ada[n - 1]["judul"], "link": ada[n - 1]["link"]} for n in nomor],
+            "jenis": b["jenis"] if b.get("jenis") in JENIS else "faktor ketiga",
+            "faktor": b.get("faktor", ""),
+            "penjelasan": b.get("penjelasan", ""),
+            "yakin": b["yakin"] if b.get("yakin") in YAKIN else "rendah",
+            "konsep": {"nama": k, **KONSEP[k]} if k in KONSEP else None,
+        })
+    return {"dibuat": datetime.now().strftime("%Y-%m-%d %H:%M"), "jumlah": len(ada), "benang": hasil}
+
+
+META = ("judul", "link", "isi", "waktu", "sumber", "wilayah", "viral", "terkait")
+
+
+def berita_hari_ini(artikel, cache, jam=24):
+    """Gabungkan berita yang baru diambil dengan berita yang dianalisis run sebelumnya
+    dalam `jam` terakhir, supaya dashboard tidak kosong saat RSS sudah berganti isi."""
+    batas = datetime.now(timezone.utc).timestamp() - jam * 3600
+    ada = {a["link"] for a in artikel}
+    daftar = list(artikel)
+    for link, an in cache.items():
+        meta = an.get("_meta")
+        waktu = an.get("_dianalisis")
+        if link in ada or not meta or not waktu or datetime.fromisoformat(waktu).timestamp() < batas:
+            continue
+        a = dict(meta)
+        a["analisis"] = {k: v for k, v in an.items() if k != "_meta"}
+        daftar.append(a)
+    daftar.sort(key=lambda a: a.get("waktu") or "", reverse=True)
+    return daftar
+
+
 def muat(path, bawaan):
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
@@ -666,8 +757,9 @@ def catat_riwayat(artikel):
     return riwayat
 
 
-def buat_dashboard(artikel, riwayat, model):
+def buat_dashboard(artikel, riwayat, model, benang=None):
     data = {
+        "benang": benang,
         "dibuat": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "model": model,
         "artikel": artikel,
@@ -722,6 +814,8 @@ def main():
             cek_ollama(args.model_riset)
         baru = [a for a in artikel if "nalar" not in cache.get(a["link"], {})
                 or "argumen_positif" not in cache[a["link"]]]
+        # berita viral dan yang diliput banyak media dianalisis lebih dulu
+        baru.sort(key=lambda a: (bool(a.get("viral")), len(a.get("terkait", []))), reverse=True)
         print(f"Analisis {len(baru)} artikel baru dengan {args.model} "
               f"({len(artikel) - len(baru)} dari cache)...")
         for i, a in enumerate(baru, 1):
@@ -737,7 +831,11 @@ def main():
                 print(f"  [{i}/{len(baru)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
     for a in artikel:
         if a["link"] in cache:
-            a["analisis"] = cache[a["link"]]
+            cache[a["link"]]["_meta"] = {k: a[k] for k in META if k in a}
+            a["analisis"] = {k: v for k, v in cache[a["link"]].items() if k != "_meta"}
+    simpan(CACHE, cache)
+    artikel = berita_hari_ini(artikel, cache)
+    print(f"Berita 24 jam terakhir di dashboard: {len(artikel)}")
 
     if not args.tanpa_ai and not riset_mati:
         calon = sorted((a for a in artikel if "analisis" in a and "riset" not in a["analisis"]),
@@ -752,7 +850,7 @@ def main():
             mulai = time.time()
             try:
                 a["analisis"]["riset"] = riset(a, args.model_riset or args.model)
-                cache[a["link"]] = a["analisis"]
+                cache[a["link"]].update(a["analisis"])
                 simpan(CACHE, cache)
                 print(f"  [{i}/{len(calon)}] {time.time() - mulai:4.0f}s  {a['judul'][:70]}")
             except KuotaHabis as e:
@@ -761,10 +859,27 @@ def main():
             except Exception as e:
                 print(f"  [{i}/{len(calon)}] GAGAL {type(e).__name__}: {a['judul'][:60]}")
 
+    benang = muat(BENANG, {})
+    hari = datetime.now().strftime("%Y-%m-%d")
+    jumlah = sum("analisis" in a for a in artikel)
+    if (not args.tanpa_ai and jumlah >= 4 and not habis_waktu()
+            and abs(jumlah - benang.get(hari, {}).get("jumlah", 0)) >= 3):
+        print("Mencari benang merah antarberita...")
+        mulai = time.time()
+        try:
+            urut = sorted((a for a in artikel if "analisis" in a), key=prioritas, reverse=True)
+            b = benang_merah(urut, args.model)
+            if b:
+                benang[hari] = b
+                simpan(BENANG, dict(sorted(benang.items())[-14:]))
+                print(f"  {len(b['benang'])} benang merah, {time.time() - mulai:.0f}s")
+        except Exception as e:
+            print(f"  Benang merah GAGAL {type(e).__name__}: {e}")
+
     pangkas_cache(cache, {a["link"] for a in artikel})
     simpan(HASIL, artikel)
     riwayat = catat_riwayat(artikel) if not args.tanpa_ai else muat(RIWAYAT, {})
-    buat_dashboard(artikel, riwayat, args.model)
+    buat_dashboard(artikel, riwayat, args.model, muat(BENANG, {}).get(hari))
     print(f"Dashboard: {DASHBOARD}")
     if args.buka:
         os.startfile(DASHBOARD)

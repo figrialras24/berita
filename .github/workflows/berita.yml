@@ -2,7 +2,9 @@ name: Berita harian
 
 on:
   schedule:
-    - cron: "0 20 * * *"   # 03:00 WIB, siap sebelum 06:00
+    # Tiap 3 jam (menit ke-17 agar tidak bentrok antrean jam bulat GitHub).
+    # Jadwal GitHub bisa telat berjam-jam; run yang sering membuat data tetap segar.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       per_sumber:

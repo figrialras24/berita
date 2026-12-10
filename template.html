@@ -23,6 +23,13 @@
   header p { margin: 4px 0 0; color: var(--redup); font-size: 13px; }
   h2 { font-size: 15px; margin: 0 0 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--redup); }
   .sorotan { margin-top: 20px; }
+  .benang { margin-top: 16px; }
+  #benang { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 10px; }
+  .bm { border: 1px solid var(--garis); border-radius: 8px; padding: 12px; font-size: 14px; }
+  .bfaktor { font-weight: 650; font-size: 16px; margin: 6px 0 4px; }
+  .bartikel { margin: 4px 0; padding-left: 18px; font-size: 13px; }
+  .bartikel a { color: inherit; }
+  .bpenj { margin: 6px 0 0; }
   .kalimat { margin: 0 0 12px; font-size: 16px; }
   .sorot { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
   .sk { border: 1px solid var(--garis); border-radius: 8px; padding: 12px; font-size: 14px; }
@@ -103,6 +110,12 @@
     <h2>Sorotan hari ini</h2>
     <p class="kalimat" id="kalimat"></p>
     <div class="sorot" id="sorot"></div>
+  </section>
+
+  <section class="benang panel" id="benangPanel" hidden>
+    <h2>Benang merah hari ini</h2>
+    <p class="label">Hubungan tersembunyi antarberita. Ingat: berjalan bersamaan belum tentu saling menyebabkan.</p>
+    <div id="benang"></div>
   </section>
 
   <section class="ringkas">
@@ -263,6 +276,26 @@ function kalimatPertama(t) {
   const m = String(t || "").match(/^.*?[.!?](\s|$)/);
   return m ? m[0].trim() : String(t || "");
 }
+
+(function benangMerah() {
+  const b = DATA.benang;
+  if (!b || !b.benang?.length) return;
+  const idx = link => artikel.findIndex(a => a.link === link);
+  const warnaJenis = { "sebab-akibat langsung": "var(--neg)", "faktor ketiga": "var(--pos)",
+                       "kebetulan saja": "var(--net)", "sebab terbalik": "var(--neg)" };
+  $("benang").innerHTML = b.benang.map(x => `<div class="bm">
+    <div class="meta"><span class="chip" style="border-color:${warnaJenis[x.jenis]};color:${warnaJenis[x.jenis]}">${esc(x.jenis)}</span>
+      <span class="chip">yakin: ${esc(x.yakin)}</span></div>
+    <div class="bfaktor">${esc(x.faktor)}</div>
+    <ul class="bartikel">${x.artikel.map(r => {
+      const i = idx(r.link);
+      return `<li>${i >= 0 ? `<a href="#k${i}">${esc(r.judul)}</a>` : esc(r.judul)}</li>`;
+    }).join("")}</ul>
+    <p class="bpenj">${esc(x.penjelasan)}</p>
+    ${chipKonsep(x.konsep)}
+  </div>`).join("");
+  $("benangPanel").hidden = false;
+})();
 
 (function sorotan() {
   if (!ada.length) return;
