@@ -46,5 +46,53 @@
     }
    }
   ]
+ },
+ "2026-12-11": {
+  "dibuat": "2026-12-11 14:14",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Pemprov Sumut Pulangkan 198 Pengungsi Wamena ke Kampung Halaman",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HdUxQbHRFNFdqSHk4S3JQU0ZheEVHWHYydllEamlJa2JwX1ptcldwbzNfMGJaTkxOcVhhemQ5RnhRZzl5MVNFWkhQQXdCVzRTWENPZ2EtOEx0Tm9EZUdSRzZ4b1FJYm95bnBPQko0Wm1kQQ?oc=5"
+     },
+     {
+      "judul": "BPBA: Tujuh daerah di Aceh kembali dilanda bencana hidrometeorologi",
+      "link": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi"
+     }
+    ],
+    "jenis": "sebab-akibat langsung",
+    "faktor": "Bencana hidrometeorologi",
+    "penjelasan": "Bencana hidrometeorologi di Aceh (berita 10) menyebabkan kembali peningkatan suhu dan kelembaban di udara, yang mungkin mempengaruhi peningkatan bencana di beberapa daerah. Ini mengakibatkan penurunan kualitas hidup dan ekonomi masyarakat, termasuk pedagang tepung tapioka di Bandung yang mengeluhkan peningkatan harga (berita 20).",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Kaset Lama Kerusuhan Papua: Resiliensi Sosial dan Warisan Para Juru Damai",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHdDZzlnUzJVU3JpX2JGOWtudmhuV2dyWU5iOEE3WWhTWDJnUDRTVzB6Qm9LdnBONXFKYS1fckoxdFBGbDliMkVNRGZIa0hhUDV6VllTWkJkbzFIZnVFUzFXcGhTdlhSZGFYT2h5aHFNMVRMR1dzRlBTcmZCOVpNQUtIaXRpYllCalQ2T2hsbDFkQXFUeWlwUzZrX3dyVEJMRkE?oc=5"
+     },
+     {
+      "judul": "Israel Kembali Bunuh Gadis Enam Tahun di Gaza",
+      "link": "https://news.republika.co.id/berita/tptvnv393/israel-kembali-bunuh-gadis-enam-tahun-di-gaza"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "Kerusuhan politik dan konflik",
+    "penjelasan": "Rusia mengumumkan posisinya yang kuat di Ukraina dan senjata nuklir (berita 19), yang mungkin menambah tekanan pada Israel untuk melanjutkan serangan di Jalur Gaza (berita 22). Kedua peristiwa ini dipicu oleh konflik regional yang mempengaruhi stabilitas dan keamanan di kawasan tersebut.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ]
  }
 }
