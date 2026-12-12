@@ -94,5 +94,53 @@
     }
    }
   ]
+ },
+ "2026-12-12": {
+  "dibuat": "2026-12-12 08:30",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Isi Lengkap TAP MPR Pemberhentian Gibran dari Wapres",
+      "link": "https://www.cnnindonesia.com/nasional/20261211230615-32-1437953/isi-lengkap-tap-mpr-pemberhentian-gibran-dari-wapres"
+     },
+     {
+      "judul": "Prabowo Duga Ada Keterkaitan LSP dan Keracunan MBG",
+      "link": "https://www.cnnindonesia.com/nasional/20261211200646-36-1437894/prabowo-duga-ada-keterkaitan-lsp-dan-keracunan-mbg"
+     }
+    ],
+    "jenis": "sebab-akibat langsung",
+    "faktor": "keterkaitan LSP dan keracunan MBG",
+    "penjelasan": "Presiden Prabowo menyimpulkan adanya keterkaitan antara Lembaga Sains dan Pemilu (LSP) dengan kasus keracunan minyak bumi gelap (MBG) setelah mantan Kapolri Listyo Sigit ditangkap. Klaim ini menimbulkan kontroversi dan perdebatan, yang menunjukkan bahwa kasus keracunan tersebut mungkin memiliki dampak lebih luas dan terkait dengan pihak lain dalam politik Indonesia.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Kausalitas terbalik",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Yang dikira akibat ternyata justru penyebabnya."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html"
+     },
+     {
+      "judul": "Dampak Perang AS Terhadap Irak dan Hubungannya Dengan Perbenihan",
+      "link": "https://opini.republika.co.id/berita/tpwm0v393/dampak-perang-as-terhadap-irak-dan-hubungannya-dengan-perbenihan"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "isolasional ekonomi AS",
+    "penjelasan": "Isolasi ekonomi AS terhadap Iran telah mengakibatkan kekurangan obat-obatan, vaksin, dan perawatan di sistem kesehatan Iran. Serangkaian peristiwa yang melibatkan perang AS terhadap Irak dan dampak perang tersebut pada infrastruktur dan pertanian Irak, menunjukkan bahwa keduanya dipicu oleh isolasi ekonomi AS, yang membentuk faktor ketiga dalam kedua situasi tersebut.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   }
+  ]
  }
 }
