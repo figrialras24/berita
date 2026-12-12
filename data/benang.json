@@ -96,9 +96,30 @@
   ]
  },
  "2026-12-12": {
-  "dibuat": "2026-12-12 08:30",
+  "dibuat": "2026-12-12 23:38",
   "jumlah": 30,
   "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Hugo Lloris Announces Retirement from Professional Football | Los Angeles Football Club",
+      "link": "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football"
+     },
+     {
+      "judul": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+     }
+    ],
+    "jenis": "sebab-akibat langsung",
+    "faktor": "hormat tim",
+    "penjelasan": "Hugo Lloris mengumumkan pensiun dari sepak bola profesional, yang merupakan akibat langsung dari usia dan karirnya. Sebagai bek tengah dan kapten tim nasional Prancis, Lloris telah memberikan kontribusi besar selama bertahun-tahun, yang akhirnya memicu keputusannya untuk berhenti.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Post hoc ergo propter hoc",
+     "kategori": "sesat pikir",
+     "arti": "Menganggap B disebabkan A hanya karena B terjadi setelah A."
+    }
+   },
    {
     "artikel": [
      {
@@ -111,13 +132,13 @@
      }
     ],
     "jenis": "sebab-akibat langsung",
-    "faktor": "keterkaitan LSP dan keracunan MBG",
-    "penjelasan": "Presiden Prabowo menyimpulkan adanya keterkaitan antara Lembaga Sains dan Pemilu (LSP) dengan kasus keracunan minyak bumi gelap (MBG) setelah mantan Kapolri Listyo Sigit ditangkap. Klaim ini menimbulkan kontroversi dan perdebatan, yang menunjukkan bahwa kasus keracunan tersebut mungkin memiliki dampak lebih luas dan terkait dengan pihak lain dalam politik Indonesia.",
-    "yakin": "tinggi",
+    "faktor": "keterkaitan LSP dan keracunan",
+    "penjelasan": "Presiden Prabowo menyimpulkan adanya keterkaitan antara LSP (Lembaga Sains dan Pemilu) dan kasus keracunan minyak bumi gelap (MBG) setelah mantan Kapolri Listyo Sigit ditangkap. Klaim ini menunjukkan bahwa keterkaitan tersebut merupakan akibat dari penangkapan Listyo Sigit.",
+    "yakin": "sedang",
     "konsep": {
-     "nama": "Kausalitas terbalik",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Yang dikira akibat ternyata justru penyebabnya."
+     "nama": "Post hoc ergo propter hoc",
+     "kategori": "sesat pikir",
+     "arti": "Menganggap B disebabkan A hanya karena B terjadi setelah A."
     }
    },
    {
@@ -127,18 +148,18 @@
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html"
      },
      {
-      "judul": "Dampak Perang AS Terhadap Irak dan Hubungannya Dengan Perbenihan",
-      "link": "https://opini.republika.co.id/berita/tpwm0v393/dampak-perang-as-terhadap-irak-dan-hubungannya-dengan-perbenihan"
+      "judul": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "jenis": "faktor ketiga",
-    "faktor": "isolasional ekonomi AS",
-    "penjelasan": "Isolasi ekonomi AS terhadap Iran telah mengakibatkan kekurangan obat-obatan, vaksin, dan perawatan di sistem kesehatan Iran. Serangkaian peristiwa yang melibatkan perang AS terhadap Irak dan dampak perang tersebut pada infrastruktur dan pertanian Irak, menunjukkan bahwa keduanya dipicu oleh isolasi ekonomi AS, yang membentuk faktor ketiga dalam kedua situasi tersebut.",
+    "jenis": "sebab-akibat langsung",
+    "faktor": "isolasikan ekonomi AS",
+    "penjelasan": "Isolasi ekonomi AS terhadap Iran telah mengakibatkan krisis kesehatan di Iran, termasuk kekurangan obat-obatan dan vaksin. Serangan pada bus di Ukraina juga menunjukkan bahwa krisis kesehatan ini mempengaruhi kesejahteraan masyarakat, yang dapat menjadi akibat dari isolasi ekonomi AS terhadap Iran.",
     "yakin": "tinggi",
     "konsep": {
-     "nama": "Korelasi bukan kausalitas",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+     "nama": "Post hoc ergo propter hoc",
+     "kategori": "sesat pikir",
+     "arti": "Menganggap B disebabkan A hanya karena B terjadi setelah A."
     }
    }
   ]
