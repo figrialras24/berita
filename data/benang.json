@@ -211,5 +211,57 @@
     }
    }
   ]
+ },
+ "2026-12-14": {
+  "dibuat": "2026-12-14 06:14",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Burnham discussed football regulator with Man City executives at 2023 meeting",
+      "link": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting"
+     },
+     {
+      "judul": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "Pertemuan antara Andy Burnham dan eksekutif Manchester City",
+    "penjelasan": "Andy Burnham, mantan wali kota Greater Manchester, mendiskusikan regulator sepak bola independen dengan eksekutif Manchester City. Pertemuan ini terjadi sebelum ia menulis surat kepada Premier League tentang aturan fair play finansial. Ledakan di pabrik senjata di Serbia kemudian disebabkan oleh lebih dari 10 ledakan dalam 15 menit. Meski pertemuan antara Burnham dan Manchester City tidak langsung menjadi penyebab ledakan, mungkin ada faktor ketiga yang terkait, misalnya perubahan regulasi atau kebijakan yang mempengaruhi operasional pabrik senjata tersebut.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "judul": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
+     },
+     {
+      "judul": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html"
+     }
+    ],
+    "jenis": "sebab-akibat langsung",
+    "faktor": "Serangan bom di Barič, Serbia",
+    "penjelasan": "Serangan bom di Barič, Serbia menyebabkan 14 kematian dan lebih dari 1,700 luka. Serangan bom tersebut juga menyebabkan serangkaian ledakan di gudang senjata di Serbia, yang mengakibatkan kerugian besar. Ledakan di gudang senjata tersebut menimbulkan kekhawatiran tentang keamanan dan kewaspadaan. Rantai sebab-akibatnya jelas, yaitu serangan bom yang kemudian menyebabkan ledakan di gudang senjata.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Second-order thinking",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Memikirkan akibat dari akibat, bukan hanya dampak langsung yang terlihat."
+    }
+   }
+  ]
  }
 }
