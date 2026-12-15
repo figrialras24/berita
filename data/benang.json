@@ -263,5 +263,53 @@
     }
    }
   ]
+ },
+ "2026-12-15": {
+  "dibuat": "2026-12-15 19:52",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Kacau! RI Rugi Rp 22 Triliun per Tahun Gegara Bencana Alam",
+      "link": "https://www.cnbcindonesia.com/news/20261214181454-4-794114/kacau-ri-rugi-rp-22-triliun-per-tahun-gegara-bencana-alam"
+     },
+     {
+      "judul": "Ratusan Rumah Terendam Banjir di Parung Panjang, 1.257 Warga Terdampak",
+      "link": "https://www.cnnindonesia.com/nasional/20261214173048-24-1438739/ratusan-rumah-terendam-banjir-di-parung-panjang-1257-warga-terdampak"
+     }
+    ],
+    "jenis": "kebetulan saja",
+    "faktor": "cuaca ekstrem",
+    "penjelasan": "Banjir di Parung Panjang, Bogor, dan dampak bencana alam di India mungkin tampak berhubungan karena terjadi pada bulan yang sama, namun faktor utama yang memicunya adalah perubahan cuaca ekstrem. Meski terjadi secara serentak, tidak ada bukti kuat bahwa satu peristiwa mempengaruhi yang lain.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Dozens of Miners Missing After Deadly Blast in India",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html"
+     },
+     {
+      "judul": "BNPB: 3 korban banjir di Bali ditemukan meninggal, satu masih dicari",
+      "link": "https://www.antaranews.com/berita/5922494/bnpb-3-korban-banjir-di-bali-ditemukan-meninggal-satu-masih-dicari"
+     }
+    ],
+    "jenis": "kebetulan saja",
+    "faktor": "banjir",
+    "penjelasan": "Ditemukannya tiga korban banjir di Bali dan hilangnya miner di India mungkin tampak berhubungan karena keduanya terjadi akibat banjir. Namun, faktor utama yang memicunya adalah perubahan cuaca ekstrem. Ini menunjukkan bahwa keduanya kebetulan saja dan tidak ada hubungan sebab-akibat langsung.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   }
+  ]
  }
 }
