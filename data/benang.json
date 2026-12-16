@@ -311,5 +311,53 @@
     }
    }
   ]
+ },
+ "2026-12-16": {
+  "dibuat": "2026-12-16 13:51",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Anak 11 Tahun Terseret Banjir Bali Ditemukan Tewas Terapung di Laut",
+      "link": "https://www.cnnindonesia.com/nasional/20261216121259-20-1439495/anak-11-tahun-terseret-banjir-bali-ditemukan-tewas-terapung-di-laut"
+     },
+     {
+      "judul": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
+     }
+    ],
+    "jenis": "kebetulan saja",
+    "faktor": "curah hujan La Nina",
+    "penjelasan": "Banjir di Bali (Artikel 13) terjadi karena curah hujan yang tinggi akibat La Nina. Di sisi lain, peningkatan kebakaran hutan dan hama di wilayah Eropa (Artikel 14) juga dipicu oleh La Nina. Kedua fenomena ini tampak berhubungan karena keduanya disebabkan oleh La Nina, tetapi bukan karena satu menimbulkan yang lain. Hal ini menunjukkan bahwa La Nina mempengaruhi cuaca dan lingkungan di kedua wilayah secara tidak langsung.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Wapres Amran: Masalah Papua Tak Cukup Keamanan, Butuh Kesejahteraan",
+      "link": "https://www.cnnindonesia.com/nasional/20261216115006-20-1439484/wapres-amran-masalah-papua-tak-cukup-keamanan-butuh-kesejahteraan"
+     },
+     {
+      "judul": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "perjanjian perdagangan",
+    "penjelasan": "Wapres Amran Sulaiman menekankan pentingnya pengembangan ekonomi di Papua (Artikel 27) sebagai solusi bagi masalah di daerah tersebut. Pada saat yang sama, Uni Eropa (UE) dan India berdiskusi tentang kemungkinan perjanjian perdagangan (Artikel 28). Kedua berita ini tampak berhubungan karena perjanjian perdagangan dapat mempengaruhi ekonomi daerah, seperti Papua, namun faktanya, perjanjian perdagangan antara UE dan India tidak secara langsung mempengaruhi masalah Papua. Ini menunjukkan bahwa keduanya dipicu oleh faktor ketiga, yaitu dinamika ekonomi global.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Korelasi bukan kausalitas",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+    }
+   }
+  ]
  }
 }
