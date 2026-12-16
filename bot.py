@@ -628,68 +628,131 @@ def prioritas(a):
 # ---------- Benang merah antarberita ----------
 
 BENANG = DATA / "benang.json"
-JENIS = ["sebab-akibat langsung", "faktor ketiga", "kebetulan saja", "sebab terbalik"]
-YAKIN = ["rendah", "sedang", "tinggi"]
+JENIS = ["sebab-akibat langsung", "faktor ketiga"]
+STATUS = ["tertulis di berita", "sangat mungkin", "dipaksakan", "tidak"]
+LOLOS = STATUS[:2]
 
-PROMPT_BENANG = """Kamu pemikir yang suka menghubungkan titik-titik (connect the dots), tapi jujur soal
-bedanya korelasi dan sebab-akibat. Jawab dalam BAHASA INDONESIA, format JSON.
+PROMPT_BENANG = """Kamu analis yang sangat skeptis soal korelasi dan sebab-akibat. Jawab dalam BAHASA INDONESIA,
+format JSON.
 
-Contoh cara berpikir: grafik serangan hiu dan penjualan es krim naik-turun bersamaan. Itu bukan karena
-es krim memancing hiu; keduanya dipicu faktor ketiga yaitu musim panas (orang lebih banyak berenang dan
-lebih banyak beli es krim).
+Tugas: cari hubungan NYATA antara dua berita yang peristiwanya BERBEDA. Kebanyakan berita dalam satu hari
+memang tidak berhubungan, jadi daftar kosong adalah jawaban yang benar bila tak ada yang kuat.
 
-Daftar berita hari ini:
+Hanya ada dua jenis hubungan:
+- "faktor ketiga": satu penyebab konkret memicu KEDUA peristiwa. Contoh: serangan hiu dan penjualan es krim
+  sama-sama naik karena musim panas.
+- "sebab-akibat langsung": peristiwa di satu berita menyebabkan peristiwa di berita lain, dan langkahnya
+  bisa dijelaskan.
+
+JANGAN usulkan:
+- dua liputan tentang peristiwa yang sama;
+- berita yang hanya bertema mirip (sama-sama politik, perang, kejahatan, atau bencana);
+- faktor yang terlalu umum, misalnya "situasi politik", "masalah ekonomi", "konflik", "hubungan internasional".
+
+Daftar berita:
 {daftar}
 
-Cari 2-3 hubungan tersembunyi yang paling menarik antara DUA ATAU LEBIH berita di atas (berita yang
-berbeda topik lebih menarik). Untuk tiap hubungan isi:
-- artikel: nomor-nomor berita yang terhubung (minimal 2).
-- jenis: salah satu dari: {jenis}.
-  "faktor ketiga" = keduanya dipicu hal lain; "kebetulan saja" = tampak berhubungan padahal tidak;
-  "sebab terbalik" = yang dikira akibat justru penyebab.
-- faktor: 2-6 kata, penyebab bersama atau penghubungnya (misal "musim hujan La Nina", "tahun politik").
-- penjelasan: 3-4 kalimat, rantai sebab-akibat langkah demi langkah dan kenapa jenisnya begitu.
-- yakin: seberapa yakin hubungan ini nyata (rendah, sedang, tinggi). Jujur: dugaan longgar = rendah.
-- konsep: konsep dari daftar yang paling cocok: {konsep}
+Isi "benang" dengan 0 sampai 4 usulan. Untuk tiap usulan:
+- faktor: 2-6 kata, penyebab konkret yang disebut atau jelas tersirat di berita.
+- jenis: salah satu dari {jenis}.
+- artikel: tepat 2 nomor berita yang dipicu faktor itu. Untuk sebab-akibat langsung, nomor penyebab
+  ditulis lebih dulu."""
 
-Jangan mengarang fakta di luar ringkasan. Bila hubungannya hanya dugaan, katakan "bisa jadi"."""
+PROMPT_PERIKSA = """Kamu pemeriksa fakta yang skeptis. Seseorang mengklaim dua berita ini berhubungan. Anggap klaim itu
+salah sampai isi berita mendukungnya. Jawab dalam BAHASA INDONESIA, format JSON.
+
+Berita A: {a}
+Berita B: {b}
+
+Klaim ({jenis}): {klaim}
+
+Isi berurutan:
+- peristiwa_sama: true bila A dan B meliput peristiwa yang sama.
+- penyebab_a: penyebab peristiwa A menurut isi berita, atau "tidak disebut".
+- penyebab_b: penyebab peristiwa B menurut isi berita, atau "tidak disebut".
+- status_a: {tanya_a}
+- status_b: {tanya_b}
+  Pilihan status: "tertulis di berita", "sangat mungkin" (mekanismenya jelas dan lazim),
+  "dipaksakan" (butuh lompatan logika), "tidak".
+- penjelasan: 2-3 kalimat untuk pembaca awam tentang bagaimana keduanya terhubung. Sebut peristiwanya, jangan
+  tulis "berita A" atau "berita B". Jangan menambah fakta di luar isi berita; bila dugaan, tulis "bisa jadi"."""
+
+
+def periksa_benang(a, b, jenis, faktor, model):
+    """Uji satu usulan hanya dengan dua beritanya. Kembalikan (hasil, alasan ditolak)."""
+    if mirip(kata(a["judul"]), kata(b["judul"])) >= 0.5:
+        return None, "peristiwa sama"
+    if jenis == "faktor ketiga":
+        klaim = f'keduanya dipicu oleh "{faktor}"'
+        tanya_a = f'apakah "{faktor}" memicu peristiwa A?'
+        tanya_b = f'apakah "{faktor}" memicu peristiwa B?'
+    else:
+        klaim = f'peristiwa A menyebabkan peristiwa B lewat "{faktor}"'
+        tanya_a = f'apakah peristiwa A menimbulkan "{faktor}"?'
+        tanya_b = f'apakah "{faktor}" dari peristiwa A itu menyebabkan peristiwa B?'
+    status = {"type": "string", "enum": STATUS}
+    sifat = {"peristiwa_sama": {"type": "boolean"}, "penyebab_a": TEKS, "penyebab_b": TEKS,
+             "status_a": status, "status_b": status,
+             "penjelasan": TEKS}
+    isi_a, isi_b = (f"{x['judul']} - {x['analisis']['ringkasan']}" for x in (a, b))
+    j = tanya(PROMPT_PERIKSA.format(a=isi_a, b=isi_b, jenis=jenis, klaim=klaim, tanya_a=tanya_a, tanya_b=tanya_b),
+              {"type": "object", "properties": sifat, "required": list(sifat)}, model, suhu=0)
+    if j["peristiwa_sama"]:
+        return None, "peristiwa sama"
+    # Model 7B terlalu murah hati soal sebab-akibat langsung, jadi akibatnya harus tertulis di berita.
+    cukup_b = LOLOS if jenis == "faktor ketiga" else STATUS[:1]
+    if j["status_a"] not in LOLOS or j["status_b"] not in cukup_b:
+        return None, f"A {j['status_a']}, B {j['status_b']}"
+    k = "Variabel pengganggu" if jenis == "faktor ketiga" else None
+    return {
+        "artikel": [{"judul": x["judul"], "link": x["link"]} for x in (a, b)],
+        "jenis": jenis,
+        "faktor": faktor,
+        "penjelasan": j["penjelasan"],
+        "yakin": "tinggi" if j["status_a"] == j["status_b"] == STATUS[0] else "sedang",
+        "konsep": {"nama": k, **KONSEP[k]} if k in KONSEP else None,
+    }, None
+
+
+def gabung_benang(lama, baru):
+    """Pertahankan temuan run sebelumnya di hari yang sama, asalkan sudah lolos pemeriksaan."""
+    if lama.get("diperiksa"):
+        kunci = {frozenset(r["link"] for r in x["artikel"]) for x in baru["benang"]}
+        baru["benang"] += [x for x in lama["benang"] if frozenset(r["link"] for r in x["artikel"]) not in kunci]
+    return baru
 
 
 def benang_merah(daftar, model):
-    """Cari 2-3 hubungan tersembunyi antarberita hari ini."""
+    """Usulkan hubungan antarberita, lalu simpan hanya yang lolos pemeriksaan (bisa kosong)."""
     ada = [a for a in daftar if "analisis" in a][:30]
     if len(ada) < 4:
         return None
     teks = "\n".join(f"[{i}] ({a['analisis']['topik']}) {a['judul']} - {a['analisis']['ringkasan']}"
                      for i, a in enumerate(ada, 1))
     skema = {"type": "object", "properties": {"benang": {
-        "type": "array", "minItems": 1, "maxItems": 3,
+        "type": "array", "minItems": 0, "maxItems": 4,
         "items": {"type": "object", "properties": {
-            "artikel": {"type": "array", "items": {"type": "integer"}, "minItems": 2},
-            "jenis": {"type": "string", "enum": JENIS},
             "faktor": TEKS,
-            "penjelasan": TEKS,
-            "yakin": {"type": "string", "enum": YAKIN},
-            "konsep": {"type": "string", "enum": NAMA_KONSEP},
-        }, "required": ["artikel", "jenis", "faktor", "penjelasan", "yakin", "konsep"]}}},
+            "jenis": {"type": "string", "enum": JENIS},
+            "artikel": {"type": "array", "items": {"type": "integer"}, "minItems": 2, "maxItems": 2},
+        }, "required": ["artikel", "jenis", "faktor"]}}},
         "required": ["benang"]}
-    j = tanya(PROMPT_BENANG.format(daftar=teks, jenis=", ".join(JENIS), konsep=", ".join(NAMA_KONSEP)),
-              skema, model, suhu=0.6)
-    hasil = []
-    for b in j.get("benang", []):
-        nomor = sorted({n for n in b.get("artikel", []) if 1 <= n <= len(ada)})
-        if len(nomor) < 2:
+    j = tanya(PROMPT_BENANG.format(daftar=teks, jenis=", ".join(JENIS)), skema, model, suhu=0.4)
+    hasil, dilihat = [], set()
+    for u in j.get("benang", []):
+        nomor = u["artikel"]
+        pasangan = frozenset(nomor)
+        if len(pasangan) < 2 or pasangan in dilihat or not all(1 <= n <= len(ada) for n in nomor):
             continue
-        k = b.get("konsep")
-        hasil.append({
-            "artikel": [{"judul": ada[n - 1]["judul"], "link": ada[n - 1]["link"]} for n in nomor],
-            "jenis": b["jenis"] if b.get("jenis") in JENIS else "faktor ketiga",
-            "faktor": b.get("faktor", ""),
-            "penjelasan": b.get("penjelasan", ""),
-            "yakin": b["yakin"] if b.get("yakin") in YAKIN else "rendah",
-            "konsep": {"nama": k, **KONSEP[k]} if k in KONSEP else None,
-        })
-    return {"dibuat": datetime.now().strftime("%Y-%m-%d %H:%M"), "jumlah": len(ada), "benang": hasil}
+        dilihat.add(pasangan)
+        a, b = (ada[n - 1] for n in nomor)
+        lolos, alasan = periksa_benang(a, b, u["jenis"], u["faktor"], model)
+        print(f"  {'LOLOS' if lolos else 'DITOLAK (' + alasan + ')'}: {u['jenis']} / {u['faktor']}: "
+              f"{a['judul'][:60]} <> {b['judul'][:60]}")
+        if lolos:
+            hasil.append(lolos)
+    return {"dibuat": datetime.now().strftime("%Y-%m-%d %H:%M"), "jumlah": len(ada), "benang": hasil,
+            "diperiksa": True}
 
 
 META = ("judul", "link", "isi", "waktu", "sumber", "wilayah", "viral", "terkait")
@@ -870,7 +933,7 @@ def main():
             urut = sorted((a for a in artikel if "analisis" in a), key=prioritas, reverse=True)
             b = benang_merah(urut, args.model)
             if b:
-                benang[hari] = b
+                benang[hari] = gabung_benang(benang.get(hari, {}), b)
                 simpan(BENANG, dict(sorted(benang.items())[-14:]))
                 print(f"  {len(b['benang'])} benang merah, {time.time() - mulai:.0f}s")
         except Exception as e:

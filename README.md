@@ -11,9 +11,9 @@ Ambil berita terbaru dari media Indonesia dan global lewat RSS, lalu Ollama
   lokalisasi membuat prostitusi menyebar diam-diam)
 - **konsep akademis** per lensa dan per efek (bias kognitif, sesat pikir, efek kebijakan),
   dipilih dari daftar tetap di `konsep.json` beserta artinya; daftar bisa ditambah sendiri
-- **benang merah hari ini**: 1-3 hubungan tersembunyi antarberita, diberi label sebab-akibat
-  langsung, faktor ketiga, kebetulan saja, atau sebab terbalik (ingat contoh serangan hiu dan
-  penjualan es krim yang sama-sama dipicu musim panas)
+- **benang merah hari ini**: hubungan antarberita berlabel sebab-akibat langsung atau faktor ketiga
+  (ingat contoh serangan hiu dan penjualan es krim yang sama-sama dipicu musim panas). Tiap usulan
+  diperiksa ulang, jadi bagian ini sering kosong bila tak ada hubungan yang kuat
 - **kemungkinan paling ekstrem** ke dua arah (skenario terbaik paling jauh dan kecurigaan
   paling sinis) beserta perkiraan peluangnya; ini spekulasi, bukan fakta
 - untuk 5 berita teratas (viral/paling banyak diliput): **apa kata riset** per lensa (jurnal ilmiah dari

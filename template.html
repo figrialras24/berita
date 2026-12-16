@@ -279,7 +279,12 @@ function kalimatPertama(t) {
 
 (function benangMerah() {
   const b = DATA.benang;
-  if (!b || !b.benang?.length) return;
+  if (!b) return;
+  if (!b.benang?.length) {
+    $("benang").innerHTML = `<p class="label">Tidak ada hubungan kuat antarberita hari ini.</p>`;
+    $("benangPanel").hidden = false;
+    return;
+  }
   const idx = link => artikel.findIndex(a => a.link === link);
   const warnaJenis = { "sebab-akibat langsung": "var(--neg)", "faktor ketiga": "var(--pos)",
                        "kebetulan saja": "var(--net)", "sebab terbalik": "var(--neg)" };

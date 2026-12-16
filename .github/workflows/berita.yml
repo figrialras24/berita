@@ -60,7 +60,7 @@ jobs:
           ollama pull qwen2.5:7b
 
       - name: Jalankan bot
-        run: python bot.py --per-sumber "${{ inputs.per_sumber || '2' }}" --riset "${{ inputs.riset || '5' }}" --batas-menit "${{ inputs.batas_menit || '150' }}" --model qwen2.5:7b
+        run: python -u bot.py --per-sumber "${{ inputs.per_sumber || '2' }}" --riset "${{ inputs.riset || '5' }}" --batas-menit "${{ inputs.batas_menit || '150' }}" --model qwen2.5:7b
 
       - name: Simpan data (cache dan riwayat tren)
         run: |
