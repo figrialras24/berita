@@ -313,51 +313,31 @@
   ]
  },
  "2026-12-16": {
-  "dibuat": "2026-12-16 13:51",
+  "dibuat": "2026-12-16 22:57",
   "jumlah": 30,
   "benang": [
    {
     "artikel": [
      {
-      "judul": "Anak 11 Tahun Terseret Banjir Bali Ditemukan Tewas Terapung di Laut",
-      "link": "https://www.cnnindonesia.com/nasional/20261216121259-20-1439495/anak-11-tahun-terseret-banjir-bali-ditemukan-tewas-terapung-di-laut"
+      "judul": "Avengers: Doomsday Tayang di Bioskop, Robert Downey Jr. Kembali sebagai Musuh Para Superhero",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObloyZ1V1WXRhNlJ0WFZNVU5KNGgtT1RfMnQ4dk9xTUljY0M2Y1VPSVZGdTFmUTc0SjA1TDFQRWpPX3FDcXk5MDdXcC1GMXB2VE5ibXBNc29aSk1BSk82Y2ROT1Q5T0gxLTRqUHkzZFFqcmM3ZGdwZ2dycGhaZEQzajhZM1pIU01PQnV2T3I1Wm9GU1Zid2F2cHV2ZDNJZGg3Ym5xaXVWeDJUQQ?oc=5"
      },
      {
-      "judul": "Why Europe’s protected areas are increasingly at risk of wildfire",
-      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
-     }
-    ],
-    "jenis": "kebetulan saja",
-    "faktor": "curah hujan La Nina",
-    "penjelasan": "Banjir di Bali (Artikel 13) terjadi karena curah hujan yang tinggi akibat La Nina. Di sisi lain, peningkatan kebakaran hutan dan hama di wilayah Eropa (Artikel 14) juga dipicu oleh La Nina. Kedua fenomena ini tampak berhubungan karena keduanya disebabkan oleh La Nina, tetapi bukan karena satu menimbulkan yang lain. Hal ini menunjukkan bahwa La Nina mempengaruhi cuaca dan lingkungan di kedua wilayah secara tidak langsung.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Korelasi bukan kausalitas",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
-    }
-   },
-   {
-    "artikel": [
-     {
-      "judul": "Wapres Amran: Masalah Papua Tak Cukup Keamanan, Butuh Kesejahteraan",
-      "link": "https://www.cnnindonesia.com/nasional/20261216115006-20-1439484/wapres-amran-masalah-papua-tak-cukup-keamanan-butuh-kesejahteraan"
-     },
-     {
-      "judul": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+      "judul": "Chris Hemsworth Reveals He Had to ‘Bribe’ Daughter India, 14, to Reprise Her Role in Avengers",
+      "link": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369"
      }
     ],
     "jenis": "faktor ketiga",
-    "faktor": "perjanjian perdagangan",
-    "penjelasan": "Wapres Amran Sulaiman menekankan pentingnya pengembangan ekonomi di Papua (Artikel 27) sebagai solusi bagi masalah di daerah tersebut. Pada saat yang sama, Uni Eropa (UE) dan India berdiskusi tentang kemungkinan perjanjian perdagangan (Artikel 28). Kedua berita ini tampak berhubungan karena perjanjian perdagangan dapat mempengaruhi ekonomi daerah, seperti Papua, namun faktanya, perjanjian perdagangan antara UE dan India tidak secara langsung mempengaruhi masalah Papua. Ini menunjukkan bahwa keduanya dipicu oleh faktor ketiga, yaitu dinamika ekonomi global.",
-    "yakin": "sedang",
+    "faktor": "Film superhero",
+    "penjelasan": "Kedua berita ini berhubungan dengan film superhero Avengers, namun peristiwa yang diliput berbeda. Berita A mengenai peran Robert Downey Jr. sebagai musuh utama dalam film Avengers: Doomsday, sementara Berita B mengenai dinamika keluarga Chris Hemsworth dalam menerima tawaran peran untuk film Avengers.",
+    "yakin": "tinggi",
     "konsep": {
-     "nama": "Korelasi bukan kausalitas",
+     "nama": "Variabel pengganggu",
      "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
     }
    }
-  ]
+  ],
+  "diperiksa": true
  }
 }
