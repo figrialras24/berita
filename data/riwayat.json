@@ -232,24 +232,24 @@
   }
  },
  "2026-12-19": {
-  "semua": -0.105,
-  "jumlah": 98,
+  "semua": -0.081,
+  "jumlah": 90,
   "topik": {
-   "olahraga": 0.083,
-   "hukum": -0.125,
-   "politik": -0.2,
-   "kesehatan": -0.179,
-   "lingkungan": -0.062,
+   "politik": -0.091,
+   "kesehatan": -0.139,
+   "konflik": -0.182,
    "sosial": 0.1,
-   "ekonomi": -0.029,
+   "olahraga": 0.094,
+   "teknologi": -0.167,
    "lainnya": 0.0,
-   "konflik": -0.227,
-   "teknologi": -0.125,
-   "bencana": -0.167
+   "hukum": -0.25,
+   "ekonomi": 0.0,
+   "lingkungan": -0.062,
+   "bencana": -0.2
   },
   "wilayah": {
-   "indonesia": -0.052,
-   "global": -0.2
+   "global": -0.161,
+   "indonesia": -0.038
   }
  }
 }
