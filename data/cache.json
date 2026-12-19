@@ -39045,5 +39045,1206 @@
    "sumber": "NYT World",
    "wilayah": "global"
   }
+ },
+ "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUU3QlR3S00zeGtrOG1YZWFJZ2UzQXVrU1dSQllLUjRWeW1RUEo0dlVLTXJKRzJWeDBlV1V3NHBQOFE3WkYzdnZjcEVIVXBSdXhNeEdpV2VHNXhGMm5vVjZRTWVENHhOUUdNRDRvOVRTM05hMW1HY080U21JVzZMSEtyRjRpTVdzZkJtbFpOcjdWd3Z6QVBfMUdYaFJZZDdTc1VtZnI5U3NvZVJIUXBwNndlQm5nVG51MUtuY2VBckVkdk9IaTM1dUxZTmtMd1l5enIw?oc=5": {
+  "ringkasan": "Berita ini mengenai reaksi media Inggris terhadap penampilan pemain sepak bola Cody Gakpo setelah pertandingan antara Liverpool dan Tottenham Hotspur. Penampilan Gakpo mendapat perhatian khusus dari media lokal.",
+  "topik": "olahraga",
+  "lensa_positif": "Orang-orang yang mendukung Gakpo menganggap penampilannya sebagai tanda pertumbuhan karirnya. Dukungan ini dapat meningkatkan motivasi Gakpo dan membantu Liverpool dalam persaingan kompetitif.",
+  "argumen_positif": [
+   "Dukungan media dapat memotivasi Gakpo untuk terus berprestasi.",
+   "Peningkatan popularitas dapat membantu Liverpool dalam menarik penonton dan pemain.",
+   "Media positif dapat meningkatkan citra klub dan pemain di mata publik."
+  ],
+  "lensa_negatif": "Beberapa kritikus menganggap bahwa terlalu banyak perhatian pada Gakpo bisa menurunkan performa tim. Terlalu banyak perhatian juga dapat menimbulkan tekanan pada pemain.",
+  "argumen_negatif": [
+   "Terlalu banyak perhatian pada satu pemain dapat menurunkan performa tim.",
+   "Tekanan dari media dapat merugikan Gakpo dan tim.",
+   "Perhatian berlebihan dapat mengarah pada overconfidence."
+  ],
+  "emosi": "senang",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Jika tekanan dari media berlebihan, Gakpo mungkin merasa terlalu dipaksa dan ini dapat mempengaruhi performanya, mengakibatkan penurunan kinerja tim dalam jangka panjang.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Dukungan massal dari media dapat meningkatkan semangat Gakpo dan semangat tim."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Tim mungkin terlalu fokus pada Gakpo sehingga mengabaikan pemain lain."
+   },
+   "kunci": {
+    "positif": "player development",
+    "negatif": "player pressure"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Gakpo menjadi bintang utama dan membawa Liverpool ke era kejayaan baru.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Gakpo terlalu dipaksa dan akhirnya mengundurkan diri dari tim.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:21:34.529185+00:00",
+  "_meta": {
+   "judul": "Media Inggris sepakat soal penampilan Cody Gakpo seusai Liverpool vs Tottenham Hotspur",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUU3QlR3S00zeGtrOG1YZWFJZ2UzQXVrU1dSQllLUjRWeW1RUEo0dlVLTXJKRzJWeDBlV1V3NHBQOFE3WkYzdnZjcEVIVXBSdXhNeEdpV2VHNXhGMm5vVjZRTWVENHhOUUdNRDRvOVRTM05hMW1HY080U21JVzZMSEtyRjRpTVdzZkJtbFpOcjdWd3Z6QVBfMUdYaFJZZDdTc1VtZnI5U3NvZVJIUXBwNndlQm5nVG51MUtuY2VBckVkdk9IaTM1dUxZTmtMd1l5enIw?oc=5",
+   "isi": "",
+   "waktu": "2026-12-19T20:37:57+00:00",
+   "sumber": "Goal.com",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "X",
+    "kata": "Gakpo",
+    "volume": ""
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "player development",
+    "teks": "[P2] menemukan bahwa dukungan dari orang tua dapat memfasilitasi pertumbuhan karir seorang atlet. Dalam konteks Cody Gakpo, dukungan dari media dapat meningkatkan motivasi dan semangatnya, yang pada gilirannya dapat membantu Liverpool dalam persaingan kompetitif. Namun, [P2] juga menunjukkan bahwa tekanan berlebihan dari orang tua dapat merusak hubungan antara orang tua dan anak, yang mungkin tidak terjadi dalam kasus ini karena penampilan positif Gakpo.",
+    "jurnal": [
+     {
+      "judul": "Transfer Fee Regulations and Player Development",
+      "tahun": 2006,
+      "penulis": [
+       "Marko Terviö"
+      ],
+      "terbitan": "Journal of the European Economic Association",
+      "dikutip": 42,
+      "link": "https://doi.org/10.1162/jeea.2006.4.5.957",
+      "relevansi": 3
+     },
+     {
+      "judul": "How Parents Influence Junior Tennis Players’ Development: Qualitative Narratives",
+      "tahun": 2010,
+      "penulis": [
+       "Larry Lauer",
+       "Daniel R. Gould",
+       "Nathan Roman"
+      ],
+      "terbitan": "Journal of Clinical Sport Psychology",
+      "dikutip": 113,
+      "link": "https://doi.org/10.1123/jcsp.4.1.69",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "player pressure",
+    "teks": "[N1] menunjukkan bahwa tekanan dari klub dan pemain dapat mempengaruhi motivasi dan kesehatan psikologis pelatih. Dalam konteks Gakpo, terlalu banyak perhatian dari media dapat menimbulkan tekanan pada pemain, yang mungkin mengganggu performanya. Namun, [N1] juga menunjukkan bahwa dukungan yang tepat dari klub dapat membantu mengurangi tekanan ini.",
+    "jurnal": [
+     {
+      "judul": "Club and Players' Pressures on the Motivation, Vitality and Stress of Development Coaches",
+      "tahun": 2015,
+      "penulis": [
+       "Saül Alcaraz",
+       "Carme Viladrich",
+       "Miquel Torregrossa"
+      ],
+      "terbitan": "International Journal of Sports Science & Coaching",
+      "dikutip": 21,
+      "link": "https://doi.org/10.1260/1747-9541.10.2-3.365",
+      "relevansi": 4
+     }
+    ]
+   },
+   "kesimpulan": "Berdasarkan analisis, riset [P2] lebih relevan dan mendukung lensa positif, karena menekankan pentingnya dukungan untuk pertumbuhan karir seorang atlet. Namun, riset [N1] juga menunjukkan bahwa tekanan dari media dapat berdampak negatif. Oleh karena itu, penting bagi klub dan manajemen untuk menjaga keseimbangan antara memberikan dukungan dan mengurangi tekanan pada pemain. Studi lebih lanjut diperlukan untuk memahami bagaimana dukungan dan tekanan dapat dipertimbangkan dalam manajemen karir seorang atlet profesional."
+  }
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1JKYnV1R3NMU0xGbEdPZ2lSTm9hbUprSEl2NC1FWEFkMExYLVJkMTkzYzJuejcwbDNtdXdvb08zSHV1WnJQM1JkY3RBSFBIYVh6cTlnVTJJYkFSdlZYOVR2NGYxLUEwWnN2M0NkV0FDX1NnVW9xR0s0NHJ1OTEwMTNKMmlCcnZ4Wk93dU5rOFBKMl9rdzN6d05kU1RONkpsMWNkb2dHWVJaZkIw0gGyAUFVX3lxTE1BMHV5NnAtUjliMTRFLXduQnBkRlgwQUZwLUs1X19uWUdvdk90cE15dVpFUlQ5Z0c1Sk4wTzc2Vk1nV3liRFJhNlpwRHUycDZCVlF5dC1tMzBmcnB1a1h1X0hXQ1BDZjA1QXFaOUptREQzMU4zUUlRZHBjdEZyZVNYSmhRN2hwYTBhT0xMX0NjU1BYT3VPNms1NkxwOVpEOTlpMXk1QWpObmpVeV83T2cxa3c?oc=5": {
+  "ringkasan": "Gakpo membawa Liverpool unggul di babak pertama atas Tottenham Hotspur dalam pertandingan sepak bola. Ini penting karena menunjukkan performa pemain dan skor awal pertandingan.",
+  "topik": "olahraga",
+  "lensa_positif": "Performa Gakpo menunjukkan bahwa Liverpool masih menjadi tim kuat di Premier League. Ini bisa memotivasi tim untuk terus berjuang dan mencapai kemenangan. Peluang ini juga bisa memperkuat posisi Liverpool di klasemen.",
+  "argumen_positif": [
+   "Gakpo mencetak gol, membantu Liverpool unggul, yang bisa memperkuat posisi tim di klasemen.",
+   "Performa Gakpo menunjukkan kualitas tim Liverpool yang tetap stabil, meski tanpa beberapa pemain kunci.",
+   "Gol awal dapat membangun moral pemain Liverpool untuk bermain dengan lebih percaya diri."
+  ],
+  "lensa_negatif": "Performa awal Liverpool mungkin membuat mereka meremehkan lawan, yang bisa berakibat buruk jika Tottenham Hotspur membalas serangan pada babak kedua.",
+  "argumen_negatif": [
+   "Gol awal Liverpool mungkin membuat mereka meremehkan Tottenham Hotspur, yang bisa berakibat buruk jika Tottenham Hotspur membalas serangan pada babak kedua.",
+   "Performa awal yang baik mungkin membuat pemain Liverpool menjadi lebih santai, yang bisa menurunkan konsentrasi mereka.",
+   "Gol awal Liverpool mungkin membuat pelatih Liverpool merelaksasi strategi pertahanan, yang bisa menjadi celah bagi Tottenham Hotspur."
+  ],
+  "emosi": "senang",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Jika Liverpool meremehkan Tottenham Hotspur, bisa jadi mereka kehilangan konsentrasi dan mengalami kekalahan pada babak kedua, yang bisa merusak moral tim.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Meski Liverpool unggul, hal ini mungkin membuat mereka lebih berani mengambil risiko dalam pertahanan, yang bisa membuat pertahanan mereka menjadi lebih rentan."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Liverpool mungkin merasa terpaksa untuk terus bermain dengan cara yang sama meski sudah unggul, tanpa mencoba strategi baru yang mungkin lebih efektif."
+   },
+   "kunci": {
+    "positif": "Liverpool performance",
+    "negatif": "overconfidence"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Liverpool bisa menjadi tim yang dominan di Premier League, dengan performa Gakpo yang luar biasa dan kemenangan beruntun.",
+   "peluang_positif": "besar",
+   "ekstrem_negatif": "Performa awal yang baik bisa membuat Liverpool meremehkan lawan, yang bisa berakibat buruk jika Tottenham Hotspur membalas serangan pada babak kedua dan mengalami kekalahan besar.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T21:25:11.201715+00:00",
+  "_meta": {
+   "judul": "Gakpo Bawa Liverpool Ungguli Spurs di Babak Pertama",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1JKYnV1R3NMU0xGbEdPZ2lSTm9hbUprSEl2NC1FWEFkMExYLVJkMTkzYzJuejcwbDNtdXdvb08zSHV1WnJQM1JkY3RBSFBIYVh6cTlnVTJJYkFSdlZYOVR2NGYxLUEwWnN2M0NkV0FDX1NnVW9xR0s0NHJ1OTEwMTNKMmlCcnZ4Wk93dU5rOFBKMl9rdzN6d05kU1RONkpsMWNkb2dHWVJaZkIw0gGyAUFVX3lxTE1BMHV5NnAtUjliMTRFLXduQnBkRlgwQUZwLUs1X19uWUdvdk90cE15dVpFUlQ5Z0c1Sk4wTzc2Vk1nV3liRFJhNlpwRHUycDZCVlF5dC1tMzBmcnB1a1h1X0hXQ1BDZjA1QXFaOUptREQzMU4zUUlRZHBjdEZyZVNYSmhRN2hwYTBhT0xMX0NjU1BYT3VPNms1NkxwOVpEOTlpMXk1QWpObmpVeV83T2cxa3c?oc=5",
+   "isi": "",
+   "waktu": "2026-12-19T18:35:24+00:00",
+   "sumber": "detikSport",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "X",
+    "kata": "Solanke",
+    "volume": ""
+   }
+  }
+ },
+ "https://onefootball.com/es/noticias/la-semana-de-rojas-del-barca-podria-arruinar-el-recital-de-raphinha-43993612": {
+  "ringkasan": "Berita ini membahas tentang kemungkinan performa buruk dari pemain Barcelona, Raphinha, selama pekan di mana ia memakai jersey merah, yang bisa mempengaruhi penampilannya di lapangan.",
+  "topik": "olahraga",
+  "lensa_positif": "Performa Raphinha di laga berjersey merah bisa menjadi peluang untuk membangkitkan semangat fans dan menunjukkan bahwa keberuntungan bukan faktor utama dalam sukses. Dengan dukungan penuh dari fans, performa Raphinha bisa meningkat dan membawa tim menuju kemenangan.",
+  "argumen_positif": [
+   "Fans yang mendukung Raphinha bisa membantu meningkatkan performa pemain.",
+   "Performa Raphinha di laga berjersey merah bisa menjadi momen untuk membangkitkan semangat tim.",
+   "Pencapaian Raphinha di laga berjersey merah bisa menjadi motivasi untuk pemain lain."
+  ],
+  "lensa_negatif": "Performa buruk Raphinha di laga berjersey merah bisa menimbulkan kekhawatiran tentang kemampuannya dan mempengaruhi penampilan tim secara keseluruhan. Fans yang mendukung ini bisa membuat Raphinha merasa tekanan, yang pada akhirnya berdampak negatif.",
+  "argumen_negatif": [
+   "Performa buruk Raphinha di laga berjersey merah bisa menurunkan semangat tim.",
+   "Tekanan dari fans yang mendukung ini bisa mempengaruhi konsistensi Raphinha.",
+   "Kekhawatiran ini bisa mempengaruhi penampilan Raphinha di laga berjersey lainnya."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Jika Raphinha terus merasa tekanan dari dukungan fans, ini bisa mempengaruhi konsistensinya di laga berjersey merah dan merah lainnya, yang pada akhirnya mempengaruhi penampilan tim secara keseluruhan.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Fans yang mendukung Raphinha bisa meningkatkan semangat pemain dan membantu mereka menunjukkan performa terbaik."
+   },
+   "negatif": {
+    "nama": "In-group bias",
+    "kategori": "bias kognitif",
+    "arti": "Lebih membela kelompok sendiri daripada kelompok lain.",
+    "alasan": "Fans yang mendukung Raphinha bisa membuatnya merasa tekanan, yang pada akhirnya berdampak negatif."
+   },
+   "kunci": {
+    "positif": "fan support",
+    "negatif": "fan pressure"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Performa Raphinha di laga berjersey merah bisa menjadi momen kemenangan besar bagi tim, membuat fans semakin mendukungnya.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Performa buruk Raphinha di laga berjersey merah bisa membuat fans kehilangan minat, dan mempengaruhi penampilan tim secara keseluruhan.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T21:28:51.303501+00:00",
+  "_meta": {
+   "judul": "😒 La semana de rojas del Barça podría arruinar el recital de Raphinha",
+   "link": "https://onefootball.com/es/noticias/la-semana-de-rojas-del-barca-podria-arruinar-el-recital-de-raphinha-43993612",
+   "isi": "",
+   "waktu": "2026-12-19T20:50:00+00:00",
+   "sumber": "OneFootball",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "gerard martín",
+    "volume": "200+"
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "fan support",
+    "teks": "[P2] menemukan bahwa faktor-faktor seperti identitas tim dan pemain, serta faktor-faktual seperti lingkungan dan hiburan, mempengaruhi penonton. Temuan ini mendukung lensa positif bahwa dukungan penuh dari fans dapat meningkatkan performa Raphinha, mengindikasikan bahwa keberuntungan bukanlah faktor utama dalam suksesnya.",
+    "jurnal": [
+     {
+      "judul": "Effects of Relative Size and Homogeneity of Sports Fan Community on Potential Fans’ Support Intentions",
+      "tahun": 2019,
+      "penulis": [
+       "Akira Asada",
+       "Yong Jae Ko",
+       "Wonseok Eric Jang"
+      ],
+      "terbitan": "Journal of Sport Management",
+      "dikutip": 36,
+      "link": "https://doi.org/10.1123/jsm.2019-0055",
+      "relevansi": 3
+     },
+     {
+      "judul": "An Exploratory Model of the Antecedent Factors Contributing to Fan Support/Attendance at HBCU Basketball Games",
+      "tahun": 2012,
+      "penulis": [
+       "George Winchester Stone",
+       "Kathryn T. Cort",
+       "Japhet H. Nkonge"
+      ],
+      "terbitan": "Atlantic Marketing Journal",
+      "dikutip": 8,
+      "link": "https://openalex.org/W2128350708",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "fan pressure",
+    "teks": "[N1] menemukan bahwa tekanan dari fans dapat mempengaruhi keberlanjutan klub sepak bola. Temuan ini menunjukkan bahwa performa buruk Raphinha di laga berjersey merah bisa menimbulkan kekhawatiran dan tekanan, yang berdampak negatif pada penampilannya.",
+    "jurnal": [
+     {
+      "judul": "Understanding fan pressures and its impact on football club sustainability: insights from the Colombian context",
+      "tahun": 2024,
+      "penulis": [
+       "Juan Alejandro Hernández-Hernández",
+       "Abraham Allec Londoño Pineda",
+       "José Alejandro Cano"
+      ],
+      "terbitan": "Frontiers in Sports and Active Living",
+      "dikutip": 14,
+      "link": "https://doi.org/10.3389/fspor.2024.1508164",
+      "relevansi": 5
+     }
+    ]
+   },
+   "kesimpulan": "Lensa positif lebih didukung oleh bukti, mengingat [P2] menunjukkan bahwa dukungan fans dapat memotivasi pemain untuk meningkatkan performa. Namun, bukti masih kurang untuk menentukan seberapa besar dampak tekanan fans terhadap performa Raphinha, sehingga perlu lebih banyak penelitian untuk memahami hubungan ini lebih mendalam. Lensa negatif perlu dipantau ke depan untuk memahami bagaimana tekanan fans dapat mempengaruhi performa pemain dalam jangka panjang."
+  }
+ },
+ "https://www.vidio.com/blog/pekan-ke-17-la-liga-2026-27/": {
+  "ringkasan": "Berita ini mengumumkan jadwal pertandingan sepak bola La Liga untuk pekan ke-17 musim 2026/2027, termasuk pertandingan antara Barcelona melawan Sociedad dan Real Madrid melawan Deportivo. Informasi ini penting bagi penggemar sepak bola untuk mengetahui jadwal tayangan nonton.",
+  "topik": "olahraga",
+  "lensa_positif": "Berita ini menawarkan kesempatan bagi penggemar sepak bola untuk merencanakan jadwal nonton dengan tepat. Pertandingan-pertandingan ini menarik karena melibatkan tim-tim besar seperti Barcelona dan Real Madrid.",
+  "argumen_positif": [
+   "Pertandingan antara Barcelona dan Sociedad serta Real Madrid dan Deportivo akan menarik perhatian banyak penggemar.",
+   "Penggemar dapat merencanakan jadwal nonton dengan tepat, memaksimalkan kesempatan untuk menyaksikan pertandingan yang menarik.",
+   "Pertandingan besar ini dapat mendorong penjualan tiket dan peningkatan pendapatan bagi klub-klub yang terlibat."
+  ],
+  "lensa_negatif": "Informasi ini mungkin tidak memberikan informasi baru bagi penggemar yang sudah tahu jadwal pertandingan. Selain itu, pertandingan ini mungkin tidak menarik bagi penggemar yang tidak memantau tim-tim tertentu.",
+  "argumen_negatif": [
+   "Pertandingan antara tim-tim besar mungkin tidak menarik bagi penggemar yang tidak memantau tim-tim tertentu.",
+   "Informasi ini mungkin sudah diketahui oleh penggemar yang sudah tahu jadwal pertandingan.",
+   "Banyak penggemar mungkin lebih tertarik pada pertandingan antar klub kecil yang tidak terlalu dikenal."
+  ],
+  "emosi": "senang",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan permintaan tiket untuk pertandingan besar mungkin membuat tiket pertandingan antar klub kecil menjadi lebih sulit didapatkan, meskipun pertandingan tersebut mungkin lebih menarik bagi sebagian penggemar.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pertandingan antara tim besar cenderung mendapatkan dukungan dari penggemar yang lebih luas, membuat suasana lebih meriah."
+   },
+   "negatif": {
+    "nama": "Confirmation bias",
+    "kategori": "bias kognitif",
+    "arti": "Hanya mencari dan mempercayai informasi yang cocok dengan keyakinan awal.",
+    "alasan": "Penggemar mungkin hanya memerhatikan pertandingan yang mereka minati dan mengabaikan pertandingan lain."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "confirmation bias"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Semua pertandingan La Liga musim 2026/2027 menjadi sangat populer, dengan penonton dan penggemar yang sangat meningkat, dan menjadi pilihan utama untuk nonton.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Peningkatan permintaan tiket untuk pertandingan besar mungkin membuat tiket pertandingan antar klub kecil menjadi sangat sulit didapatkan, bahkan tidak tersedia.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T21:32:48.756571+00:00",
+  "_meta": {
+   "judul": "Tempat Nonton Pekan Ke-17 La Liga 2026/27: Barcelona Hadapi Sociedad, Madrid Tantang Deportivo",
+   "link": "https://www.vidio.com/blog/pekan-ke-17-la-liga-2026-27/",
+   "isi": "",
+   "waktu": "2026-12-19T20:20:00+00:00",
+   "sumber": "Vidio",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "raphinha",
+    "volume": "1000+"
+   }
+  }
+ },
+ "https://www.goal.com/en-in/news/real-riches-flick-s-goldmine-adds-175-million-to-barcelona/bltf67430728c4ee9d3": {
+  "ringkasan": "Barcelona, klub sepak bola, mendapatkan keuntungan finansial signifikan setelah penjualan hak siar pertandingan Flick, pemain sepak bola, kepada stasiun televisi. Hal ini menambah 175 juta euro ke keuangan klub.",
+  "topik": "olahraga",
+  "lensa_positif": "Klub sepak bola bisa mengalokasikan dana tambahan ini untuk meningkatkan kualitas tim, seperti memboyong pemain bintang baru atau memperbaiki fasilitas. Ini juga bisa membantu klub untuk mengurangi utang dan memperkuat ekonomi jangka panjang.",
+  "argumen_positif": [
+   "Dana tambahan bisa digunakan untuk memboyong pemain bintang yang akan meningkatkan kualitas tim.",
+   "Keuangan yang lebih kuat bisa membantu klub untuk mengurangi utang, meningkatkan stabilitas.",
+   "Investasi dalam infrastruktur bisa memperbaiki fasilitas dan meningkatkan pengalaman penonton."
+  ],
+  "lensa_negatif": "Penjualan hak siar secara terus-menerus bisa mengurangi daya tarik pemain untuk bertahan di klub. Selain itu, keuntungan finansial besar bisa membuat klub terlalu konsentrasi pada aspek finansial, mengabaikan aspek manajemen tim.",
+  "argumen_negatif": [
+   "Penjualan berulang kali bisa membuat pemain tidak merasa dihargai, mengurangi loyalitas.",
+   "Klub bisa menjadi terlalu konsentrasi pada aspek finansial, mengabaikan manajemen tim.",
+   "Dana tambahan bisa digunakan untuk kepentingan pribadi pemegang saham, bukan untuk keuntungan tim."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Dana tambahan bisa membuat klub menjadi terlalu konsentrasi pada aspek finansial, mengabaikan manajemen tim. Ini bisa mempengaruhi kinerja jangka panjang klub.",
+   "konsep_efek": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": "Bila dana tersebut digunakan untuk memperbaiki infrastruktur, ini bisa berdampak positif pada semua penonton dan penggemar klub, bukan hanya pada pihak tertentu."
+   },
+   "negatif": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": "Klub bisa merasa aman dengan dana tambahan, sehingga mengambil risiko lebih besar tanpa mempertimbangkan implikasinya."
+   },
+   "kunci": {
+    "positif": "financial health",
+    "negatif": "player retention"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Barcelona menjadi klub terkaya di dunia, memiliki tim yang paling kompetitif, dan menjadi tuan rumah turnamen internasional besar.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Barcelona menjadi terlalu konsentrasi pada aspek finansial, mengabaikan manajemen tim, dan akhirnya gagal dalam kompetisi besar.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:36:32.941984+00:00",
+  "_meta": {
+   "judul": "Real riches: Flick's goldmine adds 175 million to Barcelona",
+   "link": "https://www.goal.com/en-in/news/real-riches-flick-s-goldmine-adds-175-million-to-barcelona/bltf67430728c4ee9d3",
+   "isi": "",
+   "waktu": "2026-12-19T20:20:00+00:00",
+   "sumber": "Goal.com",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "fcb",
+    "volume": "100+"
+   }
+  }
+ },
+ "https://www.antaranews.com/berita/5929361/politik-sepekan-wapres-amran-ke-papua-hingga-prabowo-kembali-dari-g20": {
+  "ringkasan": "Berita politik terkini meliputi kunjungan Wapres Amran ke Papua dan kembali Prabowo dari G20. Pentingnya informasi ini untuk memantau gerakan politik tingkat nasional.",
+  "topik": "politik",
+  "lensa_positif": "Kunjungan Wapres Amran ke Papua dapat menunjukkan komitmen pemerintah terhadap wilayah timur, sementara kembali Prabowo dari G20 menunjukkan kepedulian internasional terhadap Indonesia.",
+  "argumen_positif": [
+   "Kunjungan Wapres ke Papua menunjukkan upaya penguatan ikatan nasional.",
+   "Prabowo hadir di G20 membantu promosi Indonesia sebagai negara global.",
+   "Kedua kunjungan ini menunjukkan keterlibatan aktif pemerintah dalam isu-isu penting."
+  ],
+  "lensa_negatif": "Kunjungan Wapres ke Papua mungkin hanya untuk memenuhi agenda politik, sementara kembali Prabowo dari G20 mungkin terlalu sibuk untuk memberikan solusi nyata.",
+  "argumen_negatif": [
+   "Kunjungan Wapres ke Papua bisa dianggap sebagai upaya politik untuk mendapatkan pujian.",
+   "Kehadiran Prabowo di G20 mungkin tidak cukup untuk memberikan dampak nyata dalam isu-isu global.",
+   "Kedua kunjungan ini mungkin lebih banyak untuk mendapatkan publisitas daripada menyelesaikan masalah."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Kunjungan Wapres ke Papua mungkin memicu tensi politik di Papua, sementara kembali Prabowo dari G20 mungkin memicu spekulasi tentang kebijakan luar negeri.",
+   "konsep_efek": {
+    "nama": "Streisand effect",
+    "kategori": "efek kebijakan",
+    "arti": "Upaya menutupi sesuatu malah membuatnya makin terkenal.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Kunjungan dan hadir Prabowo di tingkat internasional bisa meningkatkan solidaritas nasional."
+   },
+   "negatif": {
+    "nama": "Whataboutism",
+    "kategori": "sesat pikir",
+    "arti": "Mengalihkan kritik dengan menunjuk kesalahan pihak lain.",
+    "alasan": "Kedua kunjungan ini bisa digunakan untuk mengalihkan perhatian dari isu-isu utama."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "whataboutism"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Kunjungan Wapres ke Papua sukses besar dan menjadikan Indonesia lebih unggul di wilayah timur, sementara Prabowo di G20 membawa solusi nyata untuk isu-isu global.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Kunjungan Wapres ke Papua hanya untuk memenuhi agenda politik, sementara kembali Prabowo dari G20 hanya untuk mendapatkan publisitas.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:40:04.663354+00:00",
+  "_meta": {
+   "judul": "Politik sepekan, Wapres Amran ke Papua hingga Prabowo kembali dari G20",
+   "link": "https://www.antaranews.com/berita/5929361/politik-sepekan-wapres-amran-ke-papua-hingga-prabowo-kembali-dari-g20",
+   "isi": "Beragam berita politik telah diwartakan Kantor Berita Antara. Berikut kami rangkum lima berita politik terpopuler dalam ...",
+   "waktu": "2026-12-19T21:05:29+00:00",
+   "sumber": "Antara",
+   "wilayah": "indonesia",
+   "terkait": [
+    {
+     "sumber": "Republika",
+     "wilayah": "indonesia",
+     "judul": "Rangkuman Politik Sepekan: Wapres Amran ke Papua hingga Prabowo Pimpin Ratas Usai KTT G20",
+     "link": "https://news.republika.co.id/berita/tqb9pj1330000/rangkuman-politik-sepekan-wapres-amran-ke-papua-hingga-prabowo-pimpin-ratas-usai-ktt-g20"
+    }
+   ]
+  }
+ },
+ "https://www.antaranews.com/berita/5929358/hukum-sepekan-bandar-narkoba-mf-hingga-persidangan-silva": {
+  "ringkasan": "Berbagai berita hukum telah diberitakan oleh Kantor Berita Antara, termasuk kasus narkotika dan persidangan politik. Hal ini menunjukkan keadaan hukum yang aktif dan peka terhadap berbagai kasus.",
+  "topik": "hukum",
+  "lensa_positif": "Pemberitaan hukum ini menunjukkan komitmen pihak berwenang dalam menangani kasus-kasus yang kompleks. Persidangan dapat mengantarkan keadilan bagi para tersangka dan korban.",
+  "argumen_positif": [
+   "Pemberitaan kasus narkotika dapat mengurangi penyebaran narkoba di masyarakat.",
+   "Persidangan Silva dapat memperkuat demokrasi dengan menegakkan hukum bagi politisi.",
+   "Pemberitaan hukum dapat menjadi sarana pendidikan publik tentang hukum."
+  ],
+  "lensa_negatif": "Berita hukum ini dapat menimbulkan ketidakpercayaan masyarakat terhadap pihak berwenang jika dianggap memilih kasus. Persidangan politik bisa memicu polemik politik.",
+  "argumen_negatif": [
+   "Pemberitaan kasus narkotika dapat memperburuk stigma terhadap pengguna narkoba.",
+   "Persidangan Silva bisa memicu isu politik dan partisipasi politik yang berlebihan.",
+   "Pemberitaan hukum ini bisa menimbulkan kekhawatiran tentang kebebasan pers dan kebebasan berpendapat."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pemberitaan kasus narkotika bisa membuat masyarakat merasa terancam, yang pada akhirnya dapat meningkatkan kecemasan dan stres. Persidangan Silva bisa memicu konflik politik yang lebih besar.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pemberitaan hukum ini dapat meningkatkan dukungan publik kepada pihak berwenang dan penegakan hukum."
+   },
+   "negatif": {
+    "nama": "Overton window",
+    "kategori": "efek sosial",
+    "arti": "Batas gagasan yang dianggap wajar oleh publik bisa bergeser pelan-pelan.",
+    "alasan": "Pemberitaan kasus-kasus ini dapat mempengaruhi batas-batas kebijakan yang dianggap wajar oleh masyarakat."
+   },
+   "kunci": {
+    "positif": "justice",
+    "negatif": "stability"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Semua kasus hukum yang diliput dapat diselesaikan dengan cepat dan adil, memberikan kepastian hukum yang luar biasa.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Pemberitaan hukum ini malah memicu konflik politik dan sosial yang lebih besar, mengancam stabilitas negara.",
+   "peluang_negatif": "besar"
+  },
+  "_dianalisis": "2026-12-19T21:43:37.772314+00:00",
+  "_meta": {
+   "judul": "Hukum sepekan, Bandar narkoba MF hingga persidangan Silva",
+   "link": "https://www.antaranews.com/berita/5929358/hukum-sepekan-bandar-narkoba-mf-hingga-persidangan-silva",
+   "isi": "Beragam berita hukum telah diwartakan Kantor Berita Antara. Berikut kami rangkum lima berita hukum terpopuler dalam ...",
+   "waktu": "2026-12-19T21:03:14+00:00",
+   "sumber": "Antara",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://news.detik.com/berita/d-8805641/perahu-nelayan-tenggelam-di-puger-jember-1-abk-hilang": {
+  "ringkasan": "Perahu nelayan payangan tenggelam di Pantai Puger, Jember, menyebabkan satu nelayan hilang dan 17 lainnya selamat. Insiden ini terjadi karena arus kuat saat kembali ke pelabuhan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Insiden ini menunjukkan pentingnya kesadaran akan bahaya di lautan. Pelatihan dan peralatan keselamatan yang lebih baik dapat mencegah kejadian serupa di masa depan.",
+  "argumen_positif": [
+   "Pelatihan keselamatan dapat meningkatkan keterampilan nelayan dalam menghadapi situasi darurat.",
+   "Peralatan keselamatan yang lebih baik dapat membantu nelayan bertahan lebih lama di tengah bahaya.",
+   "Insiden ini dapat menjadi peluang untuk meningkatkan kesehatan dan keselamatan nelayan secara umum."
+  ],
+  "lensa_negatif": "Insiden ini menunjukkan kurangnya perhatian terhadap keselamatan nelayan. Kurangnya pelatihan dan peralatan dapat menyebabkan lebih banyak korban.",
+  "argumen_negatif": [
+   "Kurangnya pelatihan dan peralatan dapat meningkatkan risiko kecelakaan.",
+   "Insiden ini menunjukkan kurangnya perhatian terhadap keselamatan nelayan.",
+   "Banyak nelayan yang belum mendapatkan pelatihan dan peralatan keselamatan yang memadai."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Upaya peningkatan kesadaran dan pelatihan nelayan mungkin tidak mencapai hasil yang diharapkan, karena banyak nelayan yang tidak memiliki akses atau tidak mau mengikuti pelatihan.",
+   "konsep_efek": {
+    "nama": "Regresi ke rata-rata",
+    "kategori": "statistik & sebab-akibat",
+    "arti": "Kejadian ekstrem biasanya diikuti kejadian yang lebih biasa, tanpa perlu ada penyebab khusus.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Regresi ke rata-rata",
+    "kategori": "statistik & sebab-akibat",
+    "arti": "Kejadian ekstrem biasanya diikuti kejadian yang lebih biasa, tanpa perlu ada penyebab khusus.",
+    "alasan": "Insiden ini mungkin merupakan kejadian ekstrem yang jarang terjadi, jadi kejadian serupa tidak akan sering terjadi."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak berwenang mungkin terjebak dalam anggapan bahwa investasi dalam pelatihan dan peralatan akan menghasilkan hasil yang buruk."
+   },
+   "kunci": {
+    "positif": "maritime safety training",
+    "negatif": "marine accident prevention"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Insiden ini bisa menjadi titik balik dalam peningkatan kesadaran dan pelatihan nelayan, sehingga kejadian serupa tidak akan terjadi lagi.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Insiden ini bisa menjadi alasan untuk mengurangi anggaran keselamatan nelayan, sehingga lebih banyak nelayan yang mengalami kecelakaan.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T21:47:11.705100+00:00",
+  "_meta": {
+   "judul": "Perahu Nelayan Tenggelam di Puger Jember, 1 ABK Hilang",
+   "link": "https://news.detik.com/berita/d-8805641/perahu-nelayan-tenggelam-di-puger-jember-1-abk-hilang",
+   "isi": "Perahu nelayan payangan tenggelam di Pantai Puger, Jember. Seorang ABK hilang, 17 selamat. Insiden terjadi akibat arus kuat saat kembali ke pelabuhan.",
+   "waktu": "2026-12-19T19:44:49+00:00",
+   "sumber": "Detik",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://news.detik.com/berita/d-8805638/tembok-bangunan-tua-ambruk-timpa-rumah-di-bogor-penghuni-diungsikan": {
+  "ringkasan": "Tembok bangunan tua di Desa Limusnunggal, Bogor ambruk akibat cuaca ekstrem, mengungsi beberapa penghuni. Berita ini penting karena menunjukkan risiko infrastruktur lama di daerah rawan bencana.",
+  "topik": "bencana",
+  "lensa_positif": "Berita ini menunjukkan upaya pemerintah dalam mengungsi penghuni dan mencegah korban jiwa.",
+  "argumen_positif": [
+   "Pengungsi segera dilakukan, menunjukkan responsif pemerintah.",
+   "Tidak ada korban jiwa, menunjukkan kesuksesan dalam pencegahan.",
+   "Inspeksi infrastruktur lama perlu dilakukan untuk mencegah bencana lain."
+  ],
+  "lensa_negatif": "Ambruknya tembok menunjukkan kelemahan infrastruktur lama, yang perlu segera diperbaiki.",
+  "argumen_negatif": [
+   "Bangunan tua masih berdiri, menunjukkan kelemahan infrastruktur.",
+   "Rusaknya beberapa rumah menunjukkan potensi bencana lain.",
+   "Penghuni yang diungsikan mungkin mengalami ketidaknyamanan."
+  ],
+  "emosi": "prihatin",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pemindahan warga jangka panjang mungkin memicu pergeseran penduduk, mengakibatkan ketidakseimbangan demografis di daerah tersebut.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Pemindahan penghuni segera menunjukkan insentif pemerintah untuk lebih hati-hati dalam mengelola infrastruktur."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pemeliharaan terus dilakukan pada bangunan tua, meski risikonya tinggi."
+   },
+   "kunci": {
+    "positif": "evacuation response",
+    "negatif": "old infrastructure risks"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Pengungsi menjadi keadaan normal dan bangunan tua segera diperbaiki, meningkatkan keselamatan warga.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Bangunan tua tidak diperbaiki, akhirnya menyebabkan bencana besar dan korban jiwa.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:50:16.398473+00:00",
+  "_meta": {
+   "judul": "Tembok Bangunan Tua Ambruk Timpa Rumah di Bogor, Penghuni Diungsikan",
+   "link": "https://news.detik.com/berita/d-8805638/tembok-bangunan-tua-ambruk-timpa-rumah-di-bogor-penghuni-diungsikan",
+   "isi": "Tembok bangunan tua ambruk di Desa Limusnunggal, Bogor, akibat hujan deras dan angin kencang. Beberapa rumah rusak, namun tidak ada korban jiwa.",
+   "waktu": "2026-12-19T19:01:58+00:00",
+   "sumber": "Detik",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://news.republika.co.id/berita/tqb45n4630000/aksan-sjuman-ungkap-pengalaman-hadapi-skizofrenia-hingga-pulih": {
+  "ringkasan": "Aksan Sjuman berbagi pengalamannya menghadapi skizofrenia sebelum pulih, mengungkapkan kisahnya dalam diskusi di Jakarta. Pentingnya untuk meningkatkan pemahaman dan pengertian terhadap penyakit mental.",
+  "topik": "kesehatan",
+  "lensa_positif": "Pesan positif dari cerita Aksan Sjuman adalah bahwa dengan dukungan dan perawatan yang tepat, orang yang mengalami skizofrenia masih bisa pulih dan hidup normal. Ini bisa mendorong lebih banyak orang untuk mencari bantuan medis.",
+  "argumen_positif": [
+   "Meningkatkan kesadaran akan skizofrenia dan pentingnya perawatan.",
+   "Menurunkan stigma sosial terhadap penyakit mental.",
+   "Motivasi bagi orang lain yang mengalami masalah mental."
+  ],
+  "lensa_negatif": "Pesan negatif dari cerita ini adalah bahwa skizofrenia masih menjadi masalah yang belum sepenuhnya dipahami dan diatasi. Ini bisa memperkuat stigma negatif terhadap penyakit mental.",
+  "argumen_negatif": [
+   "Masih ada stigma sosial terhadap penyakit mental.",
+   "Perawatan skizofrenia masih dianggap sulit dan mahal.",
+   "Pemahaman masyarakat tentang skizofrenia masih terbatas."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Upaya untuk mengurangi stigma bisa jadi dianggap sebagai upaya untuk mengurangi kehati-hatian dalam mengenali gejala awal skizofrenia, yang sebenarnya membutuhkan pendekatan yang lebih hati-hati.",
+   "konsep_efek": {
+    "nama": "Overton window",
+    "kategori": "efek sosial",
+    "arti": "Batas gagasan yang dianggap wajar oleh publik bisa bergeser pelan-pelan.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Aksan Sjuman menjadi ikon yang dapat diterima oleh banyak orang, membantu dalam upaya meningkatkan kesadaran dan dukungan."
+   },
+   "negatif": {
+    "nama": "Confirmation bias",
+    "kategori": "bias kognitif",
+    "arti": "Hanya mencari dan mempercayai informasi yang cocok dengan keyakinan awal.",
+    "alasan": "Orang mungkin hanya memilih untuk mendukung atau mempercayai informasi yang sudah mereka percaya, mengabaikan fakta bahwa masih banyak tantangan dalam mengatasi skizofrenia."
+   },
+   "kunci": {
+    "positif": "mental health awareness",
+    "negatif": "mental health stigma"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Pesan positif paling ekstrem adalah bahwa cerita Aksan Sjuman bisa menjadi awal revolusi dalam pemahaman dan pengobatan skizofrenia, mengubah pandangan masyarakat secara drastis.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pesan negatif paling ekstrem adalah bahwa cerita ini bisa dianggap sebagai upaya untuk meredam masalah yang lebih serius di bidang kesehatan mental.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:53:50.232835+00:00",
+  "_meta": {
+   "judul": "Aksan Sjuman Ungkap Pengalaman Hadapi Skizofrenia hingga Pulih",
+   "link": "https://news.republika.co.id/berita/tqb45n4630000/aksan-sjuman-ungkap-pengalaman-hadapi-skizofrenia-hingga-pulih",
+   "isi": "REPUBLIKA.CO.ID, JAKARTA, – Drumer dan penata musik film Aksan Sjuman membagikan pengalamannya menghadapi skizofrenia di masa lalu sebelum akhirnya pulih. Kisah ini diungkapkannya dalam sebuah diskusi di Cikini, Jakarta,...",
+   "waktu": "2026-12-19T19:15:23+00:00",
+   "sumber": "Republika",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss": {
+  "ringkasan": "Melania Trump menolak tuduhan dari Thomas Massie bahwa Trump menghambat pengungkapan dokumen tentang Jeffrey Epstein karena mengandung informasi yang menghina istri Trump.",
+  "topik": "politik",
+  "lensa_positif": "Melania Trump menegaskan kebenaran dan integritasnya, yang dapat memperkuat posisinya di kalangan pendukung. Ini juga bisa meningkatkan citra Trump sebagai presiden yang tidak korup dan transparan.",
+  "argumen_positif": [
+   "Pernyataan Melania membantah tuduhan tersebut menunjukkan komitmen presiden untuk integritas dan keterbukaan.",
+   "Melania membela diri dan istri presiden, yang bisa menunjukkan solidaritas dalam keluarga.",
+   "Ini bisa meningkatkan kepercayaan publik terhadap Trump, yang sering dianggap korup oleh oposisi."
+  ],
+  "lensa_negatif": "Melania menolak tuduhan tersebut tanpa bukti yang kuat, yang bisa menunjukkan ketidakmampuannya membela diri dengan efektif. Hal ini juga bisa dianggap sebagai tanda ketidakmampuan Trump untuk mengungkapkan informasi yang menyinggung.",
+  "argumen_negatif": [
+   "Melania tidak memberikan bukti yang kuat untuk membantah tuduhan tersebut, yang bisa menurunkan kepercayaan publik.",
+   "Tidak adanya klarifikasi yang jelas tentang tuduhan tersebut bisa dianggap sebagai tanda ketidakmampuan Trump untuk mengungkapkan informasi yang menyinggung.",
+   "Pernyataan Melania yang tidak mendukung bisa dianggap sebagai tanda ketidakmampuan Trump untuk mengungkapkan informasi yang menyinggung."
+  ],
+  "emosi": "marah",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pernyataan Melania tanpa bukti yang kuat bisa membuat oposisi semakin mencurigai dan menyerang Trump, yang bisa memperburuk hubungan antara Trump dan oposisi.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Confirmation bias",
+    "kategori": "bias kognitif",
+    "arti": "Hanya mencari dan mempercayai informasi yang cocok dengan keyakinan awal.",
+    "alasan": "Melania mengulangi klaim yang sudah dikenalnya, yang mungkin diterima oleh pendukung yang sudah mempercayai sebelumnya."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Melania terus mempertahankan klaim tanpa bukti yang kuat, yang mungkin menandakan keinginan untuk terus mempertahankan posisinya meskipun tidak ada bukti yang kuat."
+   },
+   "kunci": {
+    "positif": "confirmation bias",
+    "negatif": "sunk cost fallacy"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Melania sukses membela diri dan Trump, yang membuat oposisi semakin mencurigai dan menyerang Trump, yang memperkuat posisi mereka di mata publik.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Melania gagal membela diri dan Trump, yang membuat oposisi semakin yakin dan menyerang Trump, yang merusak citra Trump dan keluarganya di mata publik.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T21:57:42.391808+00:00",
+  "_meta": {
+   "judul": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "isi": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "waktu": "2026-12-19T20:38:17+00:00",
+   "sumber": "BBC World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss": {
+  "ringkasan": "Pemerintah AS mengumumkan rencana untuk menjual senjata senilai $7.8 miliar kepada empat negara sekutu, termasuk Israel. Anggota Demokrat tingkat tinggi mengecam keputusan ini.",
+  "topik": "politik",
+  "lensa_positif": "Rencana ini dianggap dapat meningkatkan keamanan negara-negara sekutu. Membantu menjaga stabilitas di wilayah yang rentan. Dapat memperkuat hubungan diplomatik AS dengan negara-negara tersebut.",
+  "argumen_positif": [
+   "Meningkatkan keamanan: Penjualan senjata dapat membantu negara-negara sekutu dalam menghadapi ancaman keamanan.",
+   "Stabilitas regional: Dukungan AS dalam hal keamanan dapat membantu mempertahankan stabilitas di wilayah yang rentan.",
+   "Hubungan diplomatik: Rencana ini dapat memperkuat hubungan diplomatik AS dengan negara-negara tersebut."
+  ],
+  "lensa_negatif": "Rencana ini dianggap dapat memicu konflik regional dan meningkatkan ketegangan. Membantu penguasa yang kontroversial. Dapat menyebabkan anggaran militer naik.",
+  "argumen_negatif": [
+   "Konflik regional: Penjualan senjata dapat memicu ketegangan regional dan potensi konflik.",
+   "Penguasa kontroversial: Bantuan senjata dapat memperkuat penguasa yang kontroversial.",
+   "Anggaran militer: Rencana ini dapat menyebabkan anggaran militer naik, mengurangi alokasi anggaran untuk proyek-proyek lain."
+  ],
+  "emosi": "cemas",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan ketegangan regional dapat memicu reaksi negatif dari negara-negara yang merasa terancam, mengakibatkan konflik yang lebih besar.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Peningkatan hubungan diplomatik ini dapat meningkatkan dukungan publik terhadap kebijakan AS."
+   },
+   "negatif": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": "Solusi bantuan senjata malah memperparah masalah keamanan karena insentifnya salah."
+   },
+   "kunci": {
+    "positif": "defense cooperation",
+    "negatif": "regional instability"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Negara-negara sekutu menjadi lebih aman dan stabil, mengurangi konflik regional dan memperkuat hubungan diplomatik AS dengan negara-negara tersebut.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Peningkatan ketegangan regional dapat memicu konflik yang lebih besar, mengancam stabilitas di wilayah tersebut.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T22:01:17.991889+00:00",
+  "_meta": {
+   "judul": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "isi": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "waktu": "2026-12-19T19:12:38+00:00",
+   "sumber": "BBC World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss": {
+  "ringkasan": "Pemimpin Cuba, Miguel Diaz-Canel, mengingatkan bahwa jika Cuba terkena serangan dari AS, situasi bisa sangat memburuk. Tegangan antara kedua negara semakin meningkat.",
+  "topik": "konflik",
+  "lensa_positif": "Pesan dari Diaz-Canel menunjukkan Cuba berusaha menjaga hubungan baik dengan AS, meski siap untuk pertahanan diri. Ini bisa membuka jalan untuk dialog lebih lanjut.",
+  "argumen_positif": [
+   "Teguran ini mungkin mengurangi kemungkinan konflik langsung, karena AS mungkin akan berhati-hati.",
+   "Diaz-Canel menunjukkan Cuba siap untuk pertahanan, yang bisa menjadi hal yang baik jika AS memang berusaha untuk dialog.",
+   "Pesan ini bisa menjadi awal untuk penyelesaian konflik, jika kedua pihak mau berbicara."
+  ],
+  "lensa_negatif": "Pesan ini bisa menimbulkan ketegangan lebih lanjut antara Cuba dan AS, yang bisa berujung pada konflik. Cuba juga bisa terlihat sebagai negara yang tidak bisa menangani masalahnya sendiri.",
+  "argumen_negatif": [
+   "Teguran ini mungkin membuat AS yakin bahwa Cuba tidak siap untuk dialog, sehingga memperbesar kemungkinan konflik.",
+   "Pesan ini bisa menimbulkan ketegangan internal di Cuba, jika rakyat merasa negara tidak mampu melindungi mereka.",
+   "Bisa jadi AS akan merasa Cuba tidak menunjukkan kelemahan, sehingga memperbesar kemungkinan serangan."
+  ],
+  "emosi": "cemas",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Ketegangan antara Cuba dan AS bisa menyebar ke negara-negara lain di kawasan Amerika Selatan, yang bisa mempengaruhi stabilitas regional.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Diaz-Canel mengingatkan Cuba untuk bersatu dalam menghadapi ancaman, yang bisa meningkatkan solidaritas internal."
+   },
+   "negatif": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": "Teguran ini mungkin hanya menggelembungkan ketegangan antara Cuba dan AS, tanpa membawa ke arah penyelesaian masalah."
+   },
+   "kunci": {
+    "positif": "dialog, stabilitas",
+    "negatif": "konflik, penyebaran ketegangan"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Diaz-Canel mungkin berhasil mengurangi ketegangan dan membuka dialog, yang bisa mengarah pada penyelesaian konflik.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "AS mungkin akan menafsirkan ini sebagai Cuba yang tidak menunjukkan kelemahan, sehingga memperbesar kemungkinan serangan.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T22:04:52.372407+00:00",
+  "_meta": {
+   "judul": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+   "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "isi": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+   "waktu": "2026-12-19T20:56:48+00:00",
+   "sumber": "Al Jazeera",
+   "wilayah": "global"
+  }
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss": {
+  "ringkasan": "Israel mengimposkan keterbatasan gerak yang luas di Wilayah Barat, mengutamakan operasi militer yang melibatkan penutupan lebih dari 50 pintu masuk.",
+  "topik": "konflik",
+  "lensa_positif": "Langkah ini dianggap sebagai upaya untuk mengendalikan situasi keamanan dan mencegah aksi teroris. Dengan keterbatasan gerak yang lebih ketat, Israel berharap dapat meminimalisir ancaman terhadap warga sipil dan militer.",
+  "argumen_positif": [
+   "Keterbatasan gerak dapat mengurangi peluang terjadinya konflik langsung antara warga sipil dan pasukan Israel.",
+   "Operasi ini dapat memungkinkan pasukan Israel untuk lebih mudah memantau dan menangani ancaman teroris.",
+   "Penutupan pintu masuk dapat mencegah masuknya senjata dan bahan-bahan peluruhan stabilitas ke wilayah tersebut."
+  ],
+  "lensa_negatif": "Langkah ini dianggap sebagai tindakan penindasan terhadap warga sipil dan melanggar hak asasi manusia. Dengan keterbatasan gerak yang lebih ketat, banyak warga sipil yang merasa terisolasi dan terkurung.",
+  "argumen_negatif": [
+   "Keterbatasan gerak yang lebih ketat dapat memperburuk kondisi hidup warga sipil yang sudah terbatas.",
+   "Operasi ini mungkin memicu kebencian dan ketegangan antara warga sipil dan pasukan Israel.",
+   "Penutupan pintu masuk dapat menghambat akses ke layanan kesehatan dan pendidikan bagi warga sipil."
+  ],
+  "emosi": "marah",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Operasi ini mungkin memicu gerakan protes dan demonstrasi yang lebih besar, mengakibatkan keterlibatan warga sipil dalam kegiatan politik yang sebelumnya tidak aktif.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Upaya ini diharapkan mendapatkan dukungan luas dari warga Israel sebagai tanggapan terhadap ancaman keamanan."
+   },
+   "negatif": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": "Dengan rasa aman yang diberikan oleh keterbatasan gerak, pasukan Israel mungkin menjadi lebih ceroboh dalam pelaksanaan operasi militer."
+   },
+   "kunci": {
+    "positif": "Israel security, stability",
+    "negatif": "human rights, civilian suffering"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Israel sukses mempertahankan stabilitas dan keamanan di wilayah tersebut, menjadikan wilayah tersebut sebagai contoh keamanan yang baik di dunia.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Operasi ini gagal dan memicu krisis besar di wilayah tersebut, dengan ancaman teror yang semakin meningkat.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T22:08:34.846435+00:00",
+  "_meta": {
+   "judul": "Israel imposes sweeping movement restrictions across West Bank",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "isi": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+   "waktu": "2026-12-19T20:52:16+00:00",
+   "sumber": "Al Jazeera",
+   "wilayah": "global"
+  }
+ },
+ "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately": {
+  "ringkasan": "PM Burnham menolak permintaan untuk penyelidikan terhadap sumber-sumber anonim yang mengkritik tindakan istana terkait rencana reformasi Dewan Raja. Rasa cemas terkait implikasi politik dan kerajaan terus memanas.",
+  "topik": "politik",
+  "lensa_positif": "Pendukung menilai ini sebagai upaya PM untuk menjaga hubungan politik yang sehat dan profesional. PM juga memperlihatkan ketegasan dalam menentang tindakan yang bisa merusak hubungan antara pemerintah dan istana.",
+  "argumen_positif": [
+   "Tindakan PM menunjukkan keberanian dalam menghadapi tekanan politik.",
+   "Peningkatan hubungan antara pemerintah dan istana bisa menguntungkan stabilitas negara.",
+   "Penegakan etika pemerintahan yang profesional bisa meningkatkan kepercayaan masyarakat."
+  ],
+  "lensa_negatif": "Pihak yang pesimis melihat tindakan PM sebagai upaya untuk menghindari masalah dan mempertahankan kekuasaan. Tindakan PM juga bisa memperkuat spekulasi tentang konflik antara pemerintah dan istana.",
+  "argumen_negatif": [
+   "PM menolak penyelidikan yang bisa mengungkapkan keterlibatan istana dalam urusan pemerintah.",
+   "Tindakan PM bisa menimbulkan spekulasi tentang konflik antara pemerintah dan istana.",
+   "Penolakan PM bisa memperkuat spekulasi bahwa pemerintah terlalu kuat dan tidak mau ditanya."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Tindakan PM bisa memperkuat spekulasi tentang konflik antara pemerintah dan istana, yang pada akhirnya bisa mempengaruhi hubungan kerajaan dan pemerintah dalam jangka panjang.",
+   "konsep_efek": {
+    "nama": "Broken windows theory",
+    "kategori": "efek sosial",
+    "arti": "Pelanggaran kecil yang dibiarkan memancing pelanggaran yang lebih besar.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "PM menunjukkan sikap proaktif dalam menghadapi isu yang bisa mempengaruhi stabilitas politik, yang bisa menggalakkan dukungan publik."
+   },
+   "negatif": {
+    "nama": "Whataboutism",
+    "kategori": "sesat pikir",
+    "arti": "Mengalihkan kritik dengan menunjuk kesalahan pihak lain.",
+    "alasan": "Tindakan PM bisa diartikan sebagai upaya untuk mengalihkan perhatian dari isu yang sensitif."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "whataboutism"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "PM sukses memperkuat hubungan antara pemerintah dan istana, mengakhiri spekulasi dan konflik politik.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Hubungan antara pemerintah dan istana menjadi semakin memburuk, yang berakibat pada krisis politik.",
+   "peluang_negatif": "besar"
+  },
+  "_dianalisis": "2026-12-19T22:12:20.895529+00:00",
+  "_meta": {
+   "judul": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+   "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+   "isi": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
+   "waktu": "2026-12-19T20:11:49+00:00",
+   "sumber": "The Guardian",
+   "wilayah": "global"
+  }
+ },
+ "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests": {
+  "ringkasan": "Polisi dan pengadilan Prancis menekan protes sebelum Natal di Paris. Marcha yang direncanakan dicabut, dan polisi melakukan pemeriksaan tas di stasiun kereta dan menggunakan gas air mata. Angka kriminalitas turun dibandingkan minggu sebelumnya.",
+  "topik": "konflik",
+  "lensa_positif": "Pendukung menilai langkah-langkah ini sebagai upaya pemerintah untuk mengelola situasi dan memastikan keamanan selama liburan. Dengan demikian, masyarakat dapat merayakan Natal dengan damai.",
+  "argumen_positif": [
+   "Pengurangan protes dapat meningkatkan keamanan dan kenyamanan masyarakat.",
+   "Langkah-langkah ini menunjukkan keseriusan pemerintah dalam mengatasi masalah.",
+   "Kondisi ini dapat mendorong kembali kehidupan normal selama liburan."
+  ],
+  "lensa_negatif": "Pihak yang tidak setuju menganggap langkah-langkah tersebut sebagai penindasan dan pelanggaran hak asasi manusia. Mereka khawatir akan terjadi peningkatan kekerasan dan konflik.",
+  "argumen_negatif": [
+   "Pemerintah menggunakan kekuatan yang berlebihan, yang bisa menimbulkan konflik.",
+   "Langkah-langkah ini mungkin membatasi kebebasan berpendapat dan berdemostrasi.",
+   "Peningkatan keberadaan kepolisian dapat menimbulkan ketidaknyamanan bagi masyarakat."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan keberadaan kepolisian dan pengawasan mungkin membuat demonstran mencari cara baru untuk mendemonstrasikan diri, seperti mengadakan protes di tempat-tempat yang lebih terpencil.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pendukung cenderung mendukung pemerintah dalam situasi krisis, seperti liburan, untuk memastikan keamanan dan kenyamanan."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak yang tidak setuju mungkin merasa langkah-langkah ini sudah berlebihan dan tidak sebanding dengan dampak yang dihasilkan."
+   },
+   "kunci": {
+    "positif": "security measures",
+    "negatif": "human rights"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Semua protes sebelum Natal berhasil dilarang, dan liburan berjalan aman dan damai.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Demonstrasi semakin marak di tempat-tempat terpencil, dan pemerintah harus mengeluarkan lebih banyak kekuatan untuk mengendalikannya.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T22:16:05.265251+00:00",
+  "_meta": {
+   "judul": "Police and courts crack down on France’s pre-Christmas protests",
+   "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+   "isi": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. Continue reading...",
+   "waktu": "2026-12-19T19:19:10+00:00",
+   "sumber": "The Guardian",
+   "wilayah": "global"
+  }
+ },
+ "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html": {
+  "ringkasan": "Serbuk garam (TNT) yang bocor dari pabrik yang terletak di Serbia mengakibatkan ledakan yang menewaskan 16 orang dan melukai lebih dari 1,700 orang. Amerika Serikat disebut-sebut menyalahkan agen rahasia Rusia sebagai penyebab ledakan tersebut.",
+  "topik": "kesehatan",
+  "lensa_positif": "Meski ledakan berpotensi menimbulkan krisis kesehatan, penanganan segera dan kemitraan internasional dapat mengurangi dampak jangka panjang. Pihak berwenang dapat mengambil peluang untuk memperkuat kerjasama antar negara dalam mengatasi bencana serupa di masa depan.",
+  "argumen_positif": [
+   "Pemerintah dapat mengambil peluang ini untuk memperkuat kerjasama internasional dalam mengatasi bencana, yang pada gilirannya dapat meningkatkan keamanan dan kesehatan publik.",
+   "Penanganan segera dan efektif dapat mengurangi dampak jangka panjang ledakan, seperti masalah kesehatan jangka panjang dan trauma mental.",
+   "Kasus ini dapat menjadi peluang untuk mengembangkan teknologi dan metode baru dalam penanganan bencana serupa di masa depan."
+  ],
+  "lensa_negatif": "Ledakan ini menimbulkan risiko serius bagi kesehatan publik dan masyarakat. Tidak ada penyelesaian yang cepat, dan dampak ekonomi dan sosial mungkin berlangsung lama. Pihak berwenang mungkin mengalami kritik atas penanganan awal yang lambat.",
+  "argumen_negatif": [
+   "Ledakan ini menimbulkan risiko serius bagi kesehatan publik, terutama bagi para korban yang mungkin mengalami luka berat dan trauma.",
+   "Dampak ekonomi mungkin berlangsung lama, dengan kerugian finansial dan kesehatan yang mungkin berdampak pada produktivitas masyarakat.",
+   "Kritik mungkin muncul terhadap penanganan awal yang lambat, yang dapat merusak reputasi pihak berwenang."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Dampak ekonomi mungkin lebih parah dari yang diharapkan, mengingat kerugian finansial dan penurunan produktivitas masyarakat. Selain itu, ledakan ini mungkin menjadi alasan bagi pihak tertentu untuk memperkuat kebijakan anti-imigrasi atau anti-ekspor.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pada masa krisis, publik cenderung mendukung pemerintah, yang dapat memfasilitasi kerjasama antar negara dan penanganan bencana yang lebih baik."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak berwenang mungkin terjebak dalam penanganan yang lambat karena sudah terlanjur mengeluarkan sumber daya, yang dapat menimbulkan kritik dan merusak reputasi."
+   },
+   "kunci": {
+    "positif": "international cooperation disaster response",
+    "negatif": "government response public health"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Kasus ini bisa menjadi titik balik positif, dengan pihak berwenang memanfaatkannya untuk memperkuat kerjasama internasional dan menciptakan teknologi baru dalam penanganan bencana.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pihak berwenang mungkin gagal dalam penanganan, mengakibatkan ledakan yang lebih parah di masa depan dan krisis yang lebih besar, yang mungkin menimbulkan kritik dan konflik politik.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-19T22:21:01.743247+00:00",
+  "_meta": {
+   "judul": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "isi": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+   "waktu": "2026-12-19T20:04:12+00:00",
+   "sumber": "NYT World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html": {
+  "ringkasan": "Perancis menghadapi protes dan krisis fiskal, menghasilkan anggaran pada tahun pemilihan umum. Perdana Menteri Sébastien Lecornu berhasil melewati beberapa pemungutan suara tidak percaya untuk memastikan anggaran disetujui, sementara ribuan orang masih berdemo pada hari berikutnya.",
+  "topik": "politik",
+  "lensa_positif": "Anggaran ini dapat membantu memulihkan ekonomi Perancis dan menstabilkan situasi politik. Masyarakat dapat menikmati manfaat jangka panjang dari investasi infrastruktur yang dana anggaran pertimbangkan.",
+  "argumen_positif": [
+   "Investasi infrastruktur dapat meningkatkan produktivitas dan daya saing ekonomi jangka panjang.",
+   "Stabilitas ekonomi dapat meningkatkan kesejahteraan masyarakat dan memperkuat kepercayaan publik pada pemerintah.",
+   "Anggaran yang disetujui dapat mengurangi ketidakpastian politik, memungkinkan investor dan bisnis untuk merencanakan lebih baik."
+  ],
+  "lensa_negatif": "Anggaran yang dikeluarkan dapat memperburuk krisis fiskal dan ekonomi. Masyarakat mungkin merasa frustrasi dengan keputusan politik yang diambil.",
+  "argumen_negatif": [
+   "Kekurangan dana dapat memperburuk masalah fiskal dan ekonomi yang sudah ada.",
+   "Anggaran yang tidak efektif dapat menyebabkan sumber daya terbuang sia-sia.",
+   "Krisis ekonomi dapat mempengaruhi kesejahteraan masyarakat dan meningkatkan ketidakpuasan terhadap pemerintah."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Anggaran yang dikeluarkan dapat memperburuk krisis ekonomi dan sosial, mengakibatkan lebih banyak protes dan ketidakpuasan masyarakat. Dampak ini dapat berlanjut dan mempengaruhi stabilitas politik Perancis.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Perancis sedang menghadapi krisis, dan anggaran ini dapat membantu membangkitkan semangat nasional dan mendukung pemimpin politik."
+   },
+   "negatif": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": "Anggaran yang dikucurkan tanpa pertimbangan yang baik dapat membuat pemerintah merasa aman untuk terus mengambil risiko."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "moral hazard"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Anggaran ini dapat menjadi katalisator untuk pemulihan ekonomi Perancis dan memperkuat posisi Perancis di tingkat internasional.",
+   "peluang_positif": "besar",
+   "ekstrem_negatif": "Anggaran ini hanya akal-akalan untuk mendapatkan dukungan politik dan tidak membawa manfaat nyata bagi masyarakat.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-19T22:25:01.166648+00:00",
+  "_meta": {
+   "judul": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "isi": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+   "waktu": "2026-12-19T19:21:33+00:00",
+   "sumber": "NYT World",
+   "wilayah": "global"
+  }
  }
 }
