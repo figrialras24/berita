@@ -400,5 +400,33 @@
    }
   ],
   "diperiksa": true
+ },
+ "2026-12-20": {
+  "dibuat": "2026-12-20 01:03",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Hujan Deras Mengguyur, Sejumlah Wilayah di Jakarta Terendam Banjir",
+      "link": "https://news.detik.com/berita/d-8805326/hujan-deras-mengguyur-sejumlah-wilayah-di-jakarta-terendam-banjir"
+     },
+     {
+      "judul": "Prakiraan Cuaca Indonesia Sepekan Periode 15–21 Desember 2026: Musim Hujan Meluas, Dinamika Atmosfer Perkuat Potensi Hujan Lebat di Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOckZwei1FY1VEWXd2OFhVUDcxNExxY0ttd21SVzZSVkJvdUdoa2lndVl0dERGNkZzWDJRVF9DSWE3SENJUi1QNldMek9faWZHbVViY1dZemFXZ1hTVFFQbEZ2blp2bzVmbEdGU0VjZ1VPYzkxbXRtTG8zdHpoel94UjMtaExKNXllZC03dG95VVk2TlBhTDg5QjBTYzFsVnZsNlR5dzI0OHJUbHJUNWNmQldHcUVzRFU1eXNZQ3o0QVVwZUZBemtyNjdVT1lFVW9wUHQyd2Q4c2NGY3Zzb2VyTW1VeEFGdGRvQUhudmpyNEFraTBWc1JoeENhajRWOGpVQ2xNczI3U0d6MVMtbGxFNlJaTV9lYkZYcGc?oc=5"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "hujan deras",
+    "penjelasan": "Peristiwa A meliputi hujan deras yang mengguyur beberapa wilayah di Jakarta, menyebabkan banjir. Sementara itu, peristiwa B meramalkan peningkatan hujan lebat di Indonesia, yang bisa memicu peristiwa A. Meskipun tidak disebutkan secara langsung, hujan lebat yang diprediksi bisa memicu hujan deras di beberapa wilayah, yang kemudian bisa menyebabkan banjir.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
+  "diperiksa": true
  }
 }
