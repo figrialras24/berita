@@ -451,9 +451,94 @@
   "diperiksa": true
  },
  "2026-12-21": {
-  "dibuat": "2026-12-21 01:08",
+  "dibuat": "2026-12-21 05:45",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Babak I: Arsenal Ungguli MU 2-1",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjktb1Zmb3otRU1fdlhXTkNHaUVoR1pBVUJBRWhTSEhJWnFnaDZHUV96bExpU1FBNUY1T2VBazc1WWxxSU1pQXpBUnllMmowMW90WTNDY2dYM09XR084aFlfZmJSTTRUaGVSNUxwNWJBV0k1Y3o1cWZ0Y3Y4dDJKQ0pJd1lVdkxzaFpUMDJkcG_SAZYBQVVfeXFMUFdVT3pKYjlhZmxPelBjZHV4bGp5QncwdmdFNkoxdmVwUTZ2dTNXREdpbkJELVFjNFJueElxRWFCS3ZmNzZMUVc3SExNRUhNMXRyVnFsaE4tWWd5YVFaU1JRLXE4cmxRdGhkby1JckpkVFhsaDhqd2pqTE5naTdpZkFLLXF3YThkR1d2VkxiUXVWSGpKb05n?oc=5"
+     },
+     {
+      "judul": "Link Live Streaming Liga Inggris: Arsenal vs MU",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0FIa3ViYllRZU5uQjY4M0VmV3VmSWozOFEwY295RWptQ0hFRnN3VGF0T1V4eXgzYzBRV2RYQXVfd0hoMUs3MFlhUWVGLU9RU2x0RnhzVTRyb2xNYkpzQUZiN1hoelhNbGQ1cWpxR1JDMFpPc3lXanVFcmh1NW1ZRmxmOFBzTFFCQ1prYURVRGE1UdIBhgFBVV95cUxOUTREUEs5Q3hDbDk0MzlwbXRPQWVRbWNfNUlfdWtOUHM4bU5mSld2XzE0b2lDYnVIVDgtbDhMQ0pmNGZ6eEV0WVh4UkJ5OXM1WmxGYXVuSmNvQURiZHFJcnV5RTBPRlgyWTdaaUt6UDdXZlpIX3NhbkJ5anNFb05tNXB6U2pRZw?oc=5"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "pertandingan sepak bola",
+    "penjelasan": "Kedua berita ini berhubungan dengan pertandingan sepak bola antara Arsenal dan Manchester United. Berita A menggambarkan hasil pertandingan, sementara Berita B memberikan informasi tentang cara menonton pertandingan secara live. Kedua berita ini dipicu oleh pertandingan sepak bola yang sama, meskipun fokus dan informasi yang disampaikan berbeda.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Babak I: Arsenal Ungguli MU 2-1",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjktb1Zmb3otRU1fdlhXTkNHaUVoR1pBVUJBRWhTSEhJWnFnaDZHUV96bExpU1FBNUY1T2VBazc1WWxxSU1pQXpBUnllMmowMW90WTNDY2dYM09XR084aFlfZmJSTTRUaGVSNUxwNWJBV0k1Y3o1cWZ0Y3Y4dDJKQ0pJd1lVdkxzaFpUMDJkcG_SAZYBQVVfeXFMUFdVT3pKYjlhZmxPelBjZHV4bGp5QncwdmdFNkoxdmVwUTZ2dTNXREdpbkJELVFjNFJueElxRWFCS3ZmNzZMUVc3SExNRUhNMXRyVnFsaE4tWWd5YVFaU1JRLXE4cmxRdGhkby1JckpkVFhsaDhqd2pqTE5naTdpZkFLLXF3YThkR1d2VkxiUXVWSGpKb05n?oc=5"
+     },
+     {
+      "judul": "Saksikan Atalanta-Napoli hari ini: siapa yang menyiarkan laga di TV dan live streaming?",
+      "link": "https://www.goal.com/id/berita/saksikan-atalanta-napoli-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/bltfc9e979509d0c2c4"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "pertandingan sepak bola",
+    "penjelasan": "Kedua berita ini berbicara tentang pertandingan sepak bola yang berbeda. Berita A membahas pertandingan antara Arsenal dan Manchester United, sementara Berita B membahas pertandingan antara Atalanta dan Napoli. Kedua pertandingan ini dipicu oleh peristiwa sepak bola yang berbeda, sehingga tidak ada hubungan langsung antara keduanya.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Babak I: Arsenal Ungguli MU 2-1",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjktb1Zmb3otRU1fdlhXTkNHaUVoR1pBVUJBRWhTSEhJWnFnaDZHUV96bExpU1FBNUY1T2VBazc1WWxxSU1pQXpBUnllMmowMW90WTNDY2dYM09XR084aFlfZmJSTTRUaGVSNUxwNWJBV0k1Y3o1cWZ0Y3Y4dDJKQ0pJd1lVdkxzaFpUMDJkcG_SAZYBQVVfeXFMUFdVT3pKYjlhZmxPelBjZHV4bGp5QncwdmdFNkoxdmVwUTZ2dTNXREdpbkJELVFjNFJueElxRWFCS3ZmNzZMUVc3SExNRUhNMXRyVnFsaE4tWWd5YVFaU1JRLXE4cmxRdGhkby1JckpkVFhsaDhqd2pqTE5naTdpZkFLLXF3YThkR1d2VkxiUXVWSGpKb05n?oc=5"
+     },
+     {
+      "judul": "Barcelona y Real Sociedad lo dieron todo: Dos golpes en el rostro, una roja y tres goles",
+      "link": "https://www.semana.com/deportes/articulo/barcelona-y-real-sociedad-lo-dieron-todo-dos-golpes-en-el-rostro-una-roja-y-tres-goles/202613/"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "pertandingan sepak bola",
+    "penjelasan": "Kedua pertandingan ini merupakan bagian dari kompetisi sepak bola, dengan Arsenal melawan Manchester United di Liga Primer Inggris dan Barcelona melawan Real Sociedad di kompetisi lain. Meskipun keduanya terkait dengan pertandingan sepak bola, peristiwa yang diliput dalam berita A dan B berbeda.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Babak I: Arsenal Ungguli MU 2-1",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjktb1Zmb3otRU1fdlhXTkNHaUVoR1pBVUJBRWhTSEhJWnFnaDZHUV96bExpU1FBNUY1T2VBazc1WWxxSU1pQXpBUnllMmowMW90WTNDY2dYM09XR084aFlfZmJSTTRUaGVSNUxwNWJBV0k1Y3o1cWZ0Y3Y4dDJKQ0pJd1lVdkxzaFpUMDJkcG_SAZYBQVVfeXFMUFdVT3pKYjlhZmxPelBjZHV4bGp5QncwdmdFNkoxdmVwUTZ2dTNXREdpbkJELVFjNFJueElxRWFCS3ZmNzZMUVc3SExNRUhNMXRyVnFsaE4tWWd5YVFaU1JRLXE4cmxRdGhkby1JckpkVFhsaDhqd2pqTE5naTdpZkFLLXF3YThkR1d2VkxiUXVWSGpKb05n?oc=5"
+     },
+     {
+      "judul": "Hasil Liga Spanyol: Raphinha Mempesona, Barcelona Hajar Sociedad",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRThSQ0ozSUhVREZtRHJZVUlZa2pDS1M1LXpzajctMGpzMnNoZWw5LVlNY1VpRlpsaXBTY3BuVXR3aHd6SnAxYXZyNU9qdUc4ZGRfNlJxczNRWVZsMjRGcGhXV0ZlUjFLRVdWdTB5REV2MlZZQWJydHNZa1ZpMXFLclBhdU1UU2lCSkZ4Tk52bWYwdUUyM1ZDZ2VOQ0UtVkx2VmMzSzByZDhfVloyNUpidHNYeWxIdlZUNGJoblZUT0Vtbm51S0HSAcsBQVVfeXFMUFlLSTlhSUZTd0dDWnV6Y244a19za0g3clBNVzhzazgtUUVmUzFkWUM1TC1sTUxNYi1rdHRMTjVvMzQ2S0lNQWhtTEF6dThkek5wdDctWVlNbm9kNE1SSXJ0Tk1kdldLRjRjWWcwM1RyMlM2eWprQ2R4X1pLemRHZWFkUzY0Sjl6V3NOeV9CUWpQeENXS2lvR2lEVEVRUkNiWnZPZU9ndXplLWtxWWwtYjJORjMtYnEzNU1TYWp2ZEhFNVcxRGNxamNOVms?oc=5"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "pertandingan sepak bola",
+    "penjelasan": "Kedua berita ini meliput pertandingan sepak bola yang berbeda. Berita A membahas pertandingan Liga Primer Inggris antara Arsenal dan Manchester United, sementara Berita B membahas pertandingan Liga Spanyol antara Barcelona dan Sociedad. Meskipun keduanya merupakan pertandingan sepak bola, tidak ada hubungan langsung antara kedua peristiwa tersebut.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
