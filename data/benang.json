@@ -542,9 +542,30 @@
   "diperiksa": true
  },
  "2026-12-22": {
-  "dibuat": "2026-12-22 07:02",
+  "dibuat": "2026-12-22 15:37",
   "jumlah": 30,
   "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
+     },
+     {
+      "judul": "Pascabanjir bandang di Nagari Tungka Limapuluh Kota",
+      "link": "https://www.antaranews.com/foto/5932424/pascabanjir-bandang-di-nagari-tungka-limapuluh-kota"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "bencana alam",
+    "penjelasan": "Peristiwa di Ballarat dan Flinders Island disebabkan oleh kondisi cuaca ekstrem dan suhu tinggi, yang merupakan bencana alam. Sementara itu, banjir bandang di Nagari Tungka Limapuluh Kota juga disebabkan oleh bencana alam. Kedua peristiwa ini dipicu oleh faktor bencana alam yang berbeda, tetapi keduanya menunjukkan dampak negatif dari peristiwa bencana alam yang terjadi di wilayah masing-masing.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
    {
     "artikel": [
      {
