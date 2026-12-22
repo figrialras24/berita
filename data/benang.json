@@ -589,5 +589,33 @@
    }
   ],
   "diperiksa": true
+ },
+ "2026-12-23": {
+  "dibuat": "2026-12-23 01:45",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Guru Besar Paramadina Usulkan 6 Langkah Perbaiki Ekonomi Indonesia pada 2027",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTI3NVBQX0tubW55anYycjV2dlNpbWNfSlBibk9ERERVNEhpcnBXVy1ZdjM2bGxzZElIVUcwcG4zV3laSVZIcDBmQjJxOXljc2x5VHplZ2YwSGlKMHowM0FZMmR1bzZsemlaUzVsMU9yUWYtT1g3d2NxSzhJQjBtY2lWVEdlLVBSdE0wY0Z4Q0I0dExZNUU1Z1VPNG9YeWg4azRJV3hrWmk4azlOdVJoNThVb2ZKdlR2UjBYSmx2Z0hDVUhIbXc?oc=5"
+     },
+     {
+      "judul": "Modal Sederhana Jadi Pusat Transaksi Warga, Arhan Cell Tumbuh Berkat KUR BRI Surabaya Manukan",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU1BiQzJxYll3V0ViUV92dEVVRVRPTlF1UnpyTXBGMElhSnI0cmJBX012am9tMTRVd21rY1VaSjF4bTktZ3E2VGVwT3p1aTlGbi1GQ1JLTmdhVmV3S1pGbmtPN1NoNGJKdmFzUW03Q3ZZcjc0QjNXNTZ4dTh3WjNWWGExUkFFQnBqaGJZRW1IbVd6VTJWLS1rV0pkY0E1aWVVWGo5eC13VnFYbzJBVDRKYld6ZHVpWWh2QTVCanZGU185VTNmeW5CMVpDSFM3NDA?oc=5"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "ekonomi",
+    "penjelasan": "Kedua berita ini berfokus pada isu ekonomi, namun peristiwa yang dipicu oleh 'ekonomi' berbeda. Berita A membahas usulan perbaikan ekonomi secara umum, sementara Berita B menyoroti dampak positif program KUR BRI terhadap pertumbuhan usaha kecil di Surabaya.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
+  "diperiksa": true
  }
 }
