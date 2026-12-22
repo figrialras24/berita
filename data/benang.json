@@ -540,5 +540,33 @@
    }
   ],
   "diperiksa": true
+ },
+ "2026-12-22": {
+  "dibuat": "2026-12-22 07:02",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Seskab: Dua Lawatan Prabowo Raih Peluang Investasi 95 Miliar Dolar AS",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcTJZUlN6cTBrVFV2cmJKQ3hFaUlOM1ZndmhDXzZsNV9CaUlfUUJDWldLRy1JQlFONDFLZVhNcm1Ib3JtcjdxV19IbDFuUll5WUZmTnFzbVBIWTJMbUpYakx5OWo4eFhNa3RkbkZ6MlNTc1ZQRHc4aVp4M09jakE4Mm9tb0l6bUlUM1lyVDJmY3Ruc1dlZGZ0d3owUHh5Z1ZyTDZOdmNqMERsLTRXMjZSU2tTUnA?oc=5"
+     },
+     {
+      "judul": "China threatens measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "ekonomi",
+    "penjelasan": "Peristiwa di kedua berita tersebut dipicu oleh aspek ekonomi. Berita A menunjukkan bahwa Prabowo melakukan kunjungan internasional untuk membuka peluang investasi, yang menunjukkan pentingnya ekonomi global. Sementara itu, berita B menunjukkan bahwa China menyerukan tindakan terhadap hukum AS yang mengatur ekspor chip AI, yang juga merupakan isu ekonomi. Meskipun keduanya tidak meliput peristiwa yang sama, keduanya menunjukkan dampak ekonomi yang signifikan pada hubungan internasional.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
+  "diperiksa": true
  }
 }
