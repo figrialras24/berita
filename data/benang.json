@@ -591,9 +591,30 @@
   "diperiksa": true
  },
  "2026-12-23": {
-  "dibuat": "2026-12-23 14:27",
+  "dibuat": "2026-12-23 22:09",
   "jumlah": 30,
   "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Tentara Israel Kepung Pengungsi, Tangkap Puluhan Orang tak Bersalah di Tepi Barat",
+      "link": "https://news.republika.co.id/berita/tqhht0483/tentara-israel-kepung-pengungsi-tangkap-puluhan-orang-tak-bersalah-di-tepi-barat"
+     },
+     {
+      "judul": "Korban Tembok Jalur Penyelamat Ambrol di Purworejo Ditemukan Meninggal",
+      "link": "https://www.cnnindonesia.com/nasional/20261223124327-20-1442226/korban-tembok-jalur-penyelamat-ambrol-di-purworejo-ditemukan-meninggal"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "Operasi militer Israel",
+    "penjelasan": "Peristiwa di kedua berita ini tidak terkait satu sama lain. Berita A menggambarkan operasi militer Israel di wilayah Tepi Barat, sementara berita B melaporkan kejadian di Purworejo yang disebabkan oleh tembok jalur penyelamat yang ambrol. Meskipun keduanya merupakan peristiwa yang berbeda, 'Operasi militer Israel' dan 'Tembok jalur penyelamat ambrol' masing-masing menjadi penyebab peristiwa yang terjadi.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
    {
     "artikel": [
      {
