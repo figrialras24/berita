@@ -592,9 +592,31 @@
   "diperiksa": true
  },
  "2026-12-24": {
-  "dibuat": "2026-12-24 10:08",
+  "dibuat": "2026-12-24 19:25",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Thom Haye Menghilang dari DSP Persib vs Bhayangkara FC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW0tbFRkR2JyWFp0cmZwOFppR25XbXRTMkRIaHBydXc3OVFHNW5xNlVtMmFGX2JpYjdTaHVRemVuYm9qMzdrT2NaSzZIdmd0LWdXcTI4YV9IS19pZkxLeUlHUV8zN2x1UHlkNkl1REVnZEFzMTJvYUJldktDN2hMajZuRUZXa1U?oc=5"
+     },
+     {
+      "judul": "Aaron Chia Tunggu Rekan Baru untuk Olimpiade 2028, Herry IP yang Tentukan",
+      "link": "https://sport.detik.com/raket/d-8809659/aaron-chia-tunggu-rekan-baru-untuk-olimpiade-2028-herry-ip-yang-tentukan"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "pemain sepak bola",
+    "penjelasan": "Peristiwa-peristiwa ini tidak terkait langsung, namun keduanya melibatkan pemain sepak bola. Thom Haye menghilang selama pertandingan, sementara Aaron Chia menunggu rekan baru untuk Olimpiade 2028. Meski tidak disebutkan secara langsung, kedua peristiwa ini bisa jadi dipicu oleh situasi yang umum dialami oleh pemain sepak bola, seperti kejadian tak terduga selama pertandingan dan persiapan untuk kompetisi internasional.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
