@@ -56845,6 +56845,71 @@
     "kata": "tiket bts",
     "volume": "1000+"
    }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "public safety, event management",
+    "teks": "[P2] menemukan bahwa social sensors seperti Weibo dapat digunakan untuk menghitung perhatian online terhadap peristiwa keamanan publik. Metode ini dapat membantu pihak berwenang memantau dan merespons situasi seperti rekayasa lalu lintas dengan lebih efektif. Hal ini mendukung lensa positif yang menunjukkan upaya pihak berwenang untuk memastikan keamanan dan kenyamanan pengunjung.",
+    "jurnal": [
+     {
+      "judul": "INNOVATIVE STRATEGIES FOR COST REDUCTION AND RISK MITIGATION IN EVENT AND PUBLIC SAFETY MANAGEMENT (NOTING A CASE STUDY OF LARGE-SCALE EVENT)",
+      "tahun": 2025,
+      "penulis": [
+       "Patrick Olise",
+       "Lois Kumiwaa Opoku",
+       "Nicholas Mensah"
+      ],
+      "terbitan": "EPRA International Journal of Economics Business and Management Studies",
+      "dikutip": 6,
+      "link": "https://doi.org/10.36713/epra19964",
+      "relevansi": 3
+     },
+     {
+      "judul": "Social Sensors Based Online Attention Computing of Public Safety Events",
+      "tahun": 2017,
+      "penulis": [
+       "Zheng Xu",
+       "Neil Yuwen Yen",
+       "Hui Zhang"
+      ],
+      "terbitan": "IEEE Transactions on Emerging Topics in Computing",
+      "dikutip": 19,
+      "link": "https://doi.org/10.1109/tetc.2017.2684819",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "security failure, public trust",
+    "teks": "[N1] menekankan pentingnya manajemen kepercayaan yang terdesentralisasi dalam jaringan kendaraan bergerak (VANETs). Meskipun tidak langsung berkaitan dengan rekayasa lalu lintas, penemuan ini menunjukkan bahwa kepercayaan dan keamanan tetap menjadi isu utama dalam manajemen lalu lintas. Hal ini mendukung lensa negatif yang mencurigai pihak berwenang melakukan rekayasa lalu lintas untuk menutupi kegagalan manajemen.",
+    "jurnal": [
+     {
+      "judul": "Security, Privacy, and Decentralized Trust Management in VANETs: A Review of Current Research and Future Directions",
+      "tahun": 2024,
+      "penulis": [
+       "Mishri Saleh Al-Marshoud",
+       "Mehmet Sabır Kiraz",
+       "Ali H. Al-Bayatti"
+      ],
+      "terbitan": "ACM Computing Surveys",
+      "dikutip": 196,
+      "link": "https://doi.org/10.1145/3656166",
+      "relevansi": 5
+     },
+     {
+      "judul": "Attestation for Trusted Computing to Assure Security in Cloud Deployment Services",
+      "tahun": 2012,
+      "penulis": [
+       "Udhayakumar Shanmugam"
+      ],
+      "terbitan": "International Journal of Information and Electronics Engineering",
+      "dikutip": 5,
+      "link": "https://doi.org/10.7763/ijiee.2012.v2.179",
+      "relevansi": 5
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan [P2] lebih relevan dan mendukung lensa positif, yang menunjukkan upaya pihak berwenang untuk memastikan keamanan dan kenyamanan pengunjung. Namun, bukti yang ada masih belum cukup kuat untuk menentukan apakah pihak berwenang melakukan rekayasa lalu lintas. Lensa negatif tetap relevan dan perlu diamati lebih lanjut untuk memastikan transparansi dan kepercayaan dalam manajemen lalu lintas. Studi lebih lanjut tentang implementasi teknologi seperti social sensors dalam manajemen lalu lintas besar skala dapat membantu memperkuat bukti ini."
   }
  },
  "https://www.detik.com/bali/sepakbola/d-8813451/head-to-head-hingga-prediksi-skor-bali-united-vs-persebaya-di-stadion-dipta": {
@@ -58033,6 +58098,1643 @@
    "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
    "isi": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
    "waktu": "2026-12-25T10:01:01+00:00",
+   "sumber": "NYT World",
+   "wilayah": "global"
+  }
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHdkd0pPVHFxbnR6MUZZRlZBcTZhbnpkemNXWGV0Z3hmaFF3S1JZT0FnUC1EemtXbUU4eHJUQ1RWeF9iNDVPcml2SXFuRXoybFVhQ1Y2T1dGYlRGQnByMzRadzJ1amdsdklSaUdGdW5YMFNFamtyaFp1N2RNMHYyc1dWbzlPa1J5dFJxRk5Mb1NfQUtpd25INWd4MWIwR3RYck9uWE1PWnQxRlQ5MF9BbzFqd1hXYjRP?oc=5": {
+  "ringkasan": "Polda Yogyakarta mengumumkan persiapan untuk mengamankan gereja dan destinasi wisata selama Natal. Ini dilakukan untuk memastikan keamanan masyarakat dan tamu liburan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Pengamanan ini menunjukkan komitmen pihak berwenang dalam menjaga keamanan masyarakat. Langkah-langkah ini dapat meningkatkan kepercayaan masyarakat terhadap keamanan yang diberikan oleh pihak berwenang.",
+  "argumen_positif": [
+   "Peningkatan keamanan dapat mencegah terjadinya aksi kriminal selama liburan.",
+   "Kepercayaan masyarakat terhadap pihak berwenang akan meningkat.",
+   "Tamu liburan merasa lebih aman, sehingga mendorong kunjungan lebih lanjut ke Yogyakarta."
+  ],
+  "lensa_negatif": "Pengamanan ini mungkin hanya sebagai tampilan, tanpa dampak nyata terhadap keamanan. Selain itu, biaya pengamanan yang tinggi mungkin tidak sebanding dengan risiko yang sebenarnya.",
+  "argumen_negatif": [
+   "Peningkatan pengamanan bisa jadi hanya tampilan, tanpa adanya perubahan substansial dalam keamanan.",
+   "Biaya tinggi untuk pengamanan mungkin tidak sebanding dengan risiko yang sebenarnya.",
+   "Pihak berwenang mungkin hanya mengambil langkah-langkah ini untuk memperlihatkan keberhasilan, tanpa memberikan dampak nyata."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pembentukan keamanan ini mungkin membuat masyarakat merasa terlalu aman, sehingga mengabaikan langkah-langkah pencegahan keamanan pribadi.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pembentukan keamanan yang kuat dapat meningkatkan solidaritas dan dukungan terhadap pihak berwenang selama liburan."
+   },
+   "negatif": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": "Pembentukan keamanan ini mungkin hanya menggelembungkan perasaan aman, sementara risiko sebenarnya tidak berubah."
+   },
+   "kunci": {
+    "positif": "security measures",
+    "negatif": "false sense of security"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Keamanan yang ditingkatkan ini dapat menciptakan lingkungan yang sangat aman, sehingga Yogyakarta menjadi destinasi liburan favorit internasional.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pihak berwenang mungkin hanya mengambil langkah-langkah ini untuk memperlihatkan keberhasilan, tanpa memberikan dampak nyata.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T18:51:01.199659+00:00",
+  "_meta": {
+   "judul": "Police Prepared to Secure Churches and Tourist Destination in Yogyakarta on Christmas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHdkd0pPVHFxbnR6MUZZRlZBcTZhbnpkemNXWGV0Z3hmaFF3S1JZT0FnUC1EemtXbUU4eHJUQ1RWeF9iNDVPcml2SXFuRXoybFVhQ1Y2T1dGYlRGQnByMzRadzJ1amdsdklSaUdGdW5YMFNFamtyaFp1N2RNMHYyc1dWbzlPa1J5dFJxRk5Mb1NfQUtpd25INWd4MWIwR3RYck9uWE1PWnQxRlQ5MF9BbzFqd1hXYjRP?oc=5",
+   "isi": "",
+   "waktu": "2026-12-25T16:53:20+00:00",
+   "sumber": "Website Resmi Polri",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "X",
+    "kata": "Christmas",
+    "volume": ""
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "security measures",
+    "teks": "[P1] menemukan bahwa tingkat kompetitivitas fasilitas akomodasi dapat dipengaruhi oleh tingkat keamanan dan keselamatan yang diberikan kepada konsumen. Hal ini mendukung lensa positif bahwa pengamanan yang dilakukan oleh pihak berwenang di Yogyakarta dapat meningkatkan kepercayaan masyarakat terhadap keamanan. Namun, studi ini tidak mengevaluasi efektivitas pengamanan secara langsung, sehingga relevansinya terhadap situasi di Yogyakarta masih perlu dilihat lebih lanjut.",
+    "jurnal": [
+     {
+      "judul": "Security Measures as a Factor in the Competitiveness of Accommodation Facilities",
+      "tahun": 2020,
+      "penulis": [
+       "Rafał Nagaj",
+       "Brigita Žuromskaitė"
+      ],
+      "terbitan": "Journal of risk and financial management",
+      "dikutip": 42,
+      "link": "https://doi.org/10.3390/jrfm13050099",
+      "relevansi": 4
+     },
+     {
+      "judul": "Implementation and effectiveness of organizational information security measures",
+      "tahun": 2008,
+      "penulis": [
+       "Janne Merete Hagen",
+       "Eirik Albrechtsen",
+       "Jan Hovden"
+      ],
+      "terbitan": "Information Management & Computer Security",
+      "dikutip": 220,
+      "link": "https://doi.org/10.1108/09685220810908796",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "false sense of security",
+    "teks": "[N1] menunjukkan bahwa sistem tiga tingkat yang diimplementasikan oleh Adam Walsh Act mungkin tidak efektif dalam meningkatkan keamanan publik. Hal ini melemahkan lensa positif yang menganggap pengamanan sebagai langkah yang efektif. [N2] juga menunjukkan bahwa penggunaan perangkat lunak yang tidak efektif untuk mendeteksi manipulasi gambar dapat menciptakan kesalahan persepsi tentang integritas data penelitian. Ini menunjukkan bahwa meskipun ada upaya pengamanan, tidak selalu berarti efektif.",
+    "jurnal": [
+     {
+      "judul": "The Adam Walsh Act: A False Sense of Security or an Effective Public Policy Initiative?",
+      "tahun": 2009,
+      "penulis": [
+       "Naomi J. Freeman",
+       "Jeffrey C. Sandler"
+      ],
+      "terbitan": "Criminal Justice Policy Review",
+      "dikutip": 85,
+      "link": "https://doi.org/10.1177/0887403409338565",
+      "relevansi": 4
+     },
+     {
+      "judul": "A false sense of security",
+      "tahun": 2008,
+      "penulis": [
+       "Mike Rossner"
+      ],
+      "terbitan": "The Journal of Cell Biology",
+      "dikutip": 6,
+      "link": "https://doi.org/10.1083/jcb.20081017220081203c",
+      "relevansi": 3
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan kurang relevan. Lensa positif lebih didukung oleh [P1] yang menunjukkan hubungan antara keamanan dan kompetitivitas, namun studi ini tidak secara langsung mengevaluasi efektivitas pengamanan. Sementara lensa negatif ditegaskan oleh [N1] dan [N2] yang menunjukkan bahwa meski ada upaya pengamanan, tidak selalu efektif. Lensa yang lebih didukung oleh bukti ini adalah lensa positif, meski dengan catatan bahwa efektivitas pengamanan perlu dievaluasi lebih lanjut. Lensa negatif menunjukkan bahwa perlu ada peninjauan lebih lanjut terhadap efektivitas langkah-langkah pengamanan yang diambil. "
+  }
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa29yTXZEbXlqWEhuV3ZVdnh1dEhocVlZRHdJRThuVmxoVVZHeVBIM1Zrd3ZPSnhTbFB4TV9tMjVtU2tjaEk1RE1DUUxuSTNmek83WFJ1RlZvV3hQN0ktOWVYQ3dPUWNPWWFNUERBWUdhN3lEc1ZaRzJBazVLaV9nRndZZlJjMVgwdlBPUXFCZVNfY2JMelI5ZjIzaGR3dnNyZ25sS0pTNXBISWVxMDMwVDVIeGhfQVRaUnkwMDJBN2pHeUhKUndtdUNKZVRMMEU?oc=5": {
+  "ringkasan": "Pemerintah Provinsi Sumatera Utara melalui kepala daerah dan Forkopimda melakukan pengawasan terhadap sejumlah gereja untuk memastikan keamanan ibadah Natal. Hal ini bertujuan untuk memastikan ibadah berlangsung dengan nyaman dan tanpa gangguan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Pengawasan ini menunjukkan komitmen pemerintah dalam menjaga keamanan masyarakat. Ini bisa meningkatkan kepercayaan masyarakat terhadap pemerintah dan merasa aman menjalankan ibadah.",
+  "argumen_positif": [
+   "Pengawasan ini dapat mencegah potensi gangguan atau aksi kekerasan yang bisa mengganggu ibadah.",
+   "Keamanan yang terjaga dapat meningkatkan kenyamanan ibadah bagi umat gereja.",
+   "Pengawalan ini juga bisa membangun rasa aman dan damai di tengah masyarakat."
+  ],
+  "lensa_negatif": "Pengawasan berlebihan bisa dianggap sebagai tindakan yang menindas kebebasan beragama dan privasi.",
+  "argumen_negatif": [
+   "Pengawasan berlebihan bisa mengganggu kebebasan beragama dan privasi.",
+   "Bisa dianggap sebagai tindakan yang menindas kebebasan beribadah.",
+   "Bisa memunculkan rasa tidak nyaman dan ketidakpuasan di kalangan umat gereja."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pengawasan berlebihan bisa memunculkan gerakan pro-kebebasan beragama yang berpotensi mengancam keamanan.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pada saat-saat kritikus, pemerintah seringkali mendapatkan dukungan publik yang lebih besar."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pemerintah mungkin terus mempertahankan pengawasan meskipun biaya dan dampak negatifnya."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "sunk cost fallacy"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Pengawasan ini bisa menjadi contoh positif yang mengantarkan pemerintah untuk terus memperhatikan keamanan umat beragama.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pengawasan berlebihan bisa menjadi awal dari tindakan menindas kebebasan beragama.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T18:54:20.269410+00:00",
+  "_meta": {
+   "judul": "Pastikan Ibadah Natal Aman dan Nyaman, Bobby Nasution Bersama Forkopimda Pantau Sejumlah Gereja",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa29yTXZEbXlqWEhuV3ZVdnh1dEhocVlZRHdJRThuVmxoVVZHeVBIM1Zrd3ZPSnhTbFB4TV9tMjVtU2tjaEk1RE1DUUxuSTNmek83WFJ1RlZvV3hQN0ktOWVYQ3dPUWNPWWFNUERBWUdhN3lEc1ZaRzJBazVLaV9nRndZZlJjMVgwdlBPUXFCZVNfY2JMelI5ZjIzaGR3dnNyZ25sS0pTNXBISWVxMDMwVDVIeGhfQVRaUnkwMDJBN2pHeUhKUndtdUNKZVRMMEU?oc=5",
+   "isi": "",
+   "waktu": "2026-12-25T15:03:56+00:00",
+   "sumber": "Pemerintah Provinsi Sumatera Utara",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "X",
+    "kata": "Nyaman Berlibur Bersama",
+    "volume": ""
+   }
+  }
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNHd2bXRPM2lOX05wV2gzM256eXVzNnhrZGYtanZLYTAxaHA2b29tVGV6LXA5UWVrWGtOM21lbm5nTFpPUl8tOUJaWHkxUUFKODB5X1BhVm01QzJRVTRXZGhvazZRclJRYndpbjlGZVd5eVpFLVo4bzZfMmhmWTJIWDFFdXBhUUprbnk1S0haOXBjMGV4eG8tamQyMk51bzNqNngtQzNJeFk4SThEc3p3MGpn?oc=5": {
+  "ringkasan": "Natal berlangsung tanpa kejadian serius di Gorontalo, menunjukkan tingkat toleransi beragama yang baik di daerah tersebut.",
+  "topik": "sosial",
+  "lensa_positif": "Tingkat toleransi beragama yang baik selama Natal menunjukkan kemajuan dalam hubungan masyarakat di Gorontalo. Ini menunjukkan adanya kerjasama antar komunitas dan pemerintah dalam menjaga keamanan dan ketertiban.",
+  "argumen_positif": [
+   "Tidak adanya kejadian serius menunjukkan masyarakat Gorontalo dapat menyeimbangkan kegiatan Natal dengan keamanan dan ketertiban.",
+   "Kerjasama antar komunitas dan pihak berwenang dalam menjaga keamanan selama Natal menunjukkan tingkat toleransi yang baik.",
+   "Tingkat toleransi beragama yang baik dapat menjadi contoh positif bagi daerah lain dalam menjaga keharmonisan masyarakat."
+  ],
+  "lensa_negatif": "Meskipun Natal berjalan aman, masih ada potensi konflik antar komunitas jika tidak dikelola dengan baik. Situasi ini dapat berubah jika ada isu-isu sensitif yang muncul.",
+  "argumen_negatif": [
+   "Potensi konflik antar komunitas masih ada jika tidak dikelola dengan baik.",
+   "Peningkatan toleransi beragama yang terlihat hanya di sementara waktu dapat berubah jika terjadi isu-isu sensitif.",
+   "Ketidakstabilan politik atau ekonomi dapat mempengaruhi tingkat toleransi beragama di masa mendatang."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Meski Natal berlangsung aman, kebijakan pemerintah untuk meningkatkan toleransi beragama harus terus ditingkatkan untuk mencegah potensi konflik di masa mendatang.",
+   "konsep_efek": {
+    "nama": "Regresi ke rata-rata",
+    "kategori": "statistik & sebab-akibat",
+    "arti": "Kejadian ekstrem biasanya diikuti kejadian yang lebih biasa, tanpa perlu ada penyebab khusus.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Peningkatan toleransi beragama selama Natal menunjukkan dukungan yang kuat terhadap keamanan dan ketertiban, menunjukkan efek sosial yang positif."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Pendukung keamanan saat ini mungkin terlalu yakin bahwa keadaan akan tetap stabil tanpa perubahan."
+   },
+   "kunci": {
+    "positif": "community cooperation",
+    "negatif": "potential conflict"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Tingkat toleransi beragama di Gorontalo terus meningkat, menciptakan masyarakat yang harmonis dan inklusif.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Tingkat toleransi beragama di Gorontalo menurun, menyebabkan potensi konflik antar komunitas yang lebih besar.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T18:57:49.777231+00:00",
+  "_meta": {
+   "judul": "Natal Berlangsung Aman, Tolerasi Beragama di Gorontalo Sangat Baik",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNHd2bXRPM2lOX05wV2gzM256eXVzNnhrZGYtanZLYTAxaHA2b29tVGV6LXA5UWVrWGtOM21lbm5nTFpPUl8tOUJaWHkxUUFKODB5X1BhVm01QzJRVTRXZGhvazZRclJRYndpbjlGZVd5eVpFLVo4bzZfMmhmWTJIWDFFdXBhUUprbnk1S0haOXBjMGV4eG8tamQyMk51bzNqNngtQzNJeFk4SThEc3p3MGpn?oc=5",
+   "isi": "",
+   "waktu": "2026-12-25T16:16:33+00:00",
+   "sumber": "Pemerintah Provinsi Gorontalo",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "X",
+    "kata": "Natal",
+    "volume": ""
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "community cooperation",
+    "teks": "[P2] menemukan bahwa kerjasama komunitas dalam manajemen banjir alami dapat meningkatkan toleransi beragama. Studi ini menunjukkan bahwa komunitas yang bekerja sama dalam proyek-proyek sosial dapat membantu memperkuat ikatan sosial, termasuk antara berbagai agama. Hal ini mendukung lensa positif yang menunjukkan tingkat toleransi beragama yang baik di Gorontalo.",
+    "jurnal": [
+     {
+      "judul": "Community, Cooperation and Metropolitan Democracy",
+      "tahun": 2010,
+      "penulis": [
+       "Philip Booth"
+      ],
+      "terbitan": "Pôle Sud",
+      "dikutip": 5,
+      "link": "https://doi.org/10.3917/psud.032.0025",
+      "relevansi": 3
+     },
+     {
+      "judul": "Community cooperation with natural flood management: a case study in the Scottish Borders",
+      "tahun": 2009,
+      "penulis": [
+       "Olivia Ruth Howgate",
+       "Wendy Kenyon"
+      ],
+      "terbitan": "Area",
+      "dikutip": 90,
+      "link": "https://doi.org/10.1111/j.1475-4762.2008.00869.x",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "potential conflict",
+    "teks": "Riset yang ditemukan kurang relevan. Studi [N1] membahas hubungan antara polarisasi etnis dan konflik, yang tidak secara langsung terkait dengan tingkat toleransi beragama selama Natal di Gorontalo.",
+    "jurnal": [
+     {
+      "judul": "Ethnic Polarization, Potential Conflict, and Civil Wars",
+      "tahun": 2005,
+      "penulis": [
+       "José García Montalvo",
+       "Marta Reynal‐Querol"
+      ],
+      "terbitan": "American Economic Review",
+      "dikutip": 1823,
+      "link": "https://doi.org/10.1257/0002828054201468",
+      "relevansi": 4
+     }
+    ]
+   },
+   "kesimpulan": "Lensa positif lebih didukung oleh bukti, sebab [P2] menunjukkan bahwa kerjasama komunitas dalam proyek sosial dapat meningkatkan toleransi beragama. Namun, bukti tentang potensi konflik masih belum cukup kuat, sehingga perlu pengawasan lebih lanjut untuk memastikan keamanan dan ketertiban di masa mendatang. Studi lebih lanjut tentang manajemen konflik dan interaksi antar komunitas di Gorontalo akan sangat berguna untuk memahami situasi yang lebih komprehensif."
+  }
+ },
+ "https://www.transtv.co.id/program/episode/22504/paul-blart-mall-cop": {
+  "ringkasan": "Film 'Paul Blart: Mall Cop' adalah sebuah komedi aksi yang mengisahkan petugas keamanan pusat perbelanjaan yang berubah menjadi pahlawan. Film ini berfokus pada petualangan dan aksi Blart sambil menghadapi berbagai ancaman.",
+  "topik": "hukum",
+  "lensa_positif": "Film ini bisa menjadi inspirasi bagi penonton, terutama mereka yang bekerja dalam sektor keamanan. Selain itu, aksi-aksi Blart yang lucu dan menarik dapat menghibur dan memberikan relaksasi bagi penonton.",
+  "argumen_positif": [
+   "Film ini bisa memberikan motivasi bagi petugas keamanan yang merasa diabaikan.",
+   "Aksi-aksi Blart yang lucu dapat menghibur penonton.",
+   "Film ini menunjukkan bahwa hobi atau pekerjaan sederhana bisa menjadi inspirasi bagi penonton."
+  ],
+  "lensa_negatif": "Film ini mungkin tidak cocok bagi penonton yang mencari drama atau aksi serius. Selain itu, film ini bisa menimbulkan stereotip negatif tentang pekerjaan petugas keamanan.",
+  "argumen_negatif": [
+   "Film ini mungkin tidak cocok bagi penonton yang mencari drama atau aksi serius.",
+   "Film ini bisa menimbulkan stereotip negatif tentang pekerjaan petugas keamanan.",
+   "Film ini mungkin tidak memberikan informasi yang mendalam tentang pekerjaan petugas keamanan."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Film ini mungkin memicu permintaan untuk film-film komedi aksi lainnya, yang bisa berdampak pada peningkatan produksi film-film serupa.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Film ini dapat meningkatkan rasa patriotisme dan patriotisme terhadap pekerjaan mereka di kalangan petugas keamanan."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Orang mungkin terus menonton film ini karena sudah terlanjur bayar tiket."
+   },
+   "kunci": {
+    "positif": "inspirasi, hiburan",
+    "negatif": "stereotip, penonton"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi film ini menjadi fenomena pop culture dan mempopulerkan karir aktor utama.",
+   "peluang_positif": "besar",
+   "ekstrem_negatif": "Dikhawatirkan film ini hanya menjadi trend sementara dan tidak memberikan dampak positif yang signifikan.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:00:56.867953+00:00",
+  "_meta": {
+   "judul": "Paul Blart: Mall Cop",
+   "link": "https://www.transtv.co.id/program/episode/22504/paul-blart-mall-cop",
+   "isi": "",
+   "waktu": "2026-12-25T17:20:00+00:00",
+   "sumber": "Trans TV",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "paul blart mall cop 2",
+    "volume": "100+"
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "inspirasi, hiburan",
+    "teks": "[P1] menemukan bahwa film animasi dapat memberikan hiburan dan inspirasi, yang mendukung lensa positif tentang film 'Paul Blart: Mall Cop' sebagai sumber hiburan dan inspirasi bagi penonton, terutama mereka yang bekerja dalam sektor keamanan. [P2] juga menunjukkan bahwa karya sastra dapat menghadirkan hiburan dan nilai kemanusiaan, yang dapat diterapkan pada film komedi aksi seperti 'Paul Blart: Mall Cop' yang memberikan hiburan dan pesan positif kepada penonton.",
+    "jurnal": [
+     {
+      "judul": "PEMBUATAN FILM ANIMASI 2D YANG BERJUDUL EMPAT MONSTER PADA KOMUNITAS MULTIMEDIA AMIKOM SURAKARTA",
+      "tahun": 2015,
+      "penulis": [
+       "Herdika Melia Putra",
+       "Agus Joko Purwanto"
+      ],
+      "terbitan": "Jurnal Ilmiah IT CIDA",
+      "dikutip": 12,
+      "link": "https://doi.org/10.55635/jic.v1i1.4",
+      "relevansi": 5
+     },
+     {
+      "judul": "Inspirasi dan masalah sosial dalam Kafilah Cinta karya Syakaro Ahmad el Alyyi: Pendekatan sosiologi sastra Ian Watt",
+      "tahun": 2023,
+      "penulis": [
+       "Nensilianti Nensilianti",
+       "Nur Amalia Hastab",
+       "Ridwan Ridwan"
+      ],
+      "terbitan": "SULUK: Jurnal Bahasa, Sastra, dan Budaya",
+      "dikutip": 8,
+      "link": "https://doi.org/10.15642/suluk.2023.5.2.154-173",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "stereotip, penonton",
+    "teks": "[N1] menunjukkan bahwa film Little Women masih mengandung stereotip gender, yang dapat menimbulkan stereotip negatif tentang pekerjaan petugas keamanan dalam film 'Paul Blart: Mall Cop'. [N2] juga menekankan tentang ketidaksetaraan gender yang masih ada dalam media, yang dapat mempengaruhi pandangan penonton tentang pekerjaan petugas keamanan.",
+    "jurnal": [
+     {
+      "judul": "PEMAKNAAN STEREOTIP GENDER DAN KELAS SOSIAL PADA FILM LITTLE WOMEN",
+      "tahun": 2021,
+      "penulis": [
+       "Luluk Ulhasanah"
+      ],
+      "terbitan": "Sense: Journal of Film and Television Studies",
+      "dikutip": 11,
+      "link": "https://doi.org/10.24821/sense.v3i1.5100",
+      "relevansi": 4
+     },
+     {
+      "judul": "Wacana Ketidaksetaraan Gender Pada Film Siti ( A Discrouse Of Gender Inequality In Siti Movie)",
+      "tahun": 2017,
+      "penulis": [
+       "Mustika Ermawati Dewi",
+       "Catur Nugroho"
+      ],
+      "terbitan": "eProceedings of Management",
+      "dikutip": 11,
+      "link": "https://openalex.org/W2765243171",
+      "relevansi": 4
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan menunjukkan bahwa lensa positif tentang film 'Paul Blart: Mall Cop' mendapatkan dukungan dari [P1] dan [P2], yang menunjukkan bahwa film dapat memberikan hiburan dan inspirasi. Namun, lensa negatif juga mendapatkan dukungan dari [N1] dan [N2] yang menunjukkan bahwa film masih dapat menimbulkan stereotip negatif. Lensa positif lebih didukung karena temuan jurnal lebih relevan dan kuat. Namun, masih perlu diamati bagaimana film dapat mengatasi stereotip negatif dan meningkatkan representasi yang lebih inklusif di masa depan."
+  }
+ },
+ "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/": {
+  "ringkasan": "Berita ini membahas prediksi, taruhan, dan peluang permainan antara San Antonio Spurs dan New York Knicks dalam pertandingan NBA pada hari Jumat. Penting bagi para penggemar bola basket untuk memahami tren dan statistik tim sebelum membuat keputusan taruhan.",
+  "topik": "olahraga",
+  "lensa_positif": "Para penggemar dapat merasakan kegembiraan mendukung tim favorit mereka dan mungkin memenangkan taruhan. Peluang ini bisa menjadi peluang bagi pemain baru untuk menunjukkan kinerja mereka dan mendapatkan perhatian.",
+  "argumen_positif": [
+   "Peluang taruhan dapat membantu masyarakat merasa lebih terlibat dalam olahraga profesional.",
+   "Para pemain dapat menerima lebih banyak perhatian dan kesempatan berkarir.",
+   "Penggemar dapat merasakan kegembiraan mendukung tim favorit mereka."
+  ],
+  "lensa_negatif": "Peluang taruhan bisa menjadi bentuk perjudian yang tidak bertanggung jawab, terutama bagi penggemar yang kurang berpengalaman. Kehilangan uang dapat menjadi masalah bagi beberapa orang.",
+  "argumen_negatif": [
+   "Peluang taruhan dapat menarik perjudian yang tidak bertanggung jawab.",
+   "Kehilangan uang bisa menjadi masalah bagi beberapa penggemar.",
+   "Ketidakseimbangan peluang dapat menguntungkan pihak tertentu."
+  ],
+  "emosi": "gembira",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peluang taruhan yang tidak seimbang bisa menimbulkan ketidakadilan dan ketidakpuasan di antara penggemar, yang pada akhirnya bisa merusak dinamika komunitas.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Prediksi dan taruhan dapat meningkatkan semangat komunitas penggemar olahraga."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Penggemar yang menginvestasikan uang tanpa mempertimbangkan peluang bisa merasa rugi."
+   },
+   "kunci": {
+    "positif": "engagement",
+    "negatif": "unfairness"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi, pihak terkait sukses mempromosikan taruhan hingga menjadi bagian normal dalam kehidupan sehari-hari penggemar.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Dikhawatirkan, taruhan yang tidak seimbang bisa mengakibatkan krisis finansial di kalangan penggemar.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:04:07.577037+00:00",
+  "_meta": {
+   "judul": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
+   "link": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
+   "isi": "",
+   "waktu": "2026-12-25T16:40:00+00:00",
+   "sumber": "Sportsgambler",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "knicks vs spurs",
+    "volume": "1000+"
+   }
+  },
+  "riset": {
+   "positif": {
+    "kueri": "engagement",
+    "teks": "[P1] menemukan bahwa organisasi perlu memahami konsep organisasi engagement sebagai target yang berbeda tetapi terkait dengan engagement kerja. Temuan ini mendukung lensa positif karena menunjukkan bahwa peluang taruhan dapat memberikan kegembiraan dan motivasi bagi penggemar yang mendukung tim favorit mereka. Namun, penelitian ini juga menunjukkan bahwa pengukuran dan antecedent dari engagement organisasi masih perlu lebih dipahami.",
+    "jurnal": [
+     {
+      "judul": "Organization engagement: a review and comparison to job engagement",
+      "tahun": 2021,
+      "penulis": [
+       "Alan M. Saks",
+       "Jamie A. Gruman",
+       "Qian Zhang"
+      ],
+      "terbitan": "Journal of Organizational Effectiveness: People and Performance",
+      "dikutip": 239,
+      "link": "https://doi.org/10.1108/joepp-12-2020-0253",
+      "relevansi": 3
+     },
+     {
+      "judul": "Organizational resources, organizational engagement climate, and employee engagement",
+      "tahun": 2018,
+      "penulis": [
+       "Simon L. Albrecht",
+       "Emil Breidahl",
+       "Andrew Marty"
+      ],
+      "terbitan": "Career Development International",
+      "dikutip": 403,
+      "link": "https://doi.org/10.1108/cdi-04-2017-0064",
+      "relevansi": 3
+     }
+    ]
+   },
+   "negatif": {
+    "kueri": "unfairness",
+    "teks": "[N1] menunjukkan bahwa perasaan tidak adil dapat berdampak negatif pada kesehatan fisik. Temuan ini melemahkan lensa positif karena menunjukkan bahwa taruhan yang tidak bertanggung jawab dapat membawa risiko kesehatan bagi penggemar yang kurang berpengalaman. Penelitian ini juga menunjukkan bahwa perasaan tidak adil dapat berakumulasi dan merugikan, yang relevan dengan risiko finansial yang mungkin dihadapi oleh penggemar.",
+    "jurnal": [
+     {
+      "judul": "Linking Perceived Unfairness to Physical Health: The Perceived Unfairness Model",
+      "tahun": 2006,
+      "penulis": [
+       "Benita M. Jackson",
+       "Laura Diane Kubzansky",
+       "Rosalind J. Wright"
+      ],
+      "terbitan": "Review of General Psychology",
+      "dikutip": 122,
+      "link": "https://doi.org/10.1037/1089-2680.10.1.21",
+      "relevansi": 3
+     },
+     {
+      "judul": "Unfair Dismissal Law Changes--Unfair?",
+      "tahun": 2012,
+      "penulis": [
+       "Keith D Ewing",
+       "John Hendy"
+      ],
+      "terbitan": "Industrial Law Journal",
+      "dikutip": 35,
+      "link": "https://doi.org/10.1093/indlaw/dws004",
+      "relevansi": 3
+     }
+    ]
+   },
+   "kesimpulan": "Riset yang ditemukan kurang relevan. Meskipun penemuan [P1] mendukung lensa positif tentang kegembiraan dan motivasi penggemar, temuan [N1] menunjukkan risiko kesehatan dan finansial yang mungkin dihadapi oleh penggemar. Lensa negatif lebih didukung oleh bukti karena menunjukkan potensi dampak negatif yang signifikan. Penelitian lebih lanjut diperlukan untuk memahami bagaimana organisasi dapat merancang program yang meminimalkan risiko tersebut sambil memaksimalkan manfaat positif bagi penggemar."
+  }
+ },
+ "https://www.cnnindonesia.com/hiburan/20261225004000-220-1442781/kevin-feige-setelah-secret-wars-semesta-mcu-kembali-tunggal": {
+  "ringkasan": "Kevin Feige, produser utama Marvel Cinematic Universe (MCU), menyatakan bahwa setelah acara crossover Secret Wars, MCU akan kembali menjadi semesta tunggal. Berita ini penting karena mempengaruhi arah cerita dan jadwal produksi film-film Marvel di masa depan.",
+  "topik": "teknologi",
+  "lensa_positif": "Berita ini dilihat positif karena membuka peluang baru bagi penggemar MCU untuk lebih memahami hubungan antar karakter dan cerita. Penggabungan semesta ini juga dapat meningkatkan penjualan produk fan dan pertumbuhan layanan streaming Marvel.",
+  "argumen_positif": [
+   "Penggabungan semesta dapat memberikan pengalaman lebih menyeluruh bagi penggemar.",
+   "Peluang penjualan produk fan dapat meningkat dengan karakter dan cerita yang lebih luas.",
+   "Pertumbuhan layanan streaming Marvel dapat terjadi karena konten baru dan eksklusif."
+  ],
+  "lensa_negatif": "Berita ini dilihat negatif karena mengubah struktur cerita yang sudah terbentuk dan mungkin menyulitkan penggemar untuk memahami hubungan antar karakter. Penggabungan semesta juga dapat menimbulkan kebingungan dan ketidakpuasan bagi penggemar yang menganggap ini sebagai perubahan tak diinginkan.",
+  "argumen_negatif": [
+   "Perubahan struktur cerita dapat menyulitkan penggemar untuk memahami hubungan antar karakter.",
+   "Penggabungan semesta mungkin menimbulkan kebingungan dan ketidakpuasan bagi penggemar.",
+   "Perubahan struktur ini mungkin dianggap perubahan tak diinginkan oleh penggemar."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Penggabungan semesta ini mungkin malah membatasi kreativitas produser, karena mereka harus mempertimbangkan hubungan antar karakter dari berbagai film. Hal ini dapat berdampak negatif pada kualitas cerita dan produksi di masa depan.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Overton window",
+    "kategori": "efek sosial",
+    "arti": "Batas gagasan yang dianggap wajar oleh publik bisa bergeser pelan-pelan.",
+    "alasan": "Konsep Overton window menjelaskan bagaimana ide-ide semula dianggap ekstrem bisa menjadi normal seiring waktu. Penggabungan semesta ini dapat membuka ruang untuk ide-ide baru yang sebelumnya dianggap ekstrem."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Status quo bias menjelaskan bagaimana banyak orang cenderung menolak perubahan hanya karena keadaan sekarang terasa lebih aman. Penggemar mungkin menganggap penggabungan semesta sebagai perubahan yang tak diinginkan."
+   },
+   "kunci": {
+    "positif": "overton window",
+    "negatif": "sunk cost fallacy"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi, MCU sukses besar dengan penggabungan semesta dan menjadikan Indonesia sebagai pemain kelas dunia yang menyaingi negara maju.",
+   "peluang_positif": "besar",
+   "ekstrem_negatif": "Dikhawatirkan, pihak tertentu hanya mengakal-akal untuk mengambil keuntungan pribadi dengan menggabungkan semesta ini.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:07:46.316721+00:00",
+  "_meta": {
+   "judul": "Kevin Feige: Setelah Secret Wars Semesta MCU Kembali Tunggal",
+   "link": "https://www.cnnindonesia.com/hiburan/20261225004000-220-1442781/kevin-feige-setelah-secret-wars-semesta-mcu-kembali-tunggal",
+   "isi": "",
+   "waktu": "2026-12-25T16:10:00+00:00",
+   "sumber": "CNN Indonesia",
+   "wilayah": "indonesia",
+   "viral": {
+    "platform": "Google",
+    "kata": "kevin feige",
+    "volume": "100+"
+   }
+  }
+ },
+ "https://www.antaranews.com/berita/5937662/emiliano-buendia-perpanjang-kontrak-bersama-aston-villa-hingga-2029": {
+  "ringkasan": "Aston Villa memperpanjang kontrak Emiliano Buendia, gelandang tim, hingga 2029. Ini penting karena menunjukkan komitmen klub terhadap pemain dan memberi kestabilan di skuat.",
+  "topik": "olahraga",
+  "lensa_positif": "Perpanjangan kontrak ini menunjukkan komitmen Aston Villa terhadap pemain kunci. Hal ini dapat memotivasi pemain untuk berprestasi lebih baik dan membantu tim mencapai target jangka panjang.",
+  "argumen_positif": [
+   "Pemain akan merasa lebih nyaman dan fokus pada permainan, meningkatkan performa.",
+   "Ketahanan tim terjaga, mengurangi risiko kerugian akibat kehilangan pemain kunci.",
+   "Peningkatan moral di tim, membantu tim mencapai prestasi di musim-musim mendatang."
+  ],
+  "lensa_negatif": "Perpanjangan kontrak ini mungkin menandakan Aston Villa tidak menemukan pemain baru yang lebih baik, mengecewakan fans yang berharap perubahan.",
+  "argumen_negatif": [
+   "Ketidakmampuan klub menemukan pemain baru yang lebih baik, mengecewakan fans.",
+   "Pemain mungkin merasa tidak dihargai jika tidak ada tantangan baru, menurunkan motivasi.",
+   "Bisa membuat klub malas, mengabaikan peluang mendatangkan pemain berkualitas."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Perpanjangan kontrak ini mungkin mengecewakan fans yang berharap perubahan, yang bisa menurunkan dukungan dan merusak hubungan antara klub dan pendukung.",
+   "konsep_efek": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Perpanjangan kontrak ini mungkin membuat pemain merasa aman, sehingga mereka menjadi lebih berani mengambil risiko di lapangan."
+   },
+   "negatif": {
+    "nama": "Halo effect",
+    "kategori": "bias kognitif",
+    "arti": "Menilai semua hal baik dari seseorang atau lembaga karena satu sisi yang baik.",
+    "alasan": "Klub mungkin terlalu mempercayai prestasi masa lalu pemain, mengabaikan peluang mendatangkan pemain baru yang lebih baik."
+   },
+   "kunci": {
+    "positif": "contract extension motivation",
+    "negatif": "fan disappointment"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi Aston Villa menjadi lebih kuat, menyaingi tim-tim besar EPL dan bahkan meraih gelar.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Bisa jadi perpanjangan kontrak ini menandakan Aston Villa tidak menemukan pemain baru yang lebih baik, malah merugikan tim.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:10:57.197336+00:00",
+  "_meta": {
+   "judul": "Emiliano Buendia perpanjang kontrak bersama Aston Villa hingga 2029",
+   "link": "https://www.antaranews.com/berita/5937662/emiliano-buendia-perpanjang-kontrak-bersama-aston-villa-hingga-2029",
+   "isi": "Klub Liga Inggris Aston Villa secara resmi mengumumkan perpanjangan kontrak gelandang Emiliano Buendia hingga 2029 ...",
+   "waktu": "2026-12-25T18:16:44+00:00",
+   "sumber": "Antara",
+   "wilayah": "indonesia",
+   "terkait": [
+    {
+     "sumber": "Republika",
+     "wilayah": "indonesia",
+     "judul": "Aston Villa Amankan Emiliano Buendia Hingga 2029",
+     "link": "https://news.republika.co.id/berita/tqm62f9330000/aston-villa-amankan-emiliano-buendia-hingga-2029"
+    }
+   ]
+  }
+ },
+ "https://www.antaranews.com/video/5937656/libur-natal-dorong-pencapaian-target-kunjungan-wisatawan-ke-batam": {
+  "ringkasan": "Berita ini menyoroti bagaimana libur Natal 2026 di Kota Batam, Kepulauan Riau, dapat mendorong pencapaian target kunjungan wisatawan. Pihak berwenang diharapkan dapat memanfaatkan momen libur untuk meningkatkan jumlah pengunjung.",
+  "topik": "ekonomi",
+  "lensa_positif": "Momen libur Natal dapat membantu mencapai target kunjungan wisatawan, membantu ekonomi lokal, dan meningkatkan pendapatan pemerintah melalui pajak. Pengunjung yang lebih banyak dapat membuka peluang kerja baru di sektor pariwisata.",
+  "argumen_positif": [
+   "Peningkatan kunjungan wisatawan dapat meningkatkan pendapatan pemerintah melalui pajak, membantu ekonomi lokal.",
+   "Peningkatan kunjungan dapat membuka peluang kerja baru di sektor pariwisata, meningkatkan perekonomian masyarakat.",
+   "Libur Natal dapat meningkatkan daya tarik destinasi wisata, sehingga target kunjungan dapat tercapai lebih cepat."
+  ],
+  "lensa_negatif": "Peningkatan kunjungan wisatawan dapat menyebabkan peningkatan penggunaan sumber daya lokal, seperti air dan listrik, yang dapat mengakibatkan kekurangan pasokan. Selain itu, peningkatan kunjungan juga dapat meningkatkan kemungkinan terjadinya tindak kriminal dan kebisingan.",
+  "argumen_negatif": [
+   "Peningkatan kunjungan dapat menyebabkan kekurangan pasokan air dan listrik, mengganggu kehidupan sehari-hari penduduk.",
+   "Peningkatan kunjungan dapat meningkatkan kemungkinan terjadinya tindak kriminal dan kebisingan, merusak kualitas hidup penduduk.",
+   "Peningkatan kunjungan dapat menyebabkan overbooking di hotel dan fasilitas lainnya, menyebabkan kemalasan pelayanan."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan kunjungan wisatawan dapat menyebabkan overbooking di hotel dan fasilitas lainnya, menyebabkan kemalasan pelayanan. Selain itu, peningkatan penggunaan sumber daya lokal dapat mengakibatkan kekurangan pasokan, mengganggu kehidupan sehari-hari penduduk.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": "Peningkatan kunjungan wisatawan dapat menyebabkan dampak positif yang lebih besar, seperti peningkatan pendapatan dan peluang kerja."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak berwenang mungkin terlalu fokus pada peningkatan kunjungan saat ini, mengabaikan masalah kekurangan pasokan dan kualitas layanan yang mungkin timbul."
+   },
+   "kunci": {
+    "positif": "tourism target achievement",
+    "negatif": "overcrowding"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Momen libur Natal dapat menjadi peluang besar untuk Batam, menjadikannya destinasi wisata terkemuka di Asia Tenggara, menyaingi negara-negara terkemuka seperti Thailand dan Filipina.",
+   "peluang_positif": "besar",
+   "ekstrem_negatif": "Peningkatan kunjungan wisatawan dapat menyebabkan overbooking yang parah, menyebabkan kemalasan pelayanan dan peningkatan harga. Selain itu, peningkatan penggunaan sumber daya lokal dapat mengakibatkan kekurangan pasokan, mengganggu kehidupan sehari-hari penduduk.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:15:17.119903+00:00",
+  "_meta": {
+   "judul": "Libur Natal dorong pencapaian target kunjungan wisatawan ke Batam",
+   "link": "https://www.antaranews.com/video/5937656/libur-natal-dorong-pencapaian-target-kunjungan-wisatawan-ke-batam",
+   "isi": "ANTARA - Momen libur Natal 2026 di Kota Batam, Kepulauan Riau, dapat mendorong pencapaian target kunjungan wisatawan ...",
+   "waktu": "2026-12-25T17:45:28+00:00",
+   "sumber": "Antara",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027": {
+  "ringkasan": "TNI Angkatan Laut mengubah desain seragam marinirnya mulai 2027, menghapus motif Malvinas. Hal ini berdampak pada perubahan tampilan dan identitas marinir.",
+  "topik": "ekonomi",
+  "lensa_positif": "Perubahan seragam ini dianggap sebagai upaya modernisasi TNI dan peningkatan kualitas layanan. Marinir akan lebih nyaman dan efisien dalam tugasnya. Selain itu, perubahan ini juga dapat meningkatkan kepercayaan publik terhadap TNI.",
+  "argumen_positif": [
+   "Modernisasi seragam dapat meningkatkan kenyamanan dan efisiensi marinir dalam tugas.",
+   "Desain baru dapat meningkatkan kepercayaan publik terhadap TNI.",
+   "Perubahan ini menunjukkan komitmen TNI untuk terus berkembang dan beradaptasi."
+  ],
+  "lensa_negatif": "Perubahan seragam ini dianggap sebagai langkah yang tidak perlu dan hanya untuk memenuhi target modernisasi. Marinir mungkin merasa tidak nyaman dengan perubahan baru, dan ini dapat mempengaruhi moral mereka. Selain itu, perubahan ini dapat menimbulkan kebingungan di kalangan anggota TNI.",
+  "argumen_negatif": [
+   "Perubahan seragam ini dianggap sebagai langkah yang tidak perlu dan hanya untuk memenuhi target modernisasi.",
+   "Marinir mungkin merasa tidak nyaman dengan perubahan baru, dan ini dapat mempengaruhi moral mereka.",
+   "Perubahan ini dapat menimbulkan kebingungan di kalangan anggota TNI."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Perubahan seragam ini mungkin memicu diskusi tentang perubahan lain di TNI, yang pada akhirnya dapat menimbulkan ketidakstabilan internal.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Optimism bias",
+    "kategori": "bias kognitif",
+    "arti": "Meremehkan peluang hal buruk terjadi pada rencana sendiri.",
+    "alasan": "Orang cenderung meremehkan peluang buruk, sehingga mereka lebih mudah melihat sisi positif perubahan ini."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Orang lebih memilih keadaan sekarang karena merasa lebih aman dan nyaman, sehingga perubahan seperti ini dianggap sebagai hal yang tidak perlu."
+   },
+   "kunci": {
+    "positif": "military modernization",
+    "negatif": "military uniform changes"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Perubahan seragam ini menjadi langkah awal modernisasi besar-besaran di TNI, yang mengubah identitas dan tampilan TNI secara drastis.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Perubahan seragam ini menjadi alasan untuk memecah belah TNI, dengan sebagian anggota menolak perubahan dan bahkan mengundurkan diri.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:18:50.824335+00:00",
+  "_meta": {
+   "judul": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+   "link": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+   "isi": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027 mendatang.",
+   "waktu": "2026-12-25T17:30:36+00:00",
+   "sumber": "CNN Indonesia",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.cnnindonesia.com/nasional/20261225165410-20-1442946/polres-terapkan-one-way-menuju-anyer-cinangka-selama-libur-nataru": {
+  "ringkasan": "Polda Banten menetapkan satu arah lalu lintas (one way) di beberapa lokasi untuk mengatasi kemacetan di wilayah Anyer-Cinangka selama libur Natal 2026. Berita ini menunjukkan upaya pihak berwenang untuk memastikan keamanan dan kenyamanan warga selama liburan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Upaya ini diharapkan dapat meminimalisir kemacetan dan kecelakaan lalu lintas, serta memastikan kenyamanan warga. Ini juga bisa meningkatkan kualitas layanan kepolisian dalam menangani situasi darurat.",
+  "argumen_positif": [
+   "One way menuju Anyer-Cinangka dapat mengurangi kemacetan, yang menurut statistik dapat menyebabkan kelelahan dan stres pada pengendara.",
+   "Penerapan satu arah lalu lintas dapat meningkatkan keamanan, sehingga pihak berwenang dapat lebih mudah mengawasi dan menangani kecelakaan lalu lintas.",
+   "Kondisi lalu lintas yang lebih lancar dapat meningkatkan kenyamanan wisatawan, yang pada gilirannya dapat mempromosikan pariwisata daerah."
+  ],
+  "lensa_negatif": "Penerapan satu arah lalu lintas mungkin akan menambah beban bagi pengendara yang harus mengubah rutinitas mereka, terutama mereka yang tinggal di area yang diatur. Ini juga bisa menimbulkan kemacetan di jalur lain.",
+  "argumen_negatif": [
+   "Penerapan satu arah lalu lintas mungkin akan menambah beban bagi pengendara yang harus mengubah rutinitas mereka, terutama mereka yang tinggal di area yang diatur.",
+   "Kemungkinan terjadinya kemacetan di jalur lain yang belum diatur satu arah.",
+   "Penerapan ini mungkin akan menimbulkan rasa tidak nyaman bagi warga setempat yang harus menghadapi perubahan dalam rutinitas mereka."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Dikhawatirkan, jika penerapan satu arah lalu lintas tidak efektif, mungkin akan ada peningkatan kemacetan di jalur lain, yang pada akhirnya dapat merusak tujuan utama yaitu meminimalisir kemacetan.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Optimism bias",
+    "kategori": "bias kognitif",
+    "arti": "Meremehkan peluang hal buruk terjadi pada rencana sendiri.",
+    "alasan": "Pendukung lensa positif ini menganggap bahwa upaya penerapan satu arah lalu lintas akan membawa hasil yang lebih baik dari yang dikhawatirkan, meskipun ini belum terbukti secara pasti."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Pendukung lensa negatif ini merasa nyaman dengan keadaan sekarang dan enggan mengubah rutinitas mereka, meskipun ini mungkin tidak optimal."
+   },
+   "kunci": {
+    "positif": "one way traffic, traffic management",
+    "negatif": "traffic congestion, public inconvenience"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi, penerapan satu arah lalu lintas akan sangat efektif sehingga warga merasa nyaman dan aman, yang pada akhirnya dapat meningkatkan pariwisata daerah secara signifikan.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Dikhawatirkan, penerapan satu arah lalu lintas akan gagal dan menimbulkan kemacetan di jalur lain, yang pada akhirnya dapat merusak tujuan utama.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:23:10.711481+00:00",
+  "_meta": {
+   "judul": "Polres Terapkan One Way Menuju Anyer-Cinangka Selama Libur Nataru",
+   "link": "https://www.cnnindonesia.com/nasional/20261225165410-20-1442946/polres-terapkan-one-way-menuju-anyer-cinangka-selama-libur-nataru",
+   "isi": "Libur Natal 2026, arus kendaraan menuju Anyer-Carita meningkat. Jalur wisata terpantau lancar, namun antrean di Pelabuhan Ciwandan terjadi.",
+   "waktu": "2026-12-25T16:00:01+00:00",
+   "sumber": "CNN Indonesia",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.cnbcindonesia.com/news/20261224210318-4-797117/rumah-eks-wamen-digerebek-rp-368-m-disembunyikan-di-botol-air-mineral": {
+  "ringkasan": "Rumah eks wamen perminyakan digeledah dan ditemukan uang korupsi sebesar Rp 368 miliar disembunyikan di botol air mineral. Kasus ini menunjukkan risiko korupsi dalam pemerintahan dan pentingnya transparansi dalam pengawasan keuangan pemerintah.",
+  "topik": "kesehatan",
+  "lensa_positif": "Kasus ini menunjukkan bahwa pihak berwenang bergerak cepat untuk menangani dugaan korupsi. Keberhasilan penemuan uang korupsi bisa mendorong penegakan hukum dan transparansi dalam penggunaan dana pemerintah.",
+  "argumen_positif": [
+   "Penggeledahan ini menunjukkan komitmen pihak berwenang dalam menangani dugaan korupsi, yang bisa meningkatkan kepercayaan masyarakat pada sistem hukum.",
+   "Temuan uang korupsi menunjukkan bahwa pemerintah berupaya memberantas korupsi, yang bisa mendorong peningkatan kualitas layanan publik.",
+   "Keberhasilan penemuan uang korupsi bisa menjadi pelajaran bagi pihak-pihak lain dalam pengelolaan keuangan, untuk lebih berhati-hati."
+  ],
+  "lensa_negatif": "Kasus ini menunjukkan adanya korupsi tingkat tinggi di pemerintahan, yang bisa merusak kepercayaan masyarakat. Penggelapan uang sebesar itu menunjukkan ketidakefektifan pengawasan dan transparansi.",
+  "argumen_negatif": [
+   "Penggelapan uang korupsi sebesar itu menunjukkan ketidakefektifan pengawasan dan transparansi dalam pengelolaan keuangan pemerintah.",
+   "Kasus ini menunjukkan bahwa korupsi masih menjadi masalah serius di pemerintahan, yang bisa merusak kepercayaan masyarakat.",
+   "Penggelapan uang korupsi bisa berdampak negatif pada pelayanan publik, karena anggaran yang hilang tidak bisa digunakan untuk kepentingan masyarakat."
+  ],
+  "emosi": "marah",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Penggeledahan ini bisa menimbulkan ketidaknyamanan di kalangan pejabat yang terlibat, yang bisa mempengaruhi kinerja mereka. Namun, efeknya mungkin justru berbalik, membuat mereka lebih waspada dan berhati-hati dalam pengelolaan dana.",
+   "konsep_efek": {
+    "nama": "Regresi ke rata-rata",
+    "kategori": "statistik & sebab-akibat",
+    "arti": "Kejadian ekstrem biasanya diikuti kejadian yang lebih biasa, tanpa perlu ada penyebab khusus.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pihak berwenang menunjukkan komitmen dalam menangani dugaan korupsi, yang bisa meningkatkan dukungan masyarakat terhadap pemerintah."
+   },
+   "negatif": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": "Pihak berwenang mungkin merasa lebih berani mengambil risiko korupsi karena tahu akan ditanggung pihak lain, yang bisa memperburuk situasi."
+   },
+   "kunci": {
+    "positif": "law enforcement",
+    "negatif": "corruption"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Pihak berwenang sukses dalam penanggulangan korupsi, sehingga tidak ada kasus korupsi lagi di pemerintahan.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pihak berwenang gagal dalam penanggulangan korupsi, sehingga kasus korupsi semakin meluas dan merusak kepercayaan masyarakat.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:27:16.372870+00:00",
+  "_meta": {
+   "judul": "Rumah Eks Wamen Digerebek, Rp 368 M Disembunyikan di Botol Air Mineral",
+   "link": "https://www.cnbcindonesia.com/news/20261224210318-4-797117/rumah-eks-wamen-digerebek-rp-368-m-disembunyikan-di-botol-air-mineral",
+   "isi": "Rumah eks wamen perminyakan digeledah karena kasus korupsi. Ditemukan Rp 368 miliar disembunyikan di botol air mineral.",
+   "waktu": "2026-12-25T15:00:00+00:00",
+   "sumber": "CNBC Indonesia",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.cnbcindonesia.com/news/20261225210641-4-797257/sampai-malam-natal-9-juta-warga-bepergian-naik-angkutan-umum": {
+  "ringkasan": "Berita ini melaporkan tentang kesiapan transportasi umum untuk melayani 9 juta warga yang bepergian selama libur Natal. Menhub Dudy Purwagandhi menekankan pentingnya keselamatan selama periode libur.",
+  "topik": "ekonomi",
+  "lensa_positif": "Peningkatan kegiatan perjalanan selama libur Natal menunjukkan pertumbuhan ekonomi yang positif. Transportasi umum yang siap dapat mendorong pertumbuhan pariwisata dan kegiatan ekonomi informal. Peningkatan kegiatan ini juga dapat meningkatkan pendapatan pemerintah dari pajak dan biaya transportasi.",
+  "argumen_positif": [
+   "Peningkatan perjalanan menunjukkan permintaan yang tinggi, yang bisa berarti pertumbuhan ekonomi. Keselamatan yang ditekankan dapat mencegah klaim penurunan kepercayaan terhadap transportasi umum, yang dapat merusak industri ini.",
+   "Peningkatan kegiatan ini dapat mendorong pertumbuhan pariwisata dan kegiatan ekonomi informal, yang penting untuk ekonomi lokal.",
+   "Peningkatan pendapatan dari pajak dan biaya transportasi dapat digunakan untuk investasi publik dan pelayanan umum lainnya."
+  ],
+  "lensa_negatif": "Peningkatan perjalanan juga dapat menunjukkan beban yang lebih besar pada sistem transportasi. Jika transportasi tidak siap, hal ini dapat menyebabkan kemacetan, keterlambatan, dan bahkan kecelakaan. Ini juga dapat meningkatkan polusi udara dan dampak lingkungan.",
+  "argumen_negatif": [
+   "Peningkatan perjalanan dapat menghasilkan kemacetan yang parah, yang dapat merusak pengalaman perjalanan dan merugikan pengguna transportasi.",
+   "Kesalahan dalam perencanaan transportasi dapat menyebabkan keterlambatan dan kecelakaan, yang dapat merugikan pengguna dan mengakibatkan klaim penurunan kualitas layanan.",
+   "Peningkatan kegiatan ini dapat meningkatkan polusi udara, yang merugikan kesehatan masyarakat dan lingkungan."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan perjalanan dapat menimbulkan beban yang lebih besar pada sistem transportasi, yang jika tidak dikelola dengan baik, dapat menyebabkan kemacetan dan keterlambatan yang parah. Ini dapat merusak pengalaman perjalanan dan merugikan pengguna transportasi, yang pada gilirannya dapat menurunkan kepercayaan terhadap sistem transportasi umum.",
+   "konsep_efek": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Optimism bias",
+    "kategori": "bias kognitif",
+    "arti": "Meremehkan peluang hal buruk terjadi pada rencana sendiri.",
+    "alasan": "Orang cenderung memperkirakan bahwa peluang baik lebih besar daripada peluang buruk, sehingga menilai peningkatan perjalanan sebagai tanda pertumbuhan ekonomi yang baik."
+   },
+   "negatif": {
+    "nama": "Confirmation bias",
+    "kategori": "bias kognitif",
+    "arti": "Hanya mencari dan mempercayai informasi yang cocok dengan keyakinan awal.",
+    "alasan": "Orang cenderung mencari dan mempercayai informasi yang mendukung klaim bahwa transportasi umum siap dan aman, sementara mengabaikan informasi yang menunjukkan potensi masalah."
+   },
+   "kunci": {
+    "positif": "economic growth",
+    "negatif": "transportation failure"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Peningkatan perjalanan dapat mencapai angka 15 juta, dengan transportasi umum yang semakin ramai dan efisien, mengangkat ekonomi lokal dan nasional.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Peningkatan perjalanan dapat mencapai angka 15 juta, namun transportasi umum tidak siap, menyebabkan kemacetan parah, keterlambatan, dan kecelakaan, yang dapat merusak ekonomi dan merugikan pengguna.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:31:41.071185+00:00",
+  "_meta": {
+   "judul": "Sampai Malam Natal, 9 Juta Warga Bepergian Naik Angkutan Umum",
+   "link": "https://www.cnbcindonesia.com/news/20261225210641-4-797257/sampai-malam-natal-9-juta-warga-bepergian-naik-angkutan-umum",
+   "isi": "Menhub Dudy Purwagandhi tekankan kesiapan transportasi dan keselamatan selama libur.",
+   "waktu": "2026-12-25T14:35:00+00:00",
+   "sumber": "CNBC Indonesia",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://news.republika.co.id/berita/tqm5f58430000/polres-tulungagung-siaga-penuh-amankan-wisatawan-di-pesisir-selatan-selama-nataru": {
+  "ringkasan": "Polres Tulungagung meningkatkan pengamanan di kawasan wisata pesisir selatan dan jalur lintas selatan untuk mengantisipasi peningkatan jumlah wisatawan selama libur Natal 2026. Ini bertujuan untuk memastikan keamanan dan kenyamanan wisatawan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Peningkatan pengamanan di kawasan wisata dapat meningkatkan rasa aman bagi wisatawan. Ini juga dapat mencegah terjadinya kejahatan dan kecelakaan.",
+  "argumen_positif": [
+   "Kenaikan pengamanan dapat mengurangi resiko kejahatan terhadap wisatawan, membuat mereka merasa lebih aman.",
+   "Pengamanan yang lebih baik dapat mencegah kecelakaan, seperti kecelakaan lalu lintas, yang dapat merugikan wisatawan.",
+   "Keamanan yang baik dapat meningkatkan citra daerah sebagai destinasi wisata yang aman, menarik lebih banyak wisatawan di masa mendatang."
+  ],
+  "lensa_negatif": "Peningkatan pengamanan mungkin dianggap sebagai tindakan berlebihan dan membebani anggaran pemerintah. Selain itu, pengawasan yang terlalu ketat mungkin membatasi mobilitas wisatawan.",
+  "argumen_negatif": [
+   "Peningkatan pengamanan dapat membebani anggaran pemerintah, mengurangi dana untuk bidang lain yang penting.",
+   "Pengawasan yang ketat mungkin membatasi mobilitas wisatawan, menurunkan kenyamanan dan kepuasan mereka.",
+   "Peningkatan keamanan mungkin dianggap berlebihan oleh wisatawan, yang sebenarnya tidak membutuhkan perlindungan ekstra."
+  ],
+  "emosi": "lega",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Peningkatan pengamanan mungkin menyebabkan wisatawan merasa terlalu diawasi, yang pada akhirnya dapat merusak citra positif daerah sebagai destinasi wisata yang bebas dan aman.",
+   "konsep_efek": {
+    "nama": "Halo effect",
+    "kategori": "bias kognitif",
+    "arti": "Menilai semua hal baik dari seseorang atau lembaga karena satu sisi yang baik.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Optimism bias",
+    "kategori": "bias kognitif",
+    "arti": "Meremehkan peluang hal buruk terjadi pada rencana sendiri.",
+    "alasan": "Pihak berwenang berusaha memberikan keamanan maksimal, walaupun belum terjadi masalah serius, mereka sudah melakukan langkah preventif."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Pihak berwenang cenderung mempertahankan keadaan sekarang, yaitu meningkatkan pengamanan, meski belum ada bukti masalah serius."
+   },
+   "kunci": {
+    "positif": "security enhancement",
+    "negatif": "overprotection"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Peningkatan pengamanan dapat mencapai titik di mana wisatawan merasa begitu aman sehingga mereka berani melakukan aktivitas ekstrem seperti berenang di lautan yang lebih dangkal tanpa perlindungan.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Peningkatan pengamanan mungkin menjadi alasan bagi pihak tertentu untuk memanfaatkan situasi untuk kepentingan pribadi, seperti penyalahgunaan kekuasaan atau peningkatan biaya transportasi.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T19:35:41.295057+00:00",
+  "_meta": {
+   "judul": "Polres Tulungagung Siaga Penuh Amankan Wisatawan di Pesisir Selatan Selama Nataru",
+   "link": "https://news.republika.co.id/berita/tqm5f58430000/polres-tulungagung-siaga-penuh-amankan-wisatawan-di-pesisir-selatan-selama-nataru",
+   "isi": "REPUBLIKA.CO.ID, TULUNGAGUNG, – Kepolisian Resor Tulungagung, Jawa Timur, meningkatkan pengamanan di kawasan wisata pesisir selatan dan jalur lintas selatan (JLS) untuk mengantisipasi peningkatan jumlah wisatawan selama libur Natal 2026...",
+   "waktu": "2026-12-25T18:16:17+00:00",
+   "sumber": "Republika",
+   "wilayah": "indonesia"
+  }
+ },
+ "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
+  "ringkasan": "Badai yang melanda Amerika Utara pada Natal meninggalkan lebih dari 200,000 orang tanpa listrik dan mengganggu lebih dari 2,000 penerbangan. Area timur laut terkena dampak terbesar.",
+  "topik": "bencana",
+  "lensa_positif": "Meski cuaca buruk, banyak masyarakat yang menolong tetangga dan warga, membantu pemulihan dengan sukarela. Dampak positif jangka panjangnya adalah meningkatnya solidaritas masyarakat. Pengalaman ini juga bisa memotivasi pemerintah untuk memperbaiki infrastruktur.",
+  "argumen_positif": [
+   "Ketika warga membantu satu sama lain, ini menunjukkan semangat solidaritas yang kuat.",
+   "Penolakan sukarela untuk pemulihan dapat mengurangi beban pemerintah.",
+   "Pengalaman ini dapat mendorong pemerintah untuk meningkatkan infrastruktur."
+  ],
+  "lensa_negatif": "Badai ini mengganggu liburan Natal, menyebabkan stres bagi keluarga yang tidak bisa merayakan hari besar bersama. Penghentian penerbangan juga mengganggu pekerja yang harus bekerja pada hari libur.",
+  "argumen_negatif": [
+   "Liburan Natal terganggu, menyebabkan stres bagi keluarga.",
+   "Penghentian penerbangan mengganggu pekerja yang harus bekerja pada hari libur.",
+   "Biaya pemulihan bisa sangat tinggi, berpotensi menambah beban pemerintah."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Peningkatan penggunaan sumber daya energi alternatif, seperti generator, bisa menimbulkan masalah lingkungan jika tidak dikelola dengan baik, seperti polusi udara.",
+   "konsep_efek": {
+    "nama": "Jevons paradox",
+    "kategori": "efek kebijakan",
+    "arti": "Efisiensi membuat sesuatu lebih murah sehingga pemakaiannya justru naik.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pada masa krisis, masyarakat cenderung bersatu padu dan mendukung pemerintah."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak yang menolong tetangga mungkin merasa terpaksa karena sudah terlanjur membantu."
+   },
+   "kunci": {
+    "positif": "community resilience, volunteerism",
+    "negatif": "infrastructural failure, public trust"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi pemulihan infrastruktur yang lebih baik dan solidaritas masyarakat yang meningkat menjadi model nasional.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Bisa jadi pemerintah malah memanfaatkan situasi ini untuk memperkuat otoritas, mengurangi kepercayaan masyarakat.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:39:02.109268+00:00",
+  "_meta": {
+   "judul": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "isi": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+   "waktu": "2026-12-25T17:30:13+00:00",
+   "sumber": "BBC World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss": {
+  "ringkasan": "Sbahle Mpisane, seorang influencer dan bintang reality TV, ditemukan tewas di Johannesburg dengan luka steb.",
+  "topik": "kesehatan",
+  "lensa_positif": "Kematian ini mungkin menjadi peluang untuk meningkatkan kesadaran tentang pentingnya kesehatan mental dan kesehatan fisik. Dengan kematian ini, masyarakat bisa lebih memahami dampak stres dalam industri media sosial dan reality TV.",
+  "argumen_positif": [
+   "Kematian ini bisa mendorong kampanye kesehatan mental yang lebih intensif.",
+   "Pihak berwenang bisa memanfaatkan kasus ini untuk meningkatkan pendidikan publik tentang keamanan diri.",
+   "Influencer dapat menggunakan platform mereka untuk menyebarkan pesan positif tentang kesehatan mental."
+  ],
+  "lensa_negatif": "Kematian ini menimbulkan kekhawatiran tentang keamanan influencer dan bintang reality TV. Mereka cenderung bekerja dalam lingkungan yang stres dan berisiko tinggi. Selain itu, masyarakat mungkin merasa prihatin atas kematian seorang public figure muda.",
+  "argumen_negatif": [
+   "Kematian ini bisa menimbulkan kekhawatiran tentang keamanan di industri media sosial.",
+   "Pihak berwenang mungkin dianggap kurang efektif dalam melindungi public figure.",
+   "Masyarakat mungkin merasa prihatin atas kematian seorang public figure muda."
+  ],
+  "emosi": "prihatin",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Dampak tak terduga dari kematian ini mungkin adalah peningkatan stres di kalangan influencer dan bintang reality TV, yang merasa lebih berisiko dan kurang aman.",
+   "konsep_efek": {
+    "nama": "Streisand effect",
+    "kategori": "efek kebijakan",
+    "arti": "Upaya menutupi sesuatu malah membuatnya makin terkenal.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Pada dasarnya, teori ini menggambarkan bagaimana orang yang merasa aman (dalam hal ini, dengan kematian) mungkin lebih berani mengambil risiko. Ini bisa berarti lebih banyak kampanye kesehatan mental."
+   },
+   "negatif": {
+    "nama": "Survivorship bias",
+    "kategori": "bias kognitif",
+    "arti": "Hanya melihat contoh yang berhasil dan melupakan yang gagal.",
+    "alasan": "Orang mungkin hanya melihat contoh yang berhasil dan melupakan yang gagal, yang bisa membuat masyarakat merasa lebih khawatir tentang keamanan public figure."
+   },
+   "kunci": {
+    "positif": "mental health awareness",
+    "negatif": "influencer safety"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Bisa jadi, kematian ini akan menjadi titik balik yang mengubah industri media sosial dan reality TV, dengan adopsi praktik kesehatan mental yang lebih kuat dan adanya lebih banyak pendidikan tentang keamanan diri.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Bisa jadi, kasus ini akan dikhawatirkan sebagai awal dari serangkaian kematian lainnya di kalangan influencer dan bintang reality TV, yang akhirnya memicu perubahan negatif di industri tersebut.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:42:48.844475+00:00",
+  "_meta": {
+   "judul": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "isi": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "waktu": "2026-12-25T17:00:53+00:00",
+   "sumber": "BBC World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": {
+  "ringkasan": "Stampeede pada acara amal di Nigeria menyebabkan kematian 19 orang, menambah kekhawatiran tentang keselamatan publik dan krisis ekonomi.",
+  "topik": "kesehatan",
+  "lensa_positif": "Kasus ini bisa menjadi peluang untuk meningkatkan kesadaran dan peningkatan infrastruktur keselamatan publik di acara-acara amal. Penelitian lebih lanjut dapat menghasilkan rekomendasi untuk mencegah kejadian serupa di masa depan.",
+  "argumen_positif": [
+   "Penelitian menyeluruh dapat mengidentifikasi penyebab utama stampeede dan solusi yang efektif.",
+   "Kejadian ini bisa memicu pemerintah untuk menambah anggaran keamanan di acara-acara besar.",
+   "Kasus ini bisa menjadi peluang bagi sektor swasta dan organisasi amal untuk bekerja sama dalam meningkatkan keselamatan."
+  ],
+  "lensa_negatif": "Stampeede ini menunjukkan kelemahan dalam pengelolaan acara amal dan potensi bahaya yang tersembunyi. Ini bisa mengurangi kepercayaan masyarakat terhadap acara-acara amal di masa depan.",
+  "argumen_negatif": [
+   "Kasus ini menunjukkan kurangnya pengendalian dan perencanaan yang memadai dalam pengelolaan acara amal.",
+   "Kekhawatiran tentang keselamatan publik bisa meningkat, mengurangi partisipasi dalam acara amal di masa depan.",
+   "Kasus ini bisa mempengaruhi pendanaan acara amal, mengurangi sumbangan publik."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Upaya pemerintah untuk meningkatkan keselamatan di acara amal bisa malah memicu penolakan publik karena dianggap terlalu mengintervensi kebebasan. Ini bisa mempengaruhi pendanaan dan partisipasi dalam acara amal di masa depan.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pemulihan dari kejadian ini bisa meningkatkan solidaritas masyarakat dan dukungan terhadap upaya pemerintah untuk meningkatkan keselamatan."
+   },
+   "negatif": {
+    "nama": "Moral hazard",
+    "kategori": "efek kebijakan",
+    "arti": "Orang makin berani mengambil risiko karena tahu akan ditanggung pihak lain.",
+    "alasan": "Pihak yang mengelola acara amal mungkin menjadi lebih berani dalam mengurangi investasi pada keselamatan publik, berpikir bahwa insentif dari sumbangan publik akan tetap ada meskipun risiko kesehatan meningkat."
+   },
+   "kunci": {
+    "positif": "emergency response",
+    "negatif": "public trust"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Kasus ini bisa menjadi titik balik untuk revolusi dalam pengelolaan acara amal, di mana keselamatan publik menjadi prioritas utama, mengubah cara kita berpartisipasi dalam amal.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Pihak yang mengelola acara amal bisa digunakan untuk tujuan politik, di mana kejadian ini digunakan untuk memperkuat argumen bahwa acara amal mengancam keselamatan publik, dan digunakan untuk membatalkan semua acara amal.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:46:53.490091+00:00",
+  "_meta": {
+   "judul": "Stampede at Nigeria Christmas charity event kills 19",
+   "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "isi": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "waktu": "2026-12-25T17:57:12+00:00",
+   "sumber": "Al Jazeera",
+   "wilayah": "global"
+  }
+ },
+ "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": {
+  "ringkasan": "Serangan udara yang dilakukan koalisi Saudi menghancurkan drone Houthi di pelabuhan bahan bakar di Yemen, sementara ribuan warga melarikan diri dari pertempuran di Taiz.",
+  "topik": "konflik",
+  "lensa_positif": "Serangan ini menunjukkan koalisi Saudi berusaha menghentikan serangan drone Houthi ke Riyadh, yang bisa melindungi rakyatnya dari ancaman. Dampak positif jangka panjangnya adalah penurunan jumlah serangan drone yang mungkin mengurangi korban jiwa.",
+  "argumen_positif": [
+   "Houthi sering menggunakan drone untuk menyerang kota-kota besar, termasuk Riyadh. Serangan ini membatasi serangan mereka, melindungi rakyat Saudi.",
+   "Koalisi Saudi mungkin mengurangi potensi serangan drone yang bisa merusak infrastruktur penting, seperti infrastruktur energi.",
+   "Serangan ini menunjukkan koalisi Saudi terus berupaya membatasi serangan Houthi, yang bisa membantu penyelesaian konflik."
+  ],
+  "lensa_negatif": "Serangan ini menunjukkan koalisi Saudi terus melakukan serangan yang bisa menewaskan warga sipil. Dampak buruk jangka panjangnya adalah peningkatan kebencian terhadap koalisi Saudi, yang bisa memperburuk konflik.",
+  "argumen_negatif": [
+   "Serangan ini bisa menewaskan warga sipil, yang mungkin tidak sengaja menjadi target. Hal ini bisa menambah korban jiwa warga sipil.",
+   "Koalisi Saudi terus melakukan serangan yang bisa dilihat sebagai pelanggaran hukum internasional, yang bisa memperburuk konflik.",
+   "Serangan ini bisa memicu balasan dari Houthi, yang bisa meningkatkan intensitas konflik."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Serangan ini mungkin membuat warga sipil lebih berhati-hati dalam melakukan aktivitas di pelabuhan, yang bisa menghambat perdagangan bahan bakar dan mempengaruhi pasokan energi.",
+   "konsep_efek": {
+    "nama": "Broken windows theory",
+    "kategori": "efek sosial",
+    "arti": "Pelanggaran kecil yang dibiarkan memancing pelanggaran yang lebih besar.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": "Serangan ini mungkin membuat Houthi lebih berhati-hati dalam melakukan serangan di masa depan, mengurangi kejadian serangan drone yang mengancam kota-kota besar."
+   },
+   "negatif": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": "Serangan ini bisa memicu balasan dari Houthi, yang bisa meningkatkan intensitas konflik, malah berujung pada peningkatan kebencian terhadap koalisi Saudi."
+   },
+   "kunci": {
+    "positif": "conflict resolution",
+    "negatif": "civilian casualties"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Serangan ini bisa menimbulkan kepercayaan bahwa koalisi Saudi mampu mengendalikan Houthi, yang bisa mempercepat penyelesaian konflik.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Serangan ini bisa menjadi awal dari peningkatan intensitas konflik, yang bisa berujung pada kematian lebih banyak warga sipil.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:50:52.703213+00:00",
+  "_meta": {
+   "judul": "Air attack kills two at Yemen fuel port",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "isi": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "waktu": "2026-12-25T17:51:58+00:00",
+   "sumber": "Al Jazeera",
+   "wilayah": "global"
+  }
+ },
+ "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target": {
+  "ringkasan": "Riset Guardian menemukan bahwa hampir semua trust layanan kesehatan di Inggris gagal mencapai target waktu tunggu kanker, dengan lebih dari 100.000 pasien kanker harus menunggu lebih dari 62 hari untuk mulai terapi. Target ini penting karena setiap penundaan 4 minggu dapat mengurangi survival pasien rata-rata 10%.",
+  "topik": "kesehatan",
+  "lensa_positif": "Meskipun situasi ini mengecewakan, masih ada potensi untuk perbaikan. Pemerintah dan lembaga kesehatan dapat memanfaatkan ini sebagai peluang untuk mengoptimalkan proses dan sumber daya mereka.",
+  "argumen_positif": [
+   "Peningkatan kinerja dapat menciptakan efisiensi dalam sistem, mengurangi birokrasi dan memaksimalkan penggunaan sumber daya.",
+   "Pendekatan ini dapat mendorong inovasi dalam perawatan kanker, menerapkan teknologi baru untuk mempercepat proses dan meningkatkan akurasi diagnosa.",
+   "Perbaikan ini dapat meningkatkan kepercayaan masyarakat terhadap sistem kesehatan, yang pada gilirannya dapat meningkatkan partisipasi dan partisipasi pasien dalam perawatan."
+  ],
+  "lensa_negatif": "Data ini menunjukkan bahwa sistem kesehatan Inggris masih memiliki masalah serius dalam mengatasi beban kerja dan mengelola pasien kanker. Hal ini dapat mempengaruhi tingkat survival pasien dan kualitas hidup mereka.",
+  "argumen_negatif": [
+   "Penundaan dalam perawatan dapat mengakibatkan penurunan survival pasien, yang pada akhirnya dapat menambah beban sistem kesehatan.",
+   "Ketidakmampuan mencapai target ini menunjukkan adanya masalah manajemen yang serius dalam sistem kesehatan Inggris.",
+   "Pasien kanker yang menunggu lebih lama dapat merasa frustrasi dan khawatir tentang kondisi mereka, yang dapat mempengaruhi kesejahteraan mental mereka."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Perluasan penundaan perawatan dapat mengakibatkan peningkatan beban kerja pada pasien kanker yang sudah mencapai tahap yang lebih parah, yang pada akhirnya dapat mempengaruhi tingkat survival mereka.",
+   "konsep_efek": {
+    "nama": "Cobra effect",
+    "kategori": "efek kebijakan",
+    "arti": "Solusi malah memperparah masalah karena insentifnya salah.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Kritik ini dapat mendorong pihak berwenang untuk lebih berhati-hati dalam mengelola sumber daya, yang pada akhirnya dapat mendorong perbaikan dalam kinerja."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Pihak berwenang mungkin terjebak dalam investasi yang tidak efektif, mengalokasikan sumber daya pada penanganan masalah yang mungkin sudah ada solusinya."
+   },
+   "kunci": {
+    "positif": "healthcare improvement",
+    "negatif": "healthcare inefficiency"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Sistem kesehatan Inggris berhasil merancang dan menerapkan strategi efektif yang mempercepat proses perawatan kanker, mengurangi penundaan rata-rata menjadi 30 hari.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Sistem kesehatan Inggris gagal dalam mengatasi masalah ini, mengakibatkan penurunan signifikan dalam tingkat survival pasien kanker, menyebabkan peningkatan beban pada sistem kesehatan.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:55:26.779435+00:00",
+  "_meta": {
+   "judul": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+   "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+   "isi": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue readin",
+   "waktu": "2026-12-25T18:06:22+00:00",
+   "sumber": "The Guardian",
+   "wilayah": "global"
+  }
+ },
+ "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs": {
+  "ringkasan": "Pentagon mengangkat Ryan Higgins, seorang aktivis evangeli yang dilaporkan pernah membuat komentar homofob dan rasialis, sebagai direktur baru untuk urusan agama di Pentagon. Pete Hegseth, menteri pertahanan, mengambil langkah ini setelah mendapat tuduhan penyalahgunaan kekuasaan.",
+  "topik": "politik",
+  "lensa_positif": "Langkah ini bisa memperkuat hubungan antara militer dan komunitas agama, yang penting untuk meningkatkan moral dan kesejahteraan anggota militer. Mungkin juga membantu dalam memahami kebutuhan spiritual anggota militer.",
+  "argumen_positif": [
+   "Perwakilan agama di Pentagon bisa membantu memahami kebutuhan spiritual anggota militer, yang penting untuk kesejahteraan jangka panjang.",
+   "Hubungan yang baik dengan komunitas agama bisa meningkatkan moral dan kesejahteraan anggota militer.",
+   "Langkah ini bisa memperkuat ikatan antara militer dan komunitas agama, yang penting untuk menjaga semangat dan kesejahteraan anggota militer."
+  ],
+  "lensa_negatif": "Pentagon mengangkat seseorang dengan latar belakang homofob dan rasialis bisa merusak reputasi institusi, dan mengancam kesejahteraan anggota militer yang mungkin dirugikan.",
+  "argumen_negatif": [
+   "Ryan Higgins, dengan latar belakang homofob dan rasialis, bisa merusak reputasi Pentagon dan mengancam kesejahteraan anggota militer.",
+   "Anggota militer yang mungkin homoseksual atau dari kelompok minoritas rasial bisa merasa terancam, yang merugikan.",
+   "Pentagon bisa terlihat tidak inklusif, mengancam kepercayaan publik terhadap institusi militer."
+  ],
+  "emosi": "bingung",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Langkah ini bisa memicu reaksi dari kelompok LGBTQ+ dan minoritas rasial yang bisa berujung pada konflik internal atau protes besar-besaran terhadap Pentagon.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Dukungan kepentingan nasional dan semangat nasional bisa meningkat saat ada isu penting seperti ini."
+   },
+   "negatif": {
+    "nama": "Ad hominem",
+    "kategori": "sesat pikir",
+    "arti": "Menyerang orangnya, bukan argumennya.",
+    "alasan": "Tuduhan penyalahgunaan kekuasaan dan latar belakang homofob dan rasialis Higgins bisa mengarah pada penilaian ad hominem."
+   },
+   "kunci": {
+    "positif": "military-religion relations",
+    "negatif": "homophobia, racism, Pentagon abuse of power"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Pentagon sukses memperkuat hubungan dengan komunitas agama, dan pentingnya hubungan ini dikenali secara global, meningkatkan semangat nasional.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Pentagon malah memicu konflik besar antara komunitas LGBTQ+ dan minoritas rasial, yang bisa merusak reputasi dan kepercayaan publik.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T19:59:07.185230+00:00",
+  "_meta": {
+   "judul": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+   "isi": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser to Hegseth, to oversee the office of religious affairs. According to the release, Higgins has advised the military’s “faith, spiritual resiliency, and",
+   "waktu": "2026-12-25T16:49:53+00:00",
+   "sumber": "The Guardian",
+   "wilayah": "global"
+  }
+ },
+ "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": {
+  "ringkasan": "Paus Leo XIV mengeluarkan pesan Natalnya yang tradisional, mengungkapkan kepedulian terhadap nasib anak-anak di Ukraina, Gaza, dan Sudan.",
+  "topik": "kesehatan",
+  "lensa_positif": "Paus Leo XIV menunjukkan perhatian terhadap nasib anak-anak di negara-negara konflik, yang dapat membangkitkan rasa empati dan tindakan kemanusiaan dari masyarakat internasional.",
+  "argumen_positif": [
+   "Pesan Paus dapat mendorong perhatian publik pada masalah yang sering diabaikan.",
+   "Paus memiliki pengaruh besar yang dapat membantu memperkuat upaya internasional untuk membantu anak-anak yang terkena dampak konflik.",
+   "Pesan ini dapat memotivasi otoritas lokal untuk lebih peduli terhadap kesejahteraan anak-anak di wilayah mereka."
+  ],
+  "lensa_negatif": "Pesan Paus mungkin hanya sekadar pernyataan simbolis tanpa tindakan nyata, yang dapat mengecewakan masyarakat yang berharap adanya perubahan nyata.",
+  "argumen_negatif": [
+   "Pesan Paus mungkin hanya pernyataan simbolis tanpa tindakan nyata.",
+   "Paus mungkin dianggap sebagai figur simbolis yang tidak cukup mempengaruhi kebijakan.",
+   "Perhatian singkat dari Paus mungkin tidak cukup untuk mengubah situasi di wilayah-wilayah konflik tersebut."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Perhatian Paus mungkin membuat masyarakat lupa tentang isu-isu kemanusiaan lainnya, yang dapat mengakibatkan kurangnya perhatian terhadap masalah-masalah lain.",
+   "konsep_efek": {
+    "nama": "Overton window",
+    "kategori": "efek sosial",
+    "arti": "Batas gagasan yang dianggap wajar oleh publik bisa bergeser pelan-pelan.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Paus memiliki posisi yang unik untuk membangkitkan solidaritas global, yang dapat mengarah pada tindakan nyata."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Paus mungkin terus mempromosikan isu ini karena sudah ada investasi emosional dan reputasi."
+   },
+   "kunci": {
+    "positif": "humanitarian crisis",
+    "negatif": "papal influence"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Paus ini bisa menjadi momentum yang mengubah paradigma kemanusiaan, dengan upaya internasional yang lebih kuat untuk melindungi anak-anak di wilayah konflik.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Paus ini hanya sekadar pernyataan simbolis yang tidak menghasilkan tindakan nyata, yang bisa mengecewakan masyarakat dan merusak reputasi Paus.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T20:02:21.671801+00:00",
+  "_meta": {
+   "judul": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "isi": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+   "waktu": "2026-12-25T12:21:37+00:00",
+   "sumber": "NPR World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips": {
+  "ringkasan": "Presiden Trump menyatakan bahwa dia akan menandatangani undang-undang yang akan membatasi akses China terhadap chip komputer, namun dia juga berwenang untuk memutuskan sendiri mana chip yang boleh dijual.",
+  "topik": "politik",
+  "lensa_positif": "Langkah ini dapat meningkatkan keamanan teknologi nasional dan memperkuat industri pabrikan lokal. Bisnis lokal di sektor semikonduktor dapat mendapat manfaat dari peningkatan kebutuhan lokal.",
+  "argumen_positif": [
+   "Peningkatan keamanan teknologi dapat melindungi sistem kritis negara dari ancaman asing.",
+   "Industri lokal dapat tumbuh karena kebutuhan akan chip yang lebih aman dan terjamin.",
+   "Bisnis lokal dapat mendapatkan kontrak pemerintah yang lebih besar."
+  ],
+  "lensa_negatif": "Langkah ini mungkin merugikan perusahaan China dan dapat memicu persaingan global yang lebih ketat. Perusahaan lokal juga mungkin tidak siap untuk menangani permintaan yang tiba-tiba meningkat.",
+  "argumen_negatif": [
+   "Perusahaan China mungkin merasakan dampak negatif dari pembatasan akses.",
+   "Perusahaan lokal mungkin tidak siap untuk menangani permintaan yang meningkat.",
+   "Persaingan global mungkin menjadi lebih ketat."
+  ],
+  "emosi": "cemas",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Pembatasan akses ini mungkin memicu perusahaan China untuk mencari solusi alternatif di luar AS, yang pada akhirnya dapat merusak hubungan ekonomi bilateral.",
+   "konsep_efek": {
+    "nama": "Balloon effect",
+    "kategori": "efek kebijakan",
+    "arti": "Masalah yang ditekan di satu tempat pindah dan menggelembung di tempat lain.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Peltzman effect",
+    "kategori": "efek kebijakan",
+    "arti": "Aturan keselamatan membuat orang merasa aman lalu jadi lebih ceroboh.",
+    "alasan": "Presiden berpikir bahwa dengan menambahkan keamanan, perusahaan lokal akan menjadi lebih berhati-hati dan lebih efisien."
+   },
+   "negatif": {
+    "nama": "Sunk cost fallacy",
+    "kategori": "bias kognitif",
+    "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya.",
+    "alasan": "Perusahaan China mungkin terus berinvestasi dalam teknologi meskipun akses terbatas, karena mereka telah menyetor banyak sumber daya."
+   },
+   "kunci": {
+    "positif": "national security",
+    "negatif": "economic impact"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Peningkatan keamanan ini dapat membuat AS menjadi pemimpin global dalam teknologi semikonduktor, dan AS dapat menjadikan teknologi semikonduktor sebagai alat diplomasi.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Perusahaan China mungkin mencari akses ke teknologi melalui pendekatan tidak etis, seperti cyber espionage, yang dapat merusak hubungan diplomatik.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T20:05:25.142709+00:00",
+  "_meta": {
+   "judul": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "isi": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "waktu": "2026-12-25T10:56:42+00:00",
+   "sumber": "NPR World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html": {
+  "ringkasan": "Presiden Finlandia, Alexander Stubb, menyatakan bahwa obyek yang jatuh kemungkinan besar adalah misil rudal tempur Rusia. Hal ini tidak tampak sebagai serangan sengaja dan ini bukan kali pertama konflik antara Rusia dan Ukraina mempengaruhi negara lain.",
+  "topik": "konflik",
+  "lensa_positif": "Meskipun kejadian ini menimbulkan ketegangan di antara negara-negara Eropa, hal ini juga bisa menjadi peluang untuk meningkatkan kerjasama antar negara dalam hal keamanan dan pertahanan. Negara-negara Eropa dapat bekerja sama lebih erat dalam hal ini.",
+  "argumen_positif": [
+   "Peningkatan kerjasama antar negara dapat membantu dalam memantau dan mengawasi aktivitas militer Rusia.",
+   "Kerjasama ini dapat meningkatkan keamanan bersama dan mencegah konflik di masa mendatang.",
+   "Peningkatan pertahanan bersama dapat mengurangi risiko serangan dari Rusia."
+  ],
+  "lensa_negatif": "Kehadiran rudal Rusia di negara-negara Eropa dapat menimbulkan ketidakstabilan dan ketegangan politik. Ini juga bisa menjadi peluang bagi Rusia untuk memanfaatkan situasi ini untuk menekan negara-negara Eropa.",
+  "argumen_negatif": [
+   "Kehadiran rudal ini dapat meningkatkan ketegangan politik antar negara Eropa.",
+   "Negara-negara Eropa mungkin akan lebih cenderung untuk saling menjaga dan merasa terancam.",
+   "Ini bisa menjadi peluang bagi Rusia untuk memanfaatkan situasi ini untuk memperkuat posisinya."
+  ],
+  "emosi": "cemas",
+  "nada": "negatif",
+  "skor": -0.5,
+  "nalar": {
+   "efek": "Perkembangan ini mungkin memicu ketegangan ekonomi antar negara Eropa, terutama jika negara-negara ini memutuskan untuk meningkatkan belanja pertahanan mereka, yang dapat mempengaruhi ekonomi mereka.",
+   "konsep_efek": {
+    "nama": "Overton window",
+    "kategori": "efek sosial",
+    "arti": "Batas gagasan yang dianggap wajar oleh publik bisa bergeser pelan-pelan.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Konflik ini dapat meningkatkan solidaritas antar negara Eropa dalam hal pertahanan dan keamanan, yang pada akhirnya dapat membantu mencegah konflik lebih lanjut."
+   },
+   "negatif": {
+    "nama": "Status quo bias",
+    "kategori": "bias kognitif",
+    "arti": "Menolak perubahan hanya karena keadaan sekarang terasa lebih aman.",
+    "alasan": "Negara-negara Eropa mungkin akan menolak perubahan dalam struktur keamanan dan pertahanan mereka, meskipun ini mungkin dibutuhkan untuk menghadapi ancaman baru."
+   },
+   "kunci": {
+    "positif": "rally around the flag",
+    "negatif": "status quo bias"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Kerjasama antar negara Eropa dapat mencapai tingkat yang belum pernah terjadi sebelumnya, dengan negara-negara Eropa bekerja sama untuk menciptakan badan pertahanan bersama yang dapat menghadapi ancaman internasional.",
+   "peluang_positif": "sangat kecil",
+   "ekstrem_negatif": "Perkembangan ini mungkin menjadi awal dari konflik besar antara Rusia dan negara-negara Eropa, yang bisa berujung pada perang.",
+   "peluang_negatif": "sangat kecil"
+  },
+  "_dianalisis": "2026-12-25T20:09:23.414517+00:00",
+  "_meta": {
+   "judul": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "isi": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+   "waktu": "2026-12-25T17:47:16+00:00",
+   "sumber": "NYT World",
+   "wilayah": "global"
+  }
+ },
+ "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html": {
+  "ringkasan": "Raja Charles III mengingatkan tentang ancaman A.I. dalam pidato Natalnya, menekankan pentingnya menjaga humanitas di era teknologi canggih.",
+  "topik": "teknologi",
+  "lensa_positif": "Pendukung menilai pidato Raja Charles sebagai upaya mengingatkan masyarakat tentang pentingnya humanitas dalam era teknologi. Mereka berharap pidato ini bisa membangkitkan kesadaran publik untuk menjaga aspek emosional dan moral dalam penggunaan A.I.",
+  "argumen_positif": [
+   "Pendukung melihat pidato ini sebagai langkah awal untuk membangun keseimbangan antara teknologi dan nilai-nilai humanitas.",
+   "Mereka berharap pidato ini bisa memicu diskusi lebih luas tentang etika penggunaan A.I. di masyarakat.",
+   "Pendukung berpikir pidato ini bisa memberi dorongan untuk penelitian lebih lanjut tentang dampak A.I. pada aspek emosional manusia."
+  ],
+  "lensa_negatif": "Orang yang pesimis menilai pidato ini sebagai upaya politis untuk memanfaatkan momen untuk memperkuat posisi. Mereka khawatir pidato ini hanya akan diterima sebagian masyarakat dan tidak akan menghasilkan perubahan nyata.",
+  "argumen_negatif": [
+   "Pendukung negatif menilai pidato ini mungkin hanya akan diterima oleh sebagian masyarakat yang sudah memiliki pemikiran serupa.",
+   "Mereka khawatir pidato ini tidak akan menghasilkan tindakan nyata untuk membatasi penggunaan A.I. yang merugikan.",
+   "Pendukung negatif menilai pidato ini mungkin akan diabaikan oleh sebagian besar masyarakat yang lebih peduli dengan keuntungan teknologi."
+  ],
+  "emosi": "harapan",
+  "nada": "netral",
+  "skor": 0.0,
+  "nalar": {
+   "efek": "Skenario yang tidak disengaja adalah pidato ini mungkin akan membuat sebagian masyarakat yang tidak peduli dengan isu humanitas menjadi lebih berhati-hati dalam menggunakkan A.I., meskipun hanya sebentar.",
+   "konsep_efek": {
+    "nama": "Base rate fallacy",
+    "kategori": "statistik & sebab-akibat",
+    "arti": "Mengabaikan seberapa umum sesuatu terjadi, lalu terpaku pada satu kasus mencolok.",
+    "alasan": ""
+   },
+   "positif": {
+    "nama": "Rally around the flag",
+    "kategori": "efek sosial",
+    "arti": "Dukungan ke pemimpin naik sementara saat ada krisis atau ancaman luar.",
+    "alasan": "Pidato ini bisa membangkitkan semangat patriotisme dan kesadaran publik tentang isu penting, seperti humanitas dalam era teknologi."
+   },
+   "negatif": {
+    "nama": "Ad hominem",
+    "kategori": "sesat pikir",
+    "arti": "Menyerang orangnya, bukan argumennya.",
+    "alasan": "Pidato ini mungkin dianggap sebagai upaya politis untuk memanfaatkan momen untuk memperkuat posisi."
+   },
+   "kunci": {
+    "positif": "humanitarian technology",
+    "negatif": "political agenda"
+   }
+  },
+  "ekstrem": {
+   "ekstrem_positif": "Skenario terbaik adalah pidato ini menjadi awal perubahan besar di masyarakat, menjadikan A.I. yang lebih beretika dan lebih memperhatikan aspek emosional manusia.",
+   "peluang_positif": "sedang",
+   "ekstrem_negatif": "Skenario terburuk adalah pidato ini hanya akan diterima oleh sebagian kecil masyarakat dan tidak akan menghasilkan perubahan nyata.",
+   "peluang_negatif": "sedang"
+  },
+  "_dianalisis": "2026-12-25T20:13:05.921339+00:00",
+  "_meta": {
+   "judul": "King Charles Warns of A.I. Dangers in Christmas Address",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "isi": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+   "waktu": "2026-12-25T17:33:12+00:00",
    "sumber": "NYT World",
    "wilayah": "global"
   }
