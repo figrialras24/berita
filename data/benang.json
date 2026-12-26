@@ -509,9 +509,31 @@
   "diperiksa": true
  },
  "2026-12-26": {
-  "dibuat": "2026-12-26 03:52",
+  "dibuat": "2026-12-26 08:50",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Pandan View Mandeh Sumbar Longsor, 25 Kendaraan Tertimbun",
+      "link": "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun"
+     },
+     {
+      "judul": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "longsor",
+    "penjelasan": "Peristiwa longsor di Pandan View, Sumatera Barat, dan badai yang melanda Amerika Utara pada Natal adalah dua peristiwa yang berbeda. Longsor di Pandan View dipicu oleh longsor, sementara badai yang melanda Amerika Utara disebabkan oleh cuaca ekstrem. Kedua peristiwa ini tidak memiliki hubungan langsung satu sama lain.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
