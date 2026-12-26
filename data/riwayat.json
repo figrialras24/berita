@@ -376,24 +376,22 @@
   }
  },
  "2026-12-26": {
-  "semua": -0.12,
-  "jumlah": 83,
+  "semua": -0.104,
+  "jumlah": 67,
   "topik": {
+   "ekonomi": 0.0,
+   "kesehatan": -0.143,
+   "konflik": -0.318,
    "sosial": 0.0,
-   "konflik": -0.267,
    "olahraga": 0.0,
-   "ekonomi": -0.031,
+   "bencana": -0.375,
    "teknologi": 0.0,
-   "kesehatan": -0.156,
-   "bencana": -0.4,
    "hukum": 0.0,
-   "politik": -0.1,
-   "lingkungan": -0.167,
-   "lainnya": 0.0
+   "politik": 0.0
   },
   "wilayah": {
-   "indonesia": -0.049,
-   "global": -0.234
+   "indonesia": -0.024,
+   "global": -0.24
   }
  }
 }
