@@ -1,52 +1,4 @@
 {
- "2026-12-13": {
-  "dibuat": "2026-12-13 13:59",
-  "jumlah": 30,
-  "benang": [
-   {
-    "artikel": [
-     {
-      "judul": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
-     },
-     {
-      "judul": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "jenis": "sebab-akibat langsung",
-    "faktor": "ledakan pabrik senjata",
-    "penjelasan": "Ledakan di pabrik senjata di Serbia (Berita 12) menyebabkan bencana yang sangat besar, termasuk 11 kematian dan lebih dari 1,700 luka-luka (Berita 17). Ini menunjukkan bahwa ledakan pabrik senjata bisa menjadi penyebab langsung dari bencana besar yang menimbulkan kerugian nyata.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Korelasi bukan kausalitas",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
-    }
-   },
-   {
-    "artikel": [
-     {
-      "judul": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "judul": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
-      "link": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss"
-     }
-    ],
-    "jenis": "faktor ketiga",
-    "faktor": "masalah politik dan hubungan internasional",
-    "penjelasan": "Carles Puigdemont, mantan presiden Catalonia, kembali ke Spanyol setelah pengasingan (Berita 24). Ini terjadi dalam konteks pemerintah Kanada mencoba memperbaiki hubungan dengan India, yang mengecewakan beberapa Indo-Canadians (Berita 25). Kedua berita ini dipengaruhi oleh faktor ketiga yaitu situasi politik dan hubungan internasional yang kompleks.",
-    "yakin": "sedang",
-    "konsep": {
-     "nama": "Korelasi bukan kausalitas",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
-    }
-   }
-  ]
- },
  "2026-12-14": {
   "dibuat": "2026-12-14 23:12",
   "jumlah": 30,
@@ -534,6 +486,12 @@
     }
    }
   ],
+  "diperiksa": true
+ },
+ "2026-12-27": {
+  "dibuat": "2026-12-27 02:34",
+  "jumlah": 30,
+  "benang": [],
   "diperiksa": true
  }
 }

@@ -393,5 +393,24 @@
    "indonesia": -0.024,
    "global": -0.24
   }
+ },
+ "2026-12-27": {
+  "semua": -0.128,
+  "jumlah": 82,
+  "topik": {
+   "olahraga": -0.05,
+   "kesehatan": -0.105,
+   "politik": -0.167,
+   "konflik": -0.312,
+   "ekonomi": 0.0,
+   "bencana": -0.4,
+   "sosial": 0.0,
+   "teknologi": 0.0,
+   "hukum": -0.5
+  },
+  "wilayah": {
+   "indonesia": -0.041,
+   "global": -0.258
+  }
  }
 }
