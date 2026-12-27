@@ -1,56 +1,4 @@
 {
- "2026-12-14": {
-  "dibuat": "2026-12-14 23:12",
-  "jumlah": 30,
-  "benang": [
-   {
-    "artikel": [
-     {
-      "judul": "Manchester United capai titik terendah baru setelah kalah dari juru kunci Crystal Palace",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81UjY3LWJFUl9SRTNFS096bS1UUDNmLTU1blRIVzBLZ0N1ZFZPUW9pMkJUOThycmZ6Nlc3eVJoNnUxM1BWeXFUdzYxdDVsUXpLcUt3?oc=5"
-     },
-     {
-      "judul": "Dijanjikan Jualan Cilok, Wanita di Tulungagung Dijual Muncikari untuk Open BO",
-      "link": "https://news.detik.com/berita/d-8796771/dijanjikan-jualan-cilok-wanita-di-tulungagung-dijual-muncikari-untuk-open-bo"
-     },
-     {
-      "judul": "Paman di Surabaya Jual Keponakan ABG Rp800 Ribu via Facebook",
-      "link": "https://www.cnnindonesia.com/nasional/20261213142429-12-1438305/paman-di-surabaya-jual-keponakan-abg-rp800-ribu-via-facebook"
-     }
-    ],
-    "jenis": "kebetulan saja",
-    "faktor": "masalah ekonomi dan moral",
-    "penjelasan": "Kemenangan Manchester United pertama setelah sejumlah kekalahan beruntun (artikel 11) mungkin tampak berhubungan dengan kasus penjualan keponakan di Surabaya (artikel 29) dan penjualan perempuan di Tulungagung (artikel 28), namun ini hanya dugaan. Kemenangan tim sepak bola tidak secara langsung berpengaruh pada masalah sosial seperti perdagangan manusia, dan tidak ada bukti yang jelas bahwa masalah ekonomi atau moral yang menimbulkan kemenangan tersebut. Hubungan ini terlihat kebetulan saja.",
-    "yakin": "rendah",
-    "konsep": {
-     "nama": "Korelasi bukan kausalitas",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Dua hal yang naik-turun bersamaan belum tentu saling menyebabkan."
-    }
-   },
-   {
-    "artikel": [
-     {
-      "judul": "Kacau! RI Rugi Rp 22 Triliun per Tahun Gegara Bencana Alam",
-      "link": "https://www.cnbcindonesia.com/news/20261214181454-4-794114/kacau-ri-rugi-rp-22-triliun-per-tahun-gegara-bencana-alam"
-     },
-     {
-      "judul": "Ratusan Rumah Terendam Banjir di Parung Panjang, 1.257 Warga Terdampak",
-      "link": "https://www.cnnindonesia.com/nasional/20261214173048-24-1438739/ratusan-rumah-terendam-banjir-di-parung-panjang-1257-warga-terdampak"
-     }
-    ],
-    "jenis": "sebab-akibat langsung",
-    "faktor": "dampak ekonomi",
-    "penjelasan": "Rugi ekonomi akibat bencana alam di Indonesia mencapai Rp 22 triliun per tahun (artikel 16) dapat menjadi sebab langsung dari banjir di Parung Panjang, Bogor, yang menyebabkan ratusan rumah warga terendam dan 1.257 warga terdampak (artikel 18). Dampak ekonomi negatif akibat bencana alam dapat mempengaruhi ketersediaan sumber daya dan kebijakan pemerintah, yang bisa memperparah dampak bencana.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Sunk cost fallacy",
-     "kategori": "bias kognitif",
-     "arti": "Terus melanjutkan proyek gagal karena sudah terlanjur keluar banyak biaya."
-    }
-   }
-  ]
- },
  "2026-12-15": {
   "dibuat": "2026-12-15 19:52",
   "jumlah": 30,
@@ -492,6 +440,34 @@
   "dibuat": "2026-12-27 21:57",
   "jumlah": 30,
   "benang": [],
+  "diperiksa": true
+ },
+ "2026-12-28": {
+  "dibuat": "2026-12-28 04:34",
+  "jumlah": 30,
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
+      "link": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus"
+     },
+     {
+      "judul": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "hujan deras",
+    "penjelasan": "Peristiwa longsor di Mamuju, Sulawesi Barat, dipicu oleh hujan deras dan angin kencang. Di Himalaya, hujan dan salju rekor tinggi, yang bisa jadi juga menyebabkan longsor. Kedua peristiwa ini mungkin terkait dengan fenomena cuaca yang ekstrem, seperti El Niño, yang dapat meningkatkan precipitasi.",
+    "yakin": "sedang",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
