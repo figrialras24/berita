@@ -1,32 +1,4 @@
 {
- "2026-12-16": {
-  "dibuat": "2026-12-16 22:57",
-  "jumlah": 30,
-  "benang": [
-   {
-    "artikel": [
-     {
-      "judul": "Avengers: Doomsday Tayang di Bioskop, Robert Downey Jr. Kembali sebagai Musuh Para Superhero",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObloyZ1V1WXRhNlJ0WFZNVU5KNGgtT1RfMnQ4dk9xTUljY0M2Y1VPSVZGdTFmUTc0SjA1TDFQRWpPX3FDcXk5MDdXcC1GMXB2VE5ibXBNc29aSk1BSk82Y2ROT1Q5T0gxLTRqUHkzZFFqcmM3ZGdwZ2dycGhaZEQzajhZM1pIU01PQnV2T3I1Wm9GU1Zid2F2cHV2ZDNJZGg3Ym5xaXVWeDJUQQ?oc=5"
-     },
-     {
-      "judul": "Chris Hemsworth Reveals He Had to ‘Bribe’ Daughter India, 14, to Reprise Her Role in Avengers",
-      "link": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369"
-     }
-    ],
-    "jenis": "faktor ketiga",
-    "faktor": "Film superhero",
-    "penjelasan": "Kedua berita ini berhubungan dengan film superhero Avengers, namun peristiwa yang diliput berbeda. Berita A mengenai peran Robert Downey Jr. sebagai musuh utama dalam film Avengers: Doomsday, sementara Berita B mengenai dinamika keluarga Chris Hemsworth dalam menerima tawaran peran untuk film Avengers.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Variabel pengganggu",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
-    }
-   }
-  ],
-  "diperiksa": true
- },
  "2026-12-17": {
   "dibuat": "2026-12-17 20:48",
   "jumlah": 30,
@@ -424,6 +396,12 @@
  },
  "2026-12-29": {
   "dibuat": "2026-12-29 15:10",
+  "jumlah": 30,
+  "benang": [],
+  "diperiksa": true
+ },
+ "2026-12-30": {
+  "dibuat": "2026-12-30 02:22",
   "jumlah": 30,
   "benang": [],
   "diperiksa": true
