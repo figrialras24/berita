@@ -1,10 +1,4 @@
 {
- "2026-12-17": {
-  "dibuat": "2026-12-17 20:48",
-  "jumlah": 30,
-  "benang": [],
-  "diperiksa": true
- },
  "2026-12-18": {
   "dibuat": "2026-12-18 17:33",
   "jumlah": 30,
@@ -402,6 +396,12 @@
  },
  "2026-12-30": {
   "dibuat": "2026-12-30 22:43",
+  "jumlah": 30,
+  "benang": [],
+  "diperiksa": true
+ },
+ "2026-12-31": {
+  "dibuat": "2026-12-31 07:49",
   "jumlah": 30,
   "benang": [],
   "diperiksa": true
