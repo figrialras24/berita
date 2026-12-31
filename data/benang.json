@@ -401,9 +401,52 @@
   "diperiksa": true
  },
  "2026-12-31": {
-  "dibuat": "2026-12-31 07:49",
+  "dibuat": "2026-12-31 15:12",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Rekan Setim Neymar Hilang Akibat Kecelakaan Kapal",
+      "link": "https://news.detik.com/internasional/d-8819576/rekan-setim-neymar-hilang-akibat-kecelakaan-kapal"
+     },
+     {
+      "judul": "BTS Jakarta Luar Biasa",
+      "link": "https://epaper.mediaindonesia.com/detail/bts-jakarta-luar-biasa"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "kecelakaan kapal",
+    "penjelasan": "Peristiwa A meliputi kecelakaan kapal yang menimbulkan kematian seorang rekan setim Neymar, sementara Peristiwa B menggambarkan prestasi olahraga BTS Jakarta yang mendapat apresiasi dari masyarakat. Meskipun keduanya berbeda, 'kecelakaan kapal' dipaparkan secara jelas sebagai penyebab peristiwa A, sementara peristiwa B juga disebutkan secara jelas oleh penyebabnya, yaitu prestasi olahraga.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Dunia Dalam Kepungan Serangan Siber, Ekonomi Digital Jadi Taruhan",
+      "link": "https://www.cnbcindonesia.com/news/20261231113822-8-798741/dunia-dalam-kepungan-serangan-siber-ekonomi-digital-jadi-taruhan"
+     },
+     {
+      "judul": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "serangan siber",
+    "penjelasan": "Kedua berita ini membahas dampak serangan siber, namun peristiwa yang diliput berbeda. Berita A membahas serangan siber secara umum yang mengancam ekonomi digital di berbagai negara, sementara Berita B fokus pada serangan siber terhadap sistem identitas dan paspor di Ecuador.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
