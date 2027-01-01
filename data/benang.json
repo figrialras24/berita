@@ -444,9 +444,52 @@
   "diperiksa": true
  },
  "2027-01-01": {
-  "dibuat": "2027-01-01 05:47",
+  "dibuat": "2027-01-01 15:38",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "Potentially catastrophic New Year’s storm threatens southern California",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+     },
+     {
+      "judul": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "badai potensial",
+    "penjelasan": "Kedua berita tersebut menceritakan tentang peristiwa cuaca ekstrem yang mengancam California Selatan pada malam Tahun Baru. Badai potensial yang disebutkan dalam berita A kemungkinan menjadi penyebab peristiwa tersebut, sementara berita B menyebutkan badai tornado langsung menghantam Los Angeles. Kedua peristiwa ini bisa jadi dipicu oleh perubahan cuaca yang sama, meski spesifiknya berbeda.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   },
+   {
+    "artikel": [
+     {
+      "judul": "Potentially catastrophic New Year’s storm threatens southern California",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+     },
+     {
+      "judul": "Hujan reda, area Bundaran HI kembali dipadati pengunjung",
+      "link": "https://www.antaranews.com/berita/5945327/hujan-reda-area-bundaran-hi-kembali-dipadati-pengunjung"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "peringatan cuaca",
+    "penjelasan": "Peristiwa di California Selatan dipicu oleh peringatan cuaca yang mengancam wilayah tersebut dengan badai ekstrem. Sementara itu, di Jakarta Pusat, hujan reda di Bundaran HI membuat area tersebut kembali dipadati pengunjung. Kedua peristiwa ini terkait dengan cuaca, tetapi peristiwa yang sama tidak terjadi di kedua tempat tersebut.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
