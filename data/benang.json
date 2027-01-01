@@ -1,53 +1,4 @@
 {
- "2026-12-19": {
-  "dibuat": "2026-12-19 19:53",
-  "jumlah": 30,
-  "benang": [
-   {
-    "artikel": [
-     {
-      "judul": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "judul": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "jenis": "faktor ketiga",
-    "faktor": "Kekhawatiran hukum",
-    "penjelasan": "Peristiwa A berkaitan dengan penundaan rilis dokumen baru tentang kasus Epstein, yang dipicu oleh kekhawatiran hukum. Sementara itu, peristiwa B melibatkan penjara yang panjang bagi pelaku pembakaran hutan di Chile, juga dipengaruhi oleh kekhawatiran hukum. Keduanya menunjukkan bagaimana kekhawatiran hukum dapat mempengaruhi proses hukum dan penyelesaian kasus.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Variabel pengganggu",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
-    }
-   },
-   {
-    "artikel": [
-     {
-      "judul": "Adly Fairuz Terima Rp 800 Juta dari Bad Boy, Imbalan Lobi Hapus DPO Narkoba",
-      "link": "https://nasional.kompas.com/read/2026/12/17/11391301/adly-fairuz-terima-rp-800-juta-dari-bad-boy-imbalan-lobi-hapus-dpo-narkoba"
-     },
-     {
-      "judul": "KPK Periksa 4 Saksi Terkait Jual Beli Tanah dan Uang Eks Kepala KPP Mulyono",
-      "link": "https://news.detik.com/berita/d-8802899/kpk-periksa-4-saksi-terkait-jual-beli-tanah-dan-uang-eks-kepala-kpp-mulyono"
-     }
-    ],
-    "jenis": "faktor ketiga",
-    "faktor": "kejahatan",
-    "penjelasan": "Peristiwa di kedua berita ini dipicu oleh kejahatan. Adly Fairuz menerima imbalan lobi dari Bad Boy untuk menghapus DPO narkotika, sementara KPK memeriksa saksi-saksi yang terlibat dalam dugaan jual beli tanah dan uang yang berkaitan dengan korupsi. Keduanya menunjukkan adanya kejahatan dalam dunia politik dan bisnis.",
-    "yakin": "tinggi",
-    "konsep": {
-     "nama": "Variabel pengganggu",
-     "kategori": "statistik & sebab-akibat",
-     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
-    }
-   }
-  ],
-  "diperiksa": true
- },
  "2026-12-20": {
   "dibuat": "2026-12-20 20:02",
   "jumlah": 30,
@@ -490,6 +441,12 @@
     }
    }
   ],
+  "diperiksa": true
+ },
+ "2027-01-02": {
+  "dibuat": "2027-01-02 01:54",
+  "jumlah": 30,
+  "benang": [],
   "diperiksa": true
  }
 }
