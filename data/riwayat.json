@@ -516,21 +516,22 @@
   }
  },
  "2027-01-02": {
-  "semua": -0.123,
-  "jumlah": 69,
+  "semua": -0.138,
+  "jumlah": 87,
   "topik": {
-   "konflik": -0.308,
-   "kesehatan": -0.071,
    "olahraga": 0.0,
+   "kesehatan": -0.071,
+   "ekonomi": -0.056,
    "bencana": -0.278,
    "hukum": 0.0,
-   "ekonomi": -0.067,
+   "konflik": -0.368,
+   "lingkungan": -0.5,
    "politik": 0.0,
    "teknologi": 0.0
   },
   "wilayah": {
-   "global": -0.212,
-   "indonesia": -0.07
+   "indonesia": -0.08,
+   "global": -0.242
   }
  }
 }

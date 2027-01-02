@@ -444,9 +444,31 @@
   "diperiksa": true
  },
  "2027-01-02": {
-  "dibuat": "2027-01-02 08:04",
+  "dibuat": "2027-01-02 14:19",
   "jumlah": 30,
-  "benang": [],
+  "benang": [
+   {
+    "artikel": [
+     {
+      "judul": "AS dan Israel serang Iran, pemimpin tertinggi Iran dilaporkan jadi sasaran",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16X041OWR1VUhpQkRWV3NlWTU5QkF1c3VHNURqSkR3TTRmdzd2dkVOektCYUlXdFB3WnBjay0zb1RBVUNlOG9uQlJlaGkxUHcxcHZOQTFKeXh4WVlSZ2R6Vmp30gFnQVVfeXFMUEdTMFA5a0FGcXdpeUphR0szdHBPTnE0T3h5TkJOcTlhVllNS01zN0lHQjBycXRmeVBsbU1xSzdIQzVRaTk2d1BZZVkwMWtoUDNKZkNub1hGU0RsUi1zWnBOUHZaa1BaTQ?oc=5"
+     },
+     {
+      "judul": "AS-Israel Serang Iran, Bandara dan Penerbangan di Timteng Kacau Balau",
+      "link": "https://www.cnbcindonesia.com/news/20270102112620-4-799178/as-israel-serang-iran-bandara-dan-penerbangan-di-timteng-kacau-balau"
+     }
+    ],
+    "jenis": "faktor ketiga",
+    "faktor": "krisis Timur Tengah",
+    "penjelasan": "Kedua berita ini menceritakan peristiwa serangan militer yang dilakukan oleh AS dan Israel terhadap Iran. Meskipun berita A fokus pada pemimpin tertinggi Iran yang menjadi sasaran, sementara berita B menyoroti dampaknya terhadap penerbangan di Timur Tengah, keduanya dipicu oleh serangan yang sama. Krisis Timur Tengah mungkin menjadi latar belakang yang memicu peristiwa ini, meskipun tidak secara spesifik disebutkan dalam berita.",
+    "yakin": "tinggi",
+    "konsep": {
+     "nama": "Variabel pengganggu",
+     "kategori": "statistik & sebab-akibat",
+     "arti": "Faktor ketiga yang menyebabkan dua hal sekaligus, sehingga keduanya tampak berhubungan (contoh: musim panas memicu serangan hiu dan penjualan es krim)."
+    }
+   }
+  ],
   "diperiksa": true
  }
 }
